@@ -62,7 +62,9 @@ test("outside-scope, unreadable and unsupported get three different honest repli
   assert.equal(after, before);
 });
 
-test("'make it 4pm' changes the previous proposal instead of starting over", async () => {
+test("'make it 4pm' changes the previous proposal instead of starting over", async (context) => {
+  // 9 AM in the fictional family’s New York schedule, before both proposed times.
+  context.mock.timers.enable({ apis: ["Date"], now: new Date("2026-12-03T14:00:00Z") });
   const t = await maya();
   const first = await t.ask("Move laundry to 1pm");
   assert.equal(first.proposals.length, 1, first.answer);
@@ -127,7 +129,9 @@ test("a provider outage after a write answers from records without repeating the
   assert.equal(t.count("SELECT COUNT(*) n FROM caregiver_logs WHERE patient_id = ?", t.patientId), 2);
 });
 
-test("a follow-up in another patient's conversation can't touch this patient's proposal", async () => {
+test("a follow-up in another patient's conversation can't touch this patient's proposal", async (context) => {
+  // 9 AM in the fictional family’s New York schedule, before both proposed times.
+  context.mock.timers.enable({ apis: ["Date"], now: new Date("2026-12-03T14:00:00Z") });
   const t = await maya({ patients: 2 });
   const p = await t.ask("Move laundry to 1pm");
   assert.equal(p.proposals.length, 1);
