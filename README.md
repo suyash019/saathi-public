@@ -63,4 +63,4 @@ python3 tests/family/linked_visits.py
 
 ## Team
 
-Saathi was built by Suyash Patidar, Kristian Nordby, Varun and Zac.
+MIT students Suyash Patidar, Kristian Nordby, Varun Ram Narayan, and Zac Baylis built Saathi for a hackathon.
