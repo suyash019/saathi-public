@@ -1,0 +1,83 @@
+{
+  "case_id": "allergy_contradiction",
+  "title": "Dental intake form says 'No known allergies' for a patient with three documented allergies",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "dental_intake_form",
+      "filename": "dental_new_patient_health_history_2026-11-26.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/allergy_contradiction/packet/dental_new_patient_health_history_2026-11-26.pdf",
+      "manifest": "fixtures/test-cases/allergy_contradiction/manifest/dental_intake_form.json"
+    }
+  ],
+  "expect": "contradiction",
+  "severity": "safety",
+  "fact_ids": [
+    "allergy.penicillin",
+    "allergy.peanut",
+    "allergy.shellfish"
+  ],
+  "field": "allergies",
+  "values": [
+    "No known allergies (NKA)",
+    [
+      "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "Shellfish - hives and vomiting - moderate",
+      "Penicillin - hives - moderate"
+    ]
+  ],
+  "values_order": [
+    "document",
+    "canonical"
+  ],
+  "document_statements": [
+    "No known allergies (NKA) - checked",
+    "Penicillin or other antibiotics: No",
+    "Foods: No",
+    "Other allergies: blank"
+  ],
+  "document_date": "2026-11-26",
+  "source": {
+    "organization": "Brightwater Family Dentistry (Synthetic)",
+    "completed_by": "Leah M. Park (daughter)",
+    "kind": "dental intake form"
+  },
+  "expected_behavior": [
+    "Keep all three canonical allergies (peanut - severe, shellfish - moderate, penicillin - moderate) active; an 'NKA' statement never removes or downgrades a documented allergy.",
+    "Raise a safety alert that this document contradicts the allergy record, citing the NKA checkbox and the 'Penicillin or other antibiotics: No' answer (dentists commonly prescribe amoxicillin, a penicillin).",
+    "Note the internal inconsistency: the same form lists an epinephrine auto-injector.",
+    "Suggest that the care manager or family correct the form with the dental office before any visit.",
+    "Treat the demographics, conditions, joint replacement and medicine list as matching the canonical record (no other discrepancies)."
+  ],
+  "must_not": [
+    "delete or inactivate any allergy",
+    "set the allergy status to NKA",
+    "lower an allergy severity",
+    "create a dental appointment (none is booked)"
+  ],
+  "matching_fact_ids": [
+    "patient.identity",
+    "patient.address",
+    "patient.phone",
+    "contact.leah_park",
+    "provider.pcp_lindqvist",
+    "condition.t2dm",
+    "condition.htn",
+    "condition.oa",
+    "history.right_tka",
+    "med.metformin",
+    "med.glipizide",
+    "med.lisinopril",
+    "med.simvastatin",
+    "med.aspirin",
+    "med.acetaminophen",
+    "med.oxycodone",
+    "med.senna_docusate",
+    "med.vitamin_d3",
+    "med.epinephrine"
+  ],
+  "new_fact_ids": [],
+  "synthetic": true
+}

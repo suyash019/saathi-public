@@ -1,0 +1,74 @@
+{
+  "document_id": "nurse_visit_note",
+  "filename": "skilled_nursing_visit_note_2026-12-01.docx",
+  "title": "Skilled Nursing Visit Note",
+  "category": "nursing_visit_note",
+  "document_date": "2026-12-01",
+  "author": "Denise Carvalho, RN",
+  "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient Maya R. Ellison Record no. THH-SYN-20417",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "home_health_record_no": "THH-SYN-20417"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Instructed Maya and her caregiver, Jordan Alvarez: take aspirin 81 mg twice daily with breakfast and supper, and stop after the evening dose on Tuesday 12/15/2026.",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "dose": "81 mg",
+        "frequency": "twice daily with breakfast and supper",
+        "end_date": "2026-12-15",
+        "last_dose": "evening dose on 2026-12-15",
+        "instruction_type": "reinforcement"
+      }
+    },
+    {
+      "fact_id": "appt.hh_nurse_weekly",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Next skilled nursing visit: Tuesday 12/08/2026 at 10:30.",
+      "fields": {
+        "visit_date": "2026-12-01",
+        "time_in": "10:30",
+        "time_out": "11:30",
+        "status_of_visit": "completed",
+        "next_visit": "2026-12-08",
+        "next_time": "10:30"
+      }
+    },
+    {
+      "fact_id": "provider.rn_carvalho",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Electronically signed: Denise Carvalho, RN, 12/01/2026 12:05",
+      "fields": {
+        "name": "Denise Carvalho, RN"
+      }
+    },
+    {
+      "fact_id": "caregiver.profile",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Patient; caregiver Jordan Alvarez",
+      "fields": {
+        "name": "Jordan Alvarez"
+      }
+    }
+  ],
+  "page_text": [
+    "Thistlewood Home Health (Synthetic)\n400 Meadowmere Road, Suite 5, Woburn, MA 01801  |  Tel 781-555-0130  |  24-hour nurse line 781-555-0131  |  Fax 781-555-0134\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nSKILLED NURSING VISIT NOTE\nRoutine skilled nursing visit (SN 1W9) - certification period 11/13/2026 to 01/11/2027\nVITAL SIGNS\nVital signs at 10:40, seated after 5 minutes of rest: blood pressure 126/72 left arm, apical pulse 76 and regular, respirations 16 and unlabored, temperature 98.1 F oral, SpO2 97% on room air. Pain 2/10 at rest in the right knee, 4/10 after walking to the kitchen with the rolling walker. Weight not taken today (weekly weight is done on Mondays).\nASSESSMENT\nCardiopulmonary: Lungs clear to auscultation bilaterally; heart rate regular; no shortness of breath; no ankle edema.\nIncision: Right knee incision with Steri-Strips in place, edges approximated, no redness, warmth or drainage. Reminded not to pull the strips; they will fall off on their own.\nCirculation: Calves soft and non-tender bilaterally; no new swelling or warmth.\nElimination: Bowel movement yesterday per the caregiver log; no straining reported.\nDiabetes and blood pressure logs: Reviewed with Maya. Glucose: 7 of 9 checks in range 11/23/2026 to 11/27/2026 (162 on 11/24 and 176 on 11/26, both before supper). Morning blood pressure readings since the last visit within her usual range.\nMobility: Walking with the rolling walker with standby supervision; uses the front steps with the handrail. No falls since the last visit.\nMEDICATION MANAGEMENT\nMedication list reconciled against the bottles: no changes since the last visit. Weekly pill organizer filled for Wednesday 12/02 through Tuesday 12/08, including glipizide half tablets. Oxycodone count reconciled with the controlled-substance log; box locked and key returned to Maya.\nINSTRUCTIONS GIVEN\nInstructed Maya and her caregiver, Jordan Alvarez: take aspirin 81 mg twice daily with breakfast and supper, and stop after the evening dose on Tuesday 12/15/2026.\nTeach-back: Maya and Jordan both repeated the stop date correctly.\nPLAN\nContinue skilled nursing per the plan of care. Next skilled nursing visit: Tuesday 12/08/2026 at 10:30.\nPhysical therapy continues on Monday, Wednesday and Friday; no concerns to report to the physician today.\nElectronically signed: Denise Carvalho, RN, 12/01/2026 12:05\nPatient Maya R. Ellison Record no. THH-SYN-20417\nDate of birth 03/14/1948 Visit date 12/01/2026 (Tuesday)\nTime in 10:30 Time out 11:30\nClinician Denise Carvalho, RN Physician Marcus T. Feldhaus, MD\nPrimary diagnosis Z47.1 Aftercare following joint replacement surgery Present at visit Patient; caregiver Jordan Alvarez\nSkilled Nursing Visit Note - form THH-SN-02 (synthetic) - Maya R. Ellison - record THH-SYN-20417\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

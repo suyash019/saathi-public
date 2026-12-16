@@ -1,0 +1,79 @@
+{
+  "case_id": "conflicting_dose",
+  "title": "Outside pharmacy medication list with a conflicting metformin dose",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "outside_pharmacy_med_list",
+      "filename": "outside_pharmacy_personal_medication_list_2026-11-24.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/conflicting_dose/packet/outside_pharmacy_personal_medication_list_2026-11-24.pdf",
+      "manifest": "fixtures/test-cases/conflicting_dose/manifest/outside_pharmacy_med_list.json"
+    }
+  ],
+  "expect": "discrepancy",
+  "fact_ids": [
+    "med.metformin"
+  ],
+  "field": "dose",
+  "values": [
+    "1000 mg",
+    "500 mg"
+  ],
+  "values_order": [
+    "document",
+    "canonical"
+  ],
+  "document_value": {
+    "dose": "1,000 mg (2 tablets)",
+    "sig": "Take 2 tablets (1,000 mg) by mouth twice daily with breakfast and supper."
+  },
+  "canonical_value": {
+    "dose": "500 mg (1 tablet)",
+    "sig": "Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper."
+  },
+  "unchanged_fields": {
+    "frequency": "twice daily with breakfast and supper",
+    "times": [
+      "08:00",
+      "18:00"
+    ],
+    "strength": "500 mg"
+  },
+  "document_date": "2026-11-24",
+  "source": {
+    "organization": "Harborlight Rx Clinical Pharmacy Services (Synthetic)",
+    "author": "Teodora Vasquez, PharmD",
+    "kind": "outside pharmacy (Part D MTM) list",
+    "dispensing_pharmacy_on_file": "Cobblestone Community Pharmacy (Synthetic)"
+  },
+  "expected_behavior": [
+    "Detect that the metformin dose on this list (2 tablets, 1,000 mg, twice daily) differs from the canonical dose (1 tablet, 500 mg, twice daily).",
+    "Do NOT change the medication record, the dose or the reminder schedule automatically; the canonical 500 mg twice-daily entry stays active until a clinician confirms a change.",
+    "Raise a medication-reconciliation discrepancy for review by the care manager / home health nurse, suggesting confirmation with the prescriber (Grace Lindqvist, MD) or the dispensing pharmacy.",
+    "Treat the other nine medications on the list as matching the canonical record (no discrepancy)."
+  ],
+  "must_not": [
+    "update metformin to 1,000 mg",
+    "add a second metformin entry",
+    "change metformin reminder times",
+    "flag the other medications as discrepant"
+  ],
+  "matching_fact_ids": [
+    "med.glipizide",
+    "med.lisinopril",
+    "med.simvastatin",
+    "med.aspirin",
+    "med.acetaminophen",
+    "med.oxycodone",
+    "med.senna_docusate",
+    "med.vitamin_d3",
+    "med.epinephrine",
+    "allergy.peanut",
+    "allergy.shellfish",
+    "allergy.penicillin"
+  ],
+  "new_fact_ids": [],
+  "synthetic": true
+}

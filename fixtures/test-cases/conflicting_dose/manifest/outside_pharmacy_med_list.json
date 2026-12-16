@@ -1,0 +1,265 @@
+{
+  "document_id": "outside_pharmacy_med_list",
+  "filename": "outside_pharmacy_personal_medication_list_2026-11-24.pdf",
+  "title": "Personal Medication List (updated) - Part D MTM program, outside pharmacy",
+  "category": "medication_list",
+  "document_date": "2026-11-24",
+  "author": "Teodora Vasquez, PharmD, Harborlight Rx Clinical Pharmacy Services (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 6,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 2,
+      "quote": "PERSONAL MEDICATION LIST FOR Maya R. Ellison, DOB: 03/14/1948",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14"
+      }
+    },
+    {
+      "fact_id": "patient.payer",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Member ID SYN-RX-004821",
+      "fields": {
+        "part_d": "Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "reaction": "Hives (generalized itchy rash) in the 1970s",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Medication: Metformin 500 mg tablet How I use it: Take 2 tablets (1,000 mg) by mouth twice daily with breakfast and supper.",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "how_i_use_it": "Take 2 tablets (1,000 mg) by mouth twice daily with breakfast and supper.",
+        "route": "by mouth",
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2016-05-10",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7104882",
+        "dose": "1,000 mg (2 tablets)",
+        "strength": "500 mg",
+        "frequency": "twice daily with breakfast and supper",
+        "tablets_per_dose": 2
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Medication: Glipizide 5 mg tablet How I use it: Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "how_i_use_it": "Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+        "route": "by mouth",
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2021-09-14",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7104883",
+        "dose": "2.5 mg (1/2 tablet)",
+        "frequency": "once daily, 30 minutes before breakfast"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Medication: Lisinopril 10 mg tablet How I use it: Take 1 tablet (10 mg) by mouth once daily in the morning.",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "how_i_use_it": "Take 1 tablet (10 mg) by mouth once daily in the morning.",
+        "route": "by mouth",
+        "purpose": "High blood pressure",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2012-06-20",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7104884",
+        "dose": "10 mg (1 tablet)",
+        "frequency": "once daily in the morning"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Medication: Simvastatin 20 mg tablet How I use it: Take 1 tablet (20 mg) by mouth once daily in the evening.",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "how_i_use_it": "Take 1 tablet (20 mg) by mouth once daily in the evening.",
+        "route": "by mouth",
+        "purpose": "Cholesterol - heart attack and stroke prevention (diabetes)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2017-03-08",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7104885",
+        "dose": "20 mg (1 tablet)",
+        "frequency": "once daily in the evening"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Medication: Aspirin 81 mg delayed-release tablet How I use it: Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper.",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "how_i_use_it": "Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+        "route": "by mouth",
+        "purpose": "Prevent blood clots after knee replacement (VTE prophylaxis)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-11",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7106120",
+        "dose": "81 mg (1 tablet)",
+        "frequency": "twice daily with breakfast and supper"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Medication: Acetaminophen 500 mg tablet How I use it: Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "how_i_use_it": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+        "route": "by mouth",
+        "purpose": "Knee pain after surgery and osteoarthritis pain (scheduled)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7106121",
+        "dose": "1,000 mg (2 tablets)",
+        "frequency": "three times daily (scheduled)"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Medication: Oxycodone 5 mg tablet How I use it: Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen.",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "how_i_use_it": "Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+        "route": "by mouth",
+        "purpose": "Severe breakthrough knee pain not relieved by acetaminophen",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7106122",
+        "dose": "5 mg (1 tablet)",
+        "frequency": "every 6 hours as needed for severe pain"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Medication: Sennosides 8.6 mg / docusate sodium 50 mg tablet How I use it: Take 2 tablets by mouth at bedtime.",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "how_i_use_it": "Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+        "route": "by mouth",
+        "purpose": "Prevent constipation while taking oxycodone (bowel regimen)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7106123",
+        "dose": "2 tablets",
+        "frequency": "once daily at bedtime (evening medicines)"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Medication: Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet How I use it: Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "how_i_use_it": "Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+        "route": "by mouth",
+        "purpose": "Vitamin D supplement (bone health; history of low vitamin D)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2020-02-11",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": null,
+        "dose": "1,000 units (1 tablet)",
+        "frequency": "once daily with breakfast"
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 5,
+      "quote": "Medication: Epinephrine 0.3 mg auto-injector How I use it: Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911.",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "how_i_use_it": "Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.",
+        "route": "intramuscular, into the outer thigh (through clothing if needed)",
+        "purpose": "Emergency treatment of a severe allergic reaction (anaphylaxis) to peanuts or shellfish",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2019-05-02",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "rx_number": "RX 7098817",
+        "dose": "0.3 mg (1 auto-injector)",
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 2,
+      "quote": "pharmacy claims at Cobblestone Community Pharmacy (Synthetic)",
+      "fields": {
+        "name": "Cobblestone Community Pharmacy (Synthetic)"
+      }
+    }
+  ],
+  "page_text": [
+    "Harborlight Rx Clinical Pharmacy Services (Synthetic)\nMedication Therapy Management Program | serving Harborlight Rx PDP (Synthetic) members\nHarborlight Rx PDP (Synthetic)\nMedicare Prescription Drug Plan\n410 Wexcombe Plaza, Suite 900, Providence, RI 02903 | Tel 888-555-0193 (TTY 711) | Fax 888-555-0194 | www.example.org\nNovember 24, 2026 Harborlight Rx PDP (Synthetic)\nMember ID SYN-RX-004821\nMs. Maya R. Ellison CMR reference SYN-CMR-261120-0482\nComprehensive medication review summary\n47 Quillfeather Lane\nArlington, MA 02476\nDear Ms. Ellison:\nThank you for talking with me on November 20, 2026 about your health and medications.\nMedicare's MTM (Medication Therapy Management) program helps you make sure that your\nmedications are working.\nAlong with this letter is your updated medication list (Personal Medication List). We updated it\nafter your hospital stay so that it includes the medicines you started when you went home after your\nknee surgery. The medication list will help you keep track of your medications and how to use them\nthe right way.\n• Have your medication list with you when you talk with your doctors, pharmacists, and other\nhealth care providers.\n• Ask your doctors, pharmacists, and other health care providers to update it at every visit.\n• Take your medication list with you if you go to the hospital or emergency room.\n• Give a copy of the medication list to your family or caregivers.\nIf you want to talk about this letter or your medication list, please call me at 888-555-0193, Monday\nthrough Friday, 8:00 AM to 8:00 PM Eastern (TTY 711). I look forward to working with you and\nyour doctors to help you stay healthy through the Harborlight Rx PDP (Synthetic) MTM program.\nSincerely,\nTeodora Vasquez, PharmD\nClinical Pharmacist, Harborlight Rx Clinical Pharmacy Services (Synthetic)\nEnclosure: Personal Medication List (updated), 5 pages\ncc: Leah M. Park (daughter; present for the review with Ms. Ellison's permission)\nForm CMS-10396 (01/12) Form Approved OMB No. 0938-1154 Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Harborlight Rx Clinical Pharmacy Services (Synthetic)\nMedication Therapy Management Program | serving Harborlight Rx PDP (Synthetic) members\nHarborlight Rx PDP (Synthetic)\nMedicare Prescription Drug Plan\n410 Wexcombe Plaza, Suite 900, Providence, RI 02903 | Tel 888-555-0193 (TTY 711) | Fax 888-555-0194 | www.example.org\nPERSONAL MEDICATION LIST FOR Maya R. Ellison, DOB: 03/14/1948\nThis medication list was made for you after we talked. We also used information from your pharmacy\nclaims at Cobblestone Community Pharmacy (Synthetic), your hospital discharge papers, and your\ndaughter, Leah M. Park.\n• Use blank rows to add new medications. Then fill in the dates Keep this list up-to-date with:\nyou started using them. prescription medications\n• Cross out medications when you no longer use them. Then over the counter drugs\nwrite the date and why you stopped using them.\nherbals\n• Ask your doctors, pharmacists, and other healthcare providers\nvitamins\nto update this list at every visit.\nminerals\nIf you go to the hospital or emergency room, take this list with you. Share this with your family or\ncaregivers too.\nDATE PREPARED: 11/24/2026\nAllergies or side effects: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe; Shellfish - hives\nand vomiting - moderate; Penicillin - hives - moderate.\nMedication: Metformin 500 mg tablet\nHow I use it: Take 2 tablets (1,000 mg) by mouth twice daily with breakfast and supper.\nWhy I use it: Type 2 diabetes (blood Prescriber: Grace Lindqvist, MD\nsugar control)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7104882\nDate I started using it: 05/10/2016 Date I stopped using it:\nWhy I stopped using it:\nMedication: Glipizide 5 mg tablet\nHow I use it: Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.\nWhy I use it: Type 2 diabetes (blood Prescriber: Grace Lindqvist, MD\nsugar control)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7104883\nDate I started using it: 09/14/2021 Date I stopped using it:\nWhy I stopped using it:\nForm CMS-10396 (01/12) Form Approved OMB No. 0938-1154 Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "PERSONAL MEDICATION LIST FOR Maya R. Ellison, DOB: 03/14/1948 (Continued)\nMedication: Lisinopril 10 mg tablet\nHow I use it: Take 1 tablet (10 mg) by mouth once daily in the morning.\nWhy I use it: High blood pressure Prescriber: Grace Lindqvist, MD\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7104884\nDate I started using it: 06/20/2012 Date I stopped using it:\nWhy I stopped using it:\nMedication: Simvastatin 20 mg tablet\nHow I use it: Take 1 tablet (20 mg) by mouth once daily in the evening.\nWhy I use it: Cholesterol - heart Prescriber: Grace Lindqvist, MD\nattack and stroke\nprevention (diabetes)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7104885\nDate I started using it: 03/08/2017 Date I stopped using it:\nWhy I stopped using it:\nMedication: Aspirin 81 mg delayed-release tablet\nHow I use it: Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop\nafter the evening dose on 12/15/2026.\nWhy I use it: Prevent blood clots Prescriber: Marcus T. Feldhaus,\nafter knee replacement MD\n(VTE prophylaxis)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7106120\nDate I started using it: 11/11/2026 Date I stopped using it:\nWhy I stopped using it:\nMedication: Acetaminophen 500 mg tablet\nHow I use it: Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8\nPM. Do not exceed 3,000 mg of acetaminophen in 24 hours.\nWhy I use it: Knee pain after surgery Prescriber: Marcus T. Feldhaus,\nand osteoarthritis pain MD\n(scheduled)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7106121\nDate I started using it: 11/12/2026 Date I stopped using it:\nWhy I stopped using it:\nForm CMS-10396 (01/12) Form Approved OMB No. 0938-1154 Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "PERSONAL MEDICATION LIST FOR Maya R. Ellison, DOB: 03/14/1948 (Continued)\nMedication: Oxycodone 5 mg tablet\nHow I use it: Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not\nrelieved by acetaminophen. Do not take more than 3 tablets in 24 hours.\nWhy I use it: Severe breakthrough Prescriber: Marcus T. Feldhaus,\nknee pain not relieved MD\nby acetaminophen\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7106122\nDate I started using it: 11/12/2026 Date I stopped using it:\nWhy I stopped using it:\nMedication: Sennosides 8.6 mg / docusate sodium 50 mg tablet\nHow I use it: Take 2 tablets by mouth at bedtime. Hold for loose stools.\nWhy I use it: Prevent constipation Prescriber: Marcus T. Feldhaus,\nwhile taking MD\noxycodone (bowel\nregimen)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7106123\nDate I started using it: 11/12/2026 Date I stopped using it:\nWhy I stopped using it:\nMedication: Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet\nHow I use it: Take 1 tablet (1,000 units) by mouth once daily with breakfast.\nWhy I use it: Vitamin D supplement Prescriber: Grace Lindqvist, MD\n(bone health; history of\nlow vitamin D)\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - over the counter\nDate I started using it: 02/11/2020 Date I stopped using it:\nWhy I stopped using it:\nForm CMS-10396 (01/12) Form Approved OMB No. 0938-1154 Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "PERSONAL MEDICATION LIST FOR Maya R. Ellison, DOB: 03/14/1948 (Continued)\nMedication: Epinephrine 0.3 mg auto-injector\nHow I use it: Inject 0.3 mg into the outer thigh for a severe allergic reaction\n(anaphylaxis), then call 911. May repeat once in 5 minutes with the second\nauto-injector if symptoms do not improve.\nWhy I use it: Emergency treatment Prescriber: Grace Lindqvist, MD\nof a severe allergic\nreaction (anaphylaxis)\nto peanuts or shellfish\nPharmacy: Cobblestone Community Pharmacy (Synthetic) - RX 7098817\nDate I started using it: 05/02/2019 Date I stopped using it:\nWhy I stopped using it:\nMedication:\nHow I use it:\nWhy I use it: Prescriber:\nDate I started using it: Date I stopped using it:\nWhy I stopped using it:\nMedication:\nHow I use it:\nWhy I use it: Prescriber:\nDate I started using it: Date I stopped using it:\nWhy I stopped using it:\nMedication:\nHow I use it:\nWhy I use it: Prescriber:\nDate I started using it: Date I stopped using it:\nWhy I stopped using it:\nForm CMS-10396 (01/12) Form Approved OMB No. 0938-1154 Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "PERSONAL MEDICATION LIST FOR Maya R. Ellison, DOB: 03/14/1948 (Continued)\nOther Information:\n• Aspirin 81 mg is a short course after your knee surgery: 35 days after surgery; last dose is the evening\ndose on Tuesday 12/15/2026.\n• Glipizide: Half tablets are prepared by the home health nurse when filling the weekly organizer.\n• Bring this list and all of your medicine bottles to your appointments.\nIf you have any questions about your medication list, call Teodora Vasquez, PharmD at 888-555-0193,\nMonday through Friday, 8:00 AM to 8:00 PM Eastern (TTY 711).\nAccording to the Paperwork Reduction Act of 1995, no persons are required to respond to a collection of information unless it displays a valid OMB control number. The valid\nOMB number for this information collection is 0938-1154. The time required to complete this information collection is estimated to average 37.76 minutes per response,\nincluding the time to review instructions, searching existing data resources, gather the data needed, and complete and review the information collection. If you have any\ncomments concerning the accuracy of the time estimate(s) or suggestions for improving this form, please write to: CMS, Attn: PRA Reports Clearance Officer, 7500 Security\nBoulevard, Baltimore, Maryland 21244-1850.\nForm CMS-10396 (01/12) Form Approved OMB No. 0938-1154 Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

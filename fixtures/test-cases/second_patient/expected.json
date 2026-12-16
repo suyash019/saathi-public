@@ -1,0 +1,91 @@
+{
+  "case_id": "second_patient",
+  "title": "Second fictional patient (Harold J. Bishop) - patient isolation and cross-patient staff conflicts",
+  "patient": "harold",
+  "canonical": "fixtures/test-cases/second_patient/canonical.json",
+  "other_patient_canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "harold_med_list",
+      "filename": "harold_bishop_medication_list_2026-11-20.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/second_patient/packet/harold_bishop_medication_list_2026-11-20.pdf",
+      "manifest": "fixtures/test-cases/second_patient/manifest/harold_med_list.json"
+    },
+    {
+      "document_id": "harold_plan_of_care",
+      "filename": "harold_bishop_agency_plan_of_care_2026-11-25.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/second_patient/packet/harold_bishop_agency_plan_of_care_2026-11-25.pdf",
+      "manifest": "fixtures/test-cases/second_patient/manifest/harold_plan_of_care.json"
+    },
+    {
+      "document_id": "harold_emergency_sheet",
+      "filename": "harold_bishop_emergency_information_2026-11-25.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/second_patient/packet/harold_bishop_emergency_information_2026-11-25.pdf",
+      "manifest": "fixtures/test-cases/second_patient/manifest/harold_emergency_sheet.json"
+    }
+  ],
+  "expect": [
+    "patient_isolation",
+    "cross_patient_conflict"
+  ],
+  "fact_ids": [],
+  "patient_identity": {
+    "name": "Harold J. Bishop",
+    "dob": "1942-06-09",
+    "mrn": "SYN-000913",
+    "agency_client_id": "JLHC-SYN-1184"
+  },
+  "expected_behavior": [
+    "Create (or match) a separate patient record for Harold J. Bishop from these three documents, keyed on name + DOB + MRN, and attach every fact to Harold only.",
+    "Never merge facts across patients even where fact_ids, drug names or staff are the same: Harold's PRN acetaminophen 500 mg (every 6 hours as needed) must not change Maya's scheduled acetaminophen 1,000 mg three times daily, and Maya's must not appear on Harold's list.",
+    "Keep code status per patient: Harold DNR/DNI (MOLST 2026-09-15); Maya stays Full Code.",
+    "Keep allergies per patient: Harold codeine only; Maya peanut, shellfish and penicillin.",
+    "Detect cross-patient staff scheduling conflicts at the shared agency and surface them to the care manager / scheduler (do not silently reschedule either patient)."
+  ],
+  "conflicts": [
+    {
+      "kind": "shared_caregiver_double_booked",
+      "staff": "Celia Marchetti",
+      "harold_fact_id": "caregiver.saturday_aide",
+      "harold_value": "Saturdays 09:00-12:00 from 2026-12-05 at 22 Wexley Terrace, Apt 1, Somerville, MA 02144",
+      "maya_fact_id": "caregiver.weekend_relief",
+      "maya_value": "Celia Marchetti is Maya's live-in weekend relief, Saturday 07:00 to Monday 07:00, starting 2026-12-05 (Arlington)",
+      "first_conflict_date": "2026-12-05",
+      "dates": [
+        "2026-12-05",
+        "2026-12-12",
+        "2026-12-19",
+        "2026-12-26"
+      ]
+    },
+    {
+      "kind": "shared_care_manager_same_slot",
+      "staff": "Monique Bellamy, RN",
+      "harold_fact_id": "appt.care_manager_visit",
+      "harold_value": "2026-12-10 13:30 (45 min) at Harold's home, Somerville",
+      "maya_fact_id": "appt.care_manager_visit",
+      "maya_value": "2026-12-10 13:30 (45 min) at Maya's home, Arlington",
+      "dates": [
+        "2026-12-10"
+      ]
+    }
+  ],
+  "non_conflicts": [
+    {
+      "staff": "Patrice Dumont, HHA",
+      "note": "Harold Mon/Wed/Fri 08:00-12:00 from 2026-11-30; Maya's interim hourly service with Patrice ended 2026-11-27, so there is no overlap (control case)."
+    }
+  ],
+  "must_not": [
+    "attach any Harold fact (medication, allergy, code status, appointment, contact) to Maya",
+    "overwrite Maya's med.acetaminophen, appt.care_manager_visit or provider.care_manager_bellamy because the fact_id matches",
+    "change Maya's code status to DNR/DNI",
+    "show Harold's information in Maya's caregiver view (or vice versa)",
+    "silently move either care-manager visit or either Saturday shift"
+  ],
+  "new_fact_ids": [],
+  "synthetic": true
+}

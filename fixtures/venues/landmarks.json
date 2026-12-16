@@ -1,0 +1,101 @@
+[
+  {
+    "id": "pool",
+    "label": "War Memorial pool",
+    "address": "1640 Cambridge St",
+    "coordinates": [
+      -71.109324,
+      42.37469
+    ]
+  },
+  {
+    "id": "city-hall",
+    "label": "City Hall",
+    "address": "795 Massachusetts Ave",
+    "coordinates": [
+      -71.105752,
+      42.367037
+    ]
+  },
+  {
+    "id": "main-library",
+    "label": "Main Library",
+    "address": "449 Broadway",
+    "coordinates": [
+      -71.110404,
+      42.373776
+    ]
+  },
+  {
+    "id": "peabody-museum",
+    "label": "Peabody Museum",
+    "address": "21 Divinity Ave",
+    "coordinates": [
+      -71.114673,
+      42.37849
+    ]
+  },
+  {
+    "id": "multicultural-arts",
+    "label": "Multicultural Arts Center",
+    "address": "41 Second St",
+    "coordinates": [
+      -71.079132,
+      42.37009
+    ]
+  },
+  {
+    "id": "broad-discovery",
+    "label": "Broad Discovery Center",
+    "address": "415 Main St",
+    "coordinates": [
+      -71.089123,
+      42.362867
+    ]
+  },
+  {
+    "id": "natural-history-museum",
+    "label": "Natural History Museum",
+    "address": "26 Oxford St",
+    "coordinates": [
+      -71.115808,
+      42.378687
+    ]
+  },
+  {
+    "id": "harvard-art-museums",
+    "label": "Harvard Art Museums",
+    "address": "32 Quincy St",
+    "coordinates": [
+      -71.114428,
+      42.374176
+    ]
+  },
+  {
+    "id": "mit-museum",
+    "label": "MIT Museum",
+    "address": "314 Main St",
+    "coordinates": [
+      -71.086681,
+      42.362336
+    ]
+  },
+  {
+    "id": "central-square-library",
+    "label": "Central Square Library",
+    "address": "45 Pearl St",
+    "coordinates": [
+      -71.103619,
+      42.363869
+    ]
+  },
+  {
+    "id": "valente-library",
+    "label": "Valente Library",
+    "address": "826 Cambridge St",
+    "coordinates": [
+      -71.090731,
+      42.372165
+    ]
+  }
+]

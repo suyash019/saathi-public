@@ -1,0 +1,62 @@
+{
+  "document_id": "sticky_note_photo",
+  "filename": "sticky_note_sunday_breakfast_photo.jpg",
+  "title": "Phone photo of a handwritten sticky note (Sunday breakfast time)",
+  "category": "handwritten_note",
+  "document_date": "2026-11-28",
+  "author": "Leah M. Park (daughter)",
+  "media_type": "image/jpeg",
+  "scanned": true,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "routine.breakfast",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Sundays: Mom would like breakfast at 8:30, not 8:00.",
+      "fields": {
+        "days": "Sunday",
+        "time": "08:30",
+        "previous_time": "08:00",
+        "other_days": "Weekdays and Saturday stay 08:00"
+      }
+    },
+    {
+      "fact_id": "routine.sunday_service",
+      "entity": "routine",
+      "page": 1,
+      "quote": "before her 10:00 service.",
+      "fields": {
+        "day": "Sunday",
+        "time": "10:00"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Thanks! - Leah 11/28",
+      "fields": {
+        "name": "Leah",
+        "role": "author of the note",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "fact_id": "caregiver.weekend_relief",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Jordan & Celia -",
+      "fields": {
+        "addressed_to": [
+          "Jordan Alvarez",
+          "Celia Marchetti"
+        ]
+      }
+    }
+  ],
+  "page_text": [
+    "Juniper Lane Home Care (Synthetic)\nCare that comes home | 781-555-0160\nJordan & Celia -\nSundays: Mom would like\nbreakfast at 8:30, not 8:00.\nShe likes a slow morning\nbefore her 10:00 service.\nWeekdays + Sat. stay 8:00.\nThanks! - Leah 11/28\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

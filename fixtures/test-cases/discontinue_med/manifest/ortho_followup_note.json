@@ -1,0 +1,123 @@
+{
+  "document_id": "ortho_followup_note",
+  "filename": "ortho_telephone_followup_note_2026-12-15.pdf",
+  "title": "Orthopedic Follow-up Note (Telephone Encounter) - oxycodone discontinued",
+  "category": "clinic_note",
+  "document_date": "2026-12-15",
+  "author": "Erin Galloway, PA-C",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient Maya R. Ellison Date of birth 03/14/1948",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "mrn": "SYN-000482"
+      }
+    },
+    {
+      "fact_id": "history.right_tka",
+      "entity": "history",
+      "page": 1,
+      "quote": "Right total knee arthroplasty 11/10/2026",
+      "fields": {
+        "procedure": "Right total knee arthroplasty",
+        "date": "2026-11-10"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_pa_galloway",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Provider Erin Galloway, PA-C",
+      "fields": {
+        "name": "Erin Galloway, PA-C"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Attending Marcus T. Feldhaus, MD",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD"
+      }
+    },
+    {
+      "fact_id": "provider.rn_carvalho",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Callback 781-555-0132",
+      "fields": {
+        "name": "Denise Carvalho, RN",
+        "phone": "781-555-0132"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Discontinue oxycodone 5 mg tablet effective 12/15/2026.",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "status": "discontinued",
+        "end_date": "2026-12-15",
+        "prn": true,
+        "reason": "pain controlled with scheduled acetaminophen",
+        "discontinued_by": "Erin Galloway, PA-C",
+        "attending": "Marcus T. Feldhaus, MD"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "1,000 mg (2 tablets)",
+        "frequency": "three times daily (scheduled)",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ],
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Stop when she no longer takes oxycodone and bowels are regular",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "sig": "Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+        "planned_review": "Stop when she no longer takes oxycodone and bowels are regular",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "entity": "appointment",
+      "page": 2,
+      "quote": "Orthopedic 6-week visit with Dr. Feldhaus Monday 12/21/2026 at 10:15 AM (arrive 9:55 AM for X-rays).",
+      "fields": {
+        "date": "2026-12-21",
+        "time": "10:15",
+        "arrive_by": "09:55",
+        "status": "scheduled"
+      }
+    }
+  ],
+  "page_text": [
+    "Wrenfield Orthopedics & Joint Center (Synthetic)\nAdult Reconstruction | Joint Replacement\n5 Wrenfield Way, Suite 210 | Burlington, MA 01803 | Tel 781-555-0110 | Fax 781-555-0112\nORTHOPEDIC FOLLOW-UP NOTE Encounter date 12/15/2026 11:52 AM\nEncounter type Telephone\nTelephone encounter - postoperative medication review\nProvider Erin Galloway, PA-C\nAttending Marcus T. Feldhaus, MD\nPatient Maya R. Ellison Date of birth 03/14/1948 (age 78)\nMRN SYN-000482 Procedure Right total knee arthroplasty 11/10/2026 (POD\n35)\nCaller Denise Carvalho, RN, Thistlewood Home Callback 781-555-0132\nHealth (Synthetic)\nDiagnosis Aftercare following right total knee Pharmacy Cobblestone Community Pharmacy\narthroplasty (Z47.1, Z96.651) (Synthetic)\nReason for Call\nHome health nurse calling after today's skilled nursing visit to review the as-needed opioid. Patient has not needed\noxycodone since 12/08/2026 and asks whether it can be stopped.\nSubjective (reported by home health RN)\nPain 2/10 at rest, 3-4/10 with exercise, managed with scheduled acetaminophen and icing after exercise sessions.\nParticipating in home PT three times a week and twice-daily home exercises. Sleeping well. Incision healed, no drainage or\nredness. Afebrile. No calf pain or swelling. Bowels moving regularly. No dizziness or falls.\nCurrent Pain Regimen (before this call)\nMedication Directions Prescriber\nOxycodone 5 mg tablet Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain Marcus T. Feldhaus, MD\nnot relieved by acetaminophen. Do not take more than 3 tablets in 24\nhours.\nAcetaminophen 500 mg tablet Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM Marcus T. Feldhaus, MD\nand 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.\nSennosides 8.6 mg / docusate Take 2 tablets by mouth at bedtime. Hold for loose stools. Marcus T. Feldhaus, MD\nsodium 50 mg tablet\nAssessment\nPOD 35 after right TKA, recovering as expected. Pain is well controlled without opioid use for one week. Meets the goal of\nneeding no oxycodone before the 6-week visit.\nPlan / Orders\n1. Discontinue oxycodone 5 mg tablet effective 12/15/2026.\n• Reason: pain controlled with scheduled acetaminophen; no oxycodone needed for 7 days.\n• Remove oxycodone from the locked medication box today and take all remaining tablets to the pharmacy take-back\nkiosk; do not keep them for later use.\n• Do not restart oxycodone without a new order from this office.\n2. Continue scheduled acetaminophen (no change).\n• Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of\nacetaminophen in 24 hours.\n3. Senna-docusate: continue for now (no change).\n• Take 2 tablets by mouth at bedtime. Hold for loose stools. Stop when she no longer takes oxycodone and bowels are\nregular; home health nurse to advise when to stop.\nTelephone Encounter - Wrenfield Orthopedics & Joint Center (Synthetic) Page 1 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | MRN SYN-000482 | DOB 03/14/1948 | Encounter 12/15/2026 Wrenfield Orthopedics & Joint Center (Synthetic)\n4. Follow-up\n• Orthopedic 6-week visit with Dr. Feldhaus Monday 12/21/2026 at 10:15 AM (arrive 9:55 AM for X-rays).\n• If pain becomes severe or is not controlled with acetaminophen, call the office at 781-555-0110 (after hours\n781-555-0111).\nMedication List Update\nDISCONTINUED Oxycodone 5 mg tablet (RX 7106122) - stopped 12/15/2026\nCONTINUED Acetaminophen 500 mg tablet; Sennosides 8.6 mg / docusate sodium 50 mg tablet\nNotified Denise Carvalho, RN (read back and verified); Cobblestone Community Pharmacy (Synthetic) by fax\n781-555-0151; PCP Grace Lindqvist, MD (copy)\nDiscussed with attending Marcus T. Feldhaus, MD, who agrees with the plan. Orders read back by Denise Carvalho, RN.\nElectronically signed by Erin Galloway, PA-C on 12/15/2026 at 12:20 PM. Cosigned by Marcus T. Feldhaus, MD.\ncc: Grace Lindqvist, MD, Pleasant Ridge Primary Care (Synthetic); Thistlewood Home Health (Synthetic)\nTelephone Encounter - Wrenfield Orthopedics & Joint Center (Synthetic) Page 2 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

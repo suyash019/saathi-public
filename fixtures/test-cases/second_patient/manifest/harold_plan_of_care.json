@@ -1,0 +1,215 @@
+{
+  "document_id": "harold_plan_of_care",
+  "filename": "harold_bishop_agency_plan_of_care_2026-11-25.pdf",
+  "title": "Client Plan of Care",
+  "category": "agency_plan_of_care",
+  "document_date": "2026-11-25",
+  "author": "Monique Bellamy, RN",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client Harold J. Bishop",
+      "fields": {
+        "name": "Harold J. Bishop",
+        "dob": "1942-06-09",
+        "agency_client_id": "JLHC-SYN-1184"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "22 Wexley Terrace, Apt 1, Somerville, MA 02144",
+      "fields": {
+        "address": "22 Wexley Terrace, Apt 1, Somerville, MA 02144"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Code status DNR/DNI",
+      "fields": {
+        "value": "DNR/DNI"
+      }
+    },
+    {
+      "fact_id": "patient.living_situation",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Lives with his wife, Eleanor Bishop, who manages his pill packs and is home most of the day.",
+      "fields": {}
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Walks with a four-wheeled rollator indoors and outdoors; gets short of breath on more than one flight of stairs.",
+      "fields": {}
+    },
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 1,
+      "quote": "On-call line after hours: 781-555-0161",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)",
+        "after_hours_on_call": "781-555-0161",
+        "service_start": "2026-11-30"
+      }
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Care manager Monique Bellamy, RN",
+      "fields": {
+        "name": "Monique Bellamy, RN"
+      }
+    },
+    {
+      "fact_id": "caregiver.weekday_aide",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Patrice Dumont, HHA: Monday, Wednesday and Friday 08:00-12:00, starting 11/30/2026.",
+      "fields": {
+        "name": "Patrice Dumont",
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "start": "08:00",
+        "end": "12:00",
+        "start_date": "2026-11-30"
+      }
+    },
+    {
+      "fact_id": "caregiver.saturday_aide",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Celia Marchetti, HHA: Saturday 09:00-12:00, starting 12/05/2026.",
+      "fields": {
+        "name": "Celia Marchetti",
+        "days": [
+          "Saturday"
+        ],
+        "start": "09:00",
+        "end": "12:00",
+        "start_date": "2026-12-05"
+      }
+    },
+    {
+      "fact_id": "care.morning_meds_reminder",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "08:00 remind Harold to take his morning pill pack and record it (Eleanor fills the pack).",
+      "fields": {}
+    },
+    {
+      "fact_id": "care.weight_log_review",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Review the weight and blood pressure log at the start of each visit; call the care manager if any reading meets a call rule.",
+      "fields": {}
+    },
+    {
+      "fact_id": "care.shower",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Shower on the shower chair on Monday and Friday with standby help.",
+      "fields": {}
+    },
+    {
+      "fact_id": "care.walk",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Walk with the rollator for 10 minutes during each visit, resting as needed.",
+      "fields": {}
+    },
+    {
+      "fact_id": "monitor.daily_weight",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "Weigh every morning at 07:30 after urinating and before breakfast, same scale, and write it in the log.",
+      "fields": {
+        "times": [
+          "07:30"
+        ],
+        "call_rule": "Call the cardiology office for a gain of 2 lb in one day or 5 lb in one week."
+      }
+    },
+    {
+      "fact_id": "monitor.bp_pulse",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "Check blood pressure and pulse every morning at 07:45, seated, before morning medicines.",
+      "fields": {
+        "times": [
+          "07:45"
+        ]
+      }
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "entity": "diet",
+      "page": 1,
+      "quote": "Low sodium: no more than 2,000 mg sodium a day; no added salt at the table.",
+      "fields": {}
+    },
+    {
+      "fact_id": "diet.fluid_limit",
+      "entity": "diet",
+      "page": 1,
+      "quote": "Fluid limit 1.5 liters (about 6 cups) a day from all drinks, soup and ice cream.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.heart_failure_signs",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Call the cardiology office the same day for weight gain",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.fall_risk",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Fall risk: rollator within reach, brakes locked before sitting, non-skid shoes, night lights on.",
+      "fields": {}
+    },
+    {
+      "fact_id": "appt.care_manager_visit",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Care manager visit Thursday 12/10/2026 at 1:30 PM at home.",
+      "fields": {
+        "date": "2026-12-10",
+        "time": "13:30",
+        "duration_minutes": 45,
+        "provider": "Monique Bellamy, RN",
+        "location": "Home - 22 Wexley Terrace, Apt 1, Somerville, MA 02144"
+      }
+    },
+    {
+      "fact_id": "appt.cardiology",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Cardiology follow-up with Dr. Achterberg Monday 12/14/2026 at 10:00 AM (bring the weight log).",
+      "fields": {
+        "date": "2026-12-14",
+        "time": "10:00"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160\nPrivate-Duty Home Care | Client Services\njuniperlane.office@example.org\nCLIENT PLAN OF CARE Plan date 11/25/2026\nService start 11/30/2026\nPrivate-duty home care service plan (non-medical)\nClient ID JLHC-SYN-1184\nCare manager Monique Bellamy, RN\nClient Harold J. Bishop\nDate of birth 06/09/1942 (age 84)\nAddress 22 Wexley Terrace, Apt 1, Somerville, MA 02144\nHome phone 617-555-0173\nPrimary contact Eleanor Bishop (wife)\nCode status DNR/DNI (MOLST on file)\nLiving Situation and Function\nLives with his wife, Eleanor Bishop, who manages his pill packs and is home most of the day.\nWalks with a four-wheeled rollator indoors and outdoors; gets short of breath on more than one flight of stairs. Showers on a\nshower chair with standby help.\nDiagnoses (per client and physicians): Chronic systolic (congestive) heart failure (ejection fraction 35%), Permanent atrial fibrillation, Chronic kidney\ndisease, stage 3a. Physicians: Oren Halvorsen, MD (primary care); Samuel Achterberg, MD (cardiology).\nServices and Schedule\nHourly personal care, medication reminders, light housekeeping, low-sodium meal preparation and walking practice.\n• Patrice Dumont, HHA: Monday, Wednesday and Friday 08:00-12:00, starting 11/30/2026.\n• Celia Marchetti, HHA: Saturday 09:00-12:00, starting 12/05/2026.\nVisit changes require 48 hours' notice to the office. On-call line after hours: 781-555-0161.\nTasks at Each Visit\n• 08:00 remind Harold to take his morning pill pack and record it (Eleanor fills the pack).\n• Review the weight and blood pressure log at the start of each visit; call the care manager if any reading meets a call rule.\n• Shower on the shower chair on Monday and Friday with standby help.\n• Walk with the rollator for 10 minutes during each visit, resting as needed.\nMonitoring (done by Harold and Eleanor; aide reviews the log)\n• Weigh every morning at 07:30 after urinating and before breakfast, same scale, and write it in the log.\n• Call the cardiology office for a gain of 2 lb in one day or 5 lb in one week.\n• Check blood pressure and pulse every morning at 07:45, seated, before morning medicines.\nDiet\n• Low sodium: no more than 2,000 mg sodium a day; no added salt at the table.\n• Fluid limit 1.5 liters (about 6 cups) a day from all drinks, soup and ice cream.\nSafety\n• Call the cardiology office the same day for weight gain (2 lb in a day or 5 lb in a week), new ankle swelling, more shortness\nof breath or needing more pillows to sleep. Call 911 for chest pain, severe shortness of breath or fainting.\n• Fall risk: rollator within reach, brakes locked before sitting, non-skid shoes, night lights on.\nUpcoming Visits and Appointments\n• Care manager visit Thursday 12/10/2026 at 1:30 PM at home. (Monique Bellamy, RN, 45 minutes)\n• Cardiology follow-up with Dr. Achterberg Monday 12/14/2026 at 10:00 AM (bring the weight log).\nClient Plan of Care - Juniper Lane Home Care (Synthetic) Page 1 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "BISHOP, HAROLD J. | MRN SYN-000913 | DOB 06/09/1942 | Client ID JLHC-SYN-1184 Juniper Lane Home Care (Synthetic)\nAgreement\nThis plan was reviewed with the client and his wife in the home. The plan is reviewed at each supervisory visit and when needs change. Aides do not\ngive medicines; they remind and record.\n11/25/2026 11/25/2026\nClient signature Date Care manager signature Date\nHarold J. Bishop Monique Bellamy, RN\nClient Plan of Care - Juniper Lane Home Care (Synthetic) Page 2 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "document_id": "mar_december",
+  "filename": "05_medication_administration_record_dec2026.pdf",
+  "title": "Medication Administration Record - December 2026 (self-administration with caregiver reminders)",
+  "category": "medication_administration_record",
+  "document_date": "2026-11-27",
+  "author": "Monique Bellamy, RN, Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 4,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "CLIENT: Maya R. Ellison DOB: 03/14/1948 (age 78)",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "agency_client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "patient",
+      "page": 1,
+      "quote": "CODE STATUS: Full Code",
+      "fields": {
+        "value": "Full Code"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "reaction": "Hives (generalized itchy rash) in the 1970s",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.",
+      "fields": {
+        "type": "Fingerstick blood glucose",
+        "frequency": "Twice daily",
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "target": "90-150 mg/dL before meals"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.",
+      "fields": {
+        "type": "Home blood pressure",
+        "frequency": "Once daily",
+        "times": [
+          "07:20"
+        ],
+        "target": "Average below 130/80 mmHg"
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Glipizide 5 mg tablet Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "dose": "2.5 mg (1/2 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily, 30 minutes before breakfast",
+        "times": [
+          "07:30"
+        ],
+        "prn": false,
+        "directions": "Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2021-09-14",
+        "end_date": null,
+        "held_on_lab_day": "2026-12-03: take after the 07:30 draw with breakfast"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Lisinopril 10 mg tablet Take 1 tablet (10 mg) by mouth once daily in the morning.",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "dose": "10 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false,
+        "directions": "Take 1 tablet (10 mg) by mouth once daily in the morning.",
+        "purpose": "High blood pressure",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2012-06-20",
+        "end_date": null
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metformin 500 mg tablet Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "prn": false,
+        "directions": "Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2016-05-10",
+        "end_date": null,
+        "held_on_lab_day": "2026-12-03: take after the 07:30 draw with breakfast"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Aspirin 81 mg delayed-release tablet Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "dose": "81 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "prn": false,
+        "directions": "Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+        "purpose": "Prevent blood clots after knee replacement (VTE prophylaxis)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-11",
+        "end_date": "2026-12-15",
+        "last_dose": "2026-12-15 18:00"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "dose": "1,000 units (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily with breakfast",
+        "times": [
+          "08:00"
+        ],
+        "prn": false,
+        "directions": "Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+        "purpose": "Vitamin D supplement (bone health; history of low vitamin D)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2020-02-11",
+        "end_date": null
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Acetaminophen 500 mg tablet Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "1,000 mg (2 tablets)",
+        "route": "by mouth",
+        "frequency": "three times daily (scheduled)",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ],
+        "prn": false,
+        "directions": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+        "purpose": "Knee pain after surgery and osteoarthritis pain (scheduled)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "end_date": null
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Simvastatin 20 mg tablet Take 1 tablet (20 mg) by mouth once daily in the evening.",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "dose": "20 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the evening",
+        "times": [
+          "20:00"
+        ],
+        "prn": false,
+        "directions": "Take 1 tablet (20 mg) by mouth once daily in the evening.",
+        "purpose": "Cholesterol - heart attack and stroke prevention (diabetes)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2017-03-08",
+        "end_date": null
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Sennosides 8.6 mg / docusate sodium 50 mg tablet Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "dose": "2 tablets",
+        "route": "by mouth",
+        "frequency": "once daily at bedtime (evening medicines)",
+        "times": [
+          "20:00"
+        ],
+        "prn": false,
+        "directions": "Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+        "purpose": "Prevent constipation while taking oxycodone (bowel regimen)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "end_date": null
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Oxycodone 5 mg tablet  (C-II, locked box) Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen.",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "dose": "5 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "every 6 hours as needed for severe pain",
+        "times": [],
+        "prn": true,
+        "directions": "Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+        "purpose": "Severe breakthrough knee pain not relieved by acetaminophen",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "end_date": null,
+        "prn_min_interval_hours": 6,
+        "prn_max_doses_per_day": 3,
+        "max_daily_dose": "15 mg (3 tablets) in 24 hours"
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Epinephrine 0.3 mg auto-injector  (EMERGENCY) Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911.",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "dose": "0.3 mg (1 auto-injector)",
+        "route": "intramuscular, into the outer thigh (through clothing if needed)",
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector",
+        "times": [],
+        "prn": true,
+        "directions": "Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.",
+        "purpose": "Emergency treatment of a severe allergic reaction (anaphylaxis) to peanuts or shellfish",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2019-05-02",
+        "end_date": null,
+        "prn_min_interval_hours": null,
+        "prn_max_doses_per_day": 2,
+        "max_daily_dose": "2 doses (0.6 mg); more than two doses only under direct medical supervision"
+      }
+    },
+    {
+      "fact_id": "appt.fasting_labs",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Fasting labs Thursday 12/3/2026 at 7:30 AM: nothing but water after 9:30 PM on 12/2; hold glipizide and metformin until after the draw, then take them with breakfast.",
+      "fields": {
+        "date": "2026-12-03",
+        "time": "07:30",
+        "type": "Fasting blood draw",
+        "fast_start": "2026-12-02 21:30",
+        "hold_until_after_draw": [
+          "glipizide",
+          "metformin"
+        ]
+      }
+    },
+    {
+      "fact_id": "safety.opioid",
+      "entity": "safety",
+      "page": 3,
+      "quote": "Oxycodone: at least 6 hours between doses and no more than 3 in 24 hours; no alcohol or sleep aids; keep it locked; call 911 if she is very hard to wake or breathing is slow.",
+      "fields": {
+        "title": "Opioid safety (oxycodone)"
+      }
+    },
+    {
+      "fact_id": "safety.acetaminophen_limit",
+      "entity": "safety",
+      "page": 3,
+      "quote": "Acetaminophen limit 3,000 mg in 24 hours from all sources: no other products containing acetaminophen.",
+      "fields": {
+        "title": "Acetaminophen daily limit"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Primary care: Grace Lindqvist, MD - 781-555-0120",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "role": "Primary care",
+        "phone": "781-555-0120"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Surgeon: Marcus T. Feldhaus, MD - 781-555-0110",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD",
+        "role": "Surgeon",
+        "phone": "781-555-0110"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Pharmacy: Cobblestone Community Pharmacy (Synthetic) - 781-555-0150",
+      "fields": {
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "phone": "781-555-0150"
+      }
+    },
+    {
+      "fact_id": "caregiver.profile",
+      "entity": "caregiver",
+      "page": 4,
+      "quote": "Live-in caregiver: Jordan Alvarez - 781-555-0164 - Home Health Aide (HHA) certificate; CPR and First Aid certified (current through 2027-08).",
+      "fields": {
+        "name": "Jordan Alvarez",
+        "role": "live-in caregiver",
+        "phone": "781-555-0164",
+        "credentials": "Home Health Aide (HHA) certificate; CPR and First Aid certified (current through 2027-08)",
+        "scope": "medication reminders/assistance; client self-administers"
+      }
+    }
+  ],
+  "page_text": [
+    "Juniper Lane Home Care (Synthetic) MEDICATION ADMINISTRATION RECORD\n1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Office 781-555-0160 | On-call 24/7 781-555-0161 | Fax 781-555-0163 Self-administration with caregiver reminders - grid page 1\nCLIENT: Maya R. Ellison DOB: 03/14/1948 (age 78) CLIENT ID: JLHC-SYN-1127 CODE STATUS: Full Code MONTH: DECEMBER 2026\nPrimary care: Grace Lindqvist, MD - 781-555-0120 Surgeon: Marcus T. Feldhaus, MD - 781-555-0110 Pharmacy: Cobblestone Community Pharmacy (Synthetic) - 781-555-0150\nLive-in caregiver: Jordan Alvarez - 781-555-0164 (Mon 07:00 - Sat 07:00) Weekend relief: Celia Marchetti - 781-555-0165 Care manager: Monique Bellamy, RN - 781-555-0162\nALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe | Shellfish - hives and vomiting - moderate | Penicillin - hives - moderate\nCaregiver role per service agreement of 11/17/2026: medication reminders/assistance only. Maya self-administers from the weekly organizer filled by the home health nurse; the caregiver reminds, observes and initials. Caregivers do not fill organizers, change doses or perform fingersticks.\nMEDICATION - STRENGTH - DIRECTIONS HOUR 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31\nPurpose, prescriber and special notes Tu W Th F Sa Su M Tu W Th F Sa Su M Tu W Th F Sa Su M Tu W Th F Sa Su M Tu W Th\nBlood glucose - fingerstick (Maya checks her own)\nCheck blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before\nsupper); target 90-150 mg/dL. 07:15\nInitial when checked; write the reading in the glucose and BP log (kitchen clipboard).\nBelow 70: 15-15 rule and call the home health nurse the same day. Below 54,\nconfused, very drowsy or cannot swallow safely: call 911. 17:45\n12/3: check about 06:45 before leaving for the fasting lab (in place of 07:15).\nBlood pressure - automatic cuff\nCheck blood pressure once daily at 07:20, seated, left arm, before morning\nmedicines.\nTarget: Average below 130/80 mmHg. Rest 5 minutes first; record BP and pulse in the 07:20\nlog.\nCall the nurse or PCP the same day if the top number is below 100 or she is\ndizzy when standing, or if the top number is 160 or higher or the bottom number\n100 or higher on a recheck.\nGlipizide 5 mg tablet\nTake 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.\nFor: Type 2 diabetes (blood sugar control). Grace Lindqvist, MD; start 09/14/2021.\nTake 30 minutes before breakfast and eat breakfast within 30 minutes. If breakfast will 07:30\nbe skipped, skip this dose and call the PCP office.\n12/3 fasting labs: do NOT take before the 07:30 draw; take with breakfast right\nafter.\nAuxiliary: Take 30 minutes before a meal; may cause low blood sugar.\nLisinopril 10 mg tablet\nTake 1 tablet (10 mg) by mouth once daily in the morning.\nFor: High blood pressure. Grace Lindqvist, MD; start 06/20/2012. 08:00\nBlood pressure is checked at 07:20 before this dose.\nDo not use salt substitutes that contain potassium.\nMetformin 500 mg tablet\nTake 1 tablet (500 mg) by mouth twice daily with breakfast and supper. 08:00\nFor: Type 2 diabetes (blood sugar control). Grace Lindqvist, MD; start 05/10/2016.\nTake with food (with breakfast and with supper).\n12/3 fasting labs: do NOT take before the 07:30 draw; take with breakfast right 18:00\nafter.\nAspirin 81 mg delayed-release tablet\nTake 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after\nthe evening dose on 12/15/2026. 08:00\nFor: Prevent blood clots after knee replacement (VTE prophylaxis). Marcus T.\nFeldhaus, MD; start 11/11/2026, stop 12/15/2026.\nTake with food. Swallow whole; do not crush or chew.\nLAST DOSE: evening (18:00) dose on Tuesday 12/15/2026. Rows blocked out 18:00 DISCONTINUED - course complete after the 18:00 dose on 12/15\nfrom 12/16.\nNo ibuprofen, naproxen or other NSAIDs unless the surgeon approves.\nCODES: Initials = reminded, dose taken (observed) R = Refused / declined H = Held per written instruction A = Away (appointment, outing) S = Asleep - reminder deferred N = Not available / organizer empty - call care manager\nV = Vomited after dose D = Discontinued Circle initials for any dose not taken and explain on the notes page. Monitoring rows: initial and write the reading in the log.\n= 12/3 fasting lab day (see the important notes on page 3) Hatched cells = discontinued Shaded columns = Saturday/Sunday (weekend relief caregiver)\nForm JLHC-MAR-01 (Rev. 06/2026) | Maya R. Ellison | DECEMBER 2026 | Printed 11/27/2026 by Monique Bellamy, RN Page 1 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Juniper Lane Home Care (Synthetic) MEDICATION ADMINISTRATION RECORD\n1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Office 781-555-0160 | On-call 24/7 781-555-0161 | Fax 781-555-0163 Self-administration with caregiver reminders - grid page 2\nCLIENT: Maya R. Ellison DOB: 03/14/1948 (age 78) CLIENT ID: JLHC-SYN-1127 CODE STATUS: Full Code MONTH: DECEMBER 2026\nPrimary care: Grace Lindqvist, MD - 781-555-0120 Surgeon: Marcus T. Feldhaus, MD - 781-555-0110 Pharmacy: Cobblestone Community Pharmacy (Synthetic) - 781-555-0150\nLive-in caregiver: Jordan Alvarez - 781-555-0164 (Mon 07:00 - Sat 07:00) Weekend relief: Celia Marchetti - 781-555-0165 Care manager: Monique Bellamy, RN - 781-555-0162\nALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe | Shellfish - hives and vomiting - moderate | Penicillin - hives - moderate\nMEDICATION - STRENGTH - DIRECTIONS HOUR 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31\nPurpose, prescriber and special notes Tu W Th F Sa Su M Tu W Th F Sa Su M Tu W Th F Sa Su M Tu W Th F Sa Su M Tu W Th\nVitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet\nTake 1 tablet (1,000 units) by mouth once daily with breakfast.\nFor: Vitamin D supplement (bone health; history of low vitamin D). Grace Lindqvist, 08:00\nMD; start 02/11/2020.\nOver-the-counter supplement. Take with a meal.\nAcetaminophen 500 mg tablet\nTake 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM.\nDo not exceed 3,000 mg of acetaminophen in 24 hours. 08:00\nFor: Knee pain after surgery and osteoarthritis pain (scheduled). Marcus T. Feldhaus,\nMD; start 11/12/2026. 14:00\nLimit 3,000 mg acetaminophen in 24 hours from all sources.\nContinue on schedule until the 6-week orthopedic visit on 12/21/2026, then as\ndirected. 20:00\nSimvastatin 20 mg tablet\nTake 1 tablet (20 mg) by mouth once daily in the evening.\nFor: Cholesterol - heart attack and stroke prevention (diabetes). Grace Lindqvist, MD; 20:00\nstart 03/08/2017.\nAvoid grapefruit juice.\nSennosides 8.6 mg / docusate sodium 50 mg tablet\nTake 2 tablets by mouth at bedtime. Hold for loose stools.\nFor: Prevent constipation while taking oxycodone (bowel regimen). Marcus T.\nFeldhaus, MD; start 11/12/2026. 20:00\nTake with a full glass of water.\nHold (skip) the dose if stools are loose or watery. Call the home health nurse if there is\nno bowel movement in 3 days.\nOxycodone 5 mg tablet (C-II, locked box)\nTake 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not\nrelieved by acetaminophen.\nDo not take more than 3 tablets in 24 hours. PRN\nFor: Severe breakthrough knee pain not relieved by acetaminophen. Marcus T.\nFeldhaus, MD.\nPRN: initial the day's box for each dose and record time and pain score on the PRN\nrecord (page 3).\nEpinephrine 0.3 mg auto-injector (EMERGENCY)\nInject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis),\nthen call 911.\nMay repeat once in 5 minutes with the second auto-injector if symptoms do not PRN\nimprove.\nRed pouch on the kitchen counter next to the refrigerator; goes with Maya to every\nappointment.\nRecord any use on the emergency-use record (page 3).\nCODES: Initials = reminded, dose taken (observed) R = Refused / declined H = Held per written instruction A = Away (appointment, outing) S = Asleep - reminder deferred N = Not available / organizer empty - call care manager\nV = Vomited after dose D = Discontinued Circle initials for any dose not taken and explain on the notes page. Monitoring rows: initial and write the reading in the log.\n= 12/3 fasting lab day (see the important notes on page 3) Hatched cells = discontinued Shaded columns = Saturday/Sunday (weekend relief caregiver)\nForm JLHC-MAR-01 (Rev. 06/2026) | Maya R. Ellison | DECEMBER 2026 | Printed 11/27/2026 by Monique Bellamy, RN Page 2 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Juniper Lane Home Care (Synthetic) MEDICATION ADMINISTRATION RECORD\n1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Office 781-555-0160 | On-call 24/7 781-555-0161 | Fax 781-555-0163 Important notes, PRN record and emergency-use record\nCLIENT: Maya R. Ellison DOB: 03/14/1948 (age 78) CLIENT ID: JLHC-SYN-1127 CODE STATUS: Full Code MONTH: DECEMBER 2026\nPrimary care: Grace Lindqvist, MD - 781-555-0120 Surgeon: Marcus T. Feldhaus, MD - 781-555-0110 Pharmacy: Cobblestone Community Pharmacy (Synthetic) - 781-555-0150\nLive-in caregiver: Jordan Alvarez - 781-555-0164 (Mon 07:00 - Sat 07:00) Weekend relief: Celia Marchetti - 781-555-0165 Care manager: Monique Bellamy, RN - 781-555-0162\nALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe | Shellfish - hives and vomiting - moderate | Penicillin - hives - moderate\nIMPORTANT NOTES FOR DECEMBER 2026\n1. Fasting labs Thursday 12/3/2026 at 7:30 AM: nothing but water after 9:30 PM on 12/2; hold glipizide and metformin until after the draw, then take them with breakfast.\n2. 12/3 morning: blood sugar check about 06:45 before leaving (in place of 07:15); leave home by 07:05; bring glipizide, metformin, breakfast and the epinephrine pouch.\n3. Aspirin 81 mg: last dose is the evening (18:00) dose on Tuesday 12/15/2026. Do not stop early without talking to the surgeon.\n4. Oxycodone: at least 6 hours between doses and no more than 3 in 24 hours; no alcohol or sleep aids; keep it locked; call 911 if she is very hard to wake or breathing is slow.\n5. Acetaminophen limit 3,000 mg in 24 hours from all sources: no other products containing acetaminophen.\n6. Report any missed or refused dose to the care manager the same day. Call 911 first for any emergency.\nPRN RECORD - OXYCODONE 5 MG TABLET (at least 6 hours apart; no more than 3 doses in 24 hours)\nDate Time taken Pain before (0-10) Reason / activity Next dose not before Doses in last 24 h Pain 1 hr after Drowsy? Y/N Caregiver initials\nEMERGENCY-USE RECORD - EPINEPHRINE 0.3 MG AUTO-INJECTOR (call 911 right after using it)\nDate Time given Symptoms / possible exposure Time 911 called 2nd dose time Given by Initials\nForm JLHC-MAR-01 (Rev. 06/2026) | Maya R. Ellison | DECEMBER 2026 | Printed 11/27/2026 by Monique Bellamy, RN Page 3 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Juniper Lane Home Care (Synthetic) MEDICATION ADMINISTRATION RECORD\n1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Office 781-555-0160 | On-call 24/7 781-555-0161 | Fax 781-555-0163 Initials / signature key and medication notes\nCLIENT: Maya R. Ellison DOB: 03/14/1948 (age 78) CLIENT ID: JLHC-SYN-1127 CODE STATUS: Full Code MONTH: DECEMBER 2026\nPrimary care: Grace Lindqvist, MD - 781-555-0120 Surgeon: Marcus T. Feldhaus, MD - 781-555-0110 Pharmacy: Cobblestone Community Pharmacy (Synthetic) - 781-555-0150\nLive-in caregiver: Jordan Alvarez - 781-555-0164 (Mon 07:00 - Sat 07:00) Weekend relief: Celia Marchetti - 781-555-0165 Care manager: Monique Bellamy, RN - 781-555-0162\nALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe | Shellfish - hives and vomiting - moderate | Penicillin - hives - moderate\nINITIALS / SIGNATURE KEY - everyone who initials this record signs here once\nInitials Printed name Title / role Signature\nJordan Alvarez Live-in caregiver - Home Health Aide, Juniper Lane Home Care (Synthetic)\nCelia Marchetti Weekend relief caregiver (HHA)\nMonique Bellamy, RN RN care manager (reviews this record)\nLive-in caregiver: Jordan Alvarez - 781-555-0164 - Home Health Aide (HHA) certificate; CPR and First Aid certified (current through 2027-08).\nMEDICATION NOTES - explain every circled entry, refusal (R), hold (H) or other code\nDate Time Medication Code Reason / what was done / who was notified Time notified Initials\nTranscribed from the pharmacy medication profile of 11/25/2026 (Cobblestone Community Pharmacy (Synthetic)) and the\nprescribers' written instructions. Any change during the month: draw a line through the old entry, write D and the date, and start 11/27/2026\na new row on the next blank MAR page. The caregiver never changes a dose on their own.\nPrepared by (RN care manager) Date\nMonique Bellamy, RN, Care Manager, Juniper Lane Home Care (Synthetic)\nForm JLHC-MAR-01 (Rev. 06/2026) | Maya R. Ellison | DECEMBER 2026 | Printed 11/27/2026 by Monique Bellamy, RN Page 4 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

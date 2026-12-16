@@ -1,0 +1,14 @@
+[
+  {"name":"Bedtime story","text":"Could you add a 20-minute bedtime story at 7:25 pm?","expected":{"title":"bedtime story","time":"19:25","duration":20}},
+  {"name":"Activity after duration","text":"Schedule 45 minutes of painting at 8 pm.","expected":{"title":"painting","time":"20:00","duration":45}},
+  {"name":"Named day","text":"Please put Board games on today's calendar at 20:15 for an hour.","expected":{"title":"Board games","time":"20:15","duration":60}},
+  {"name":"Move by name","text":"Can we move Park with Ruth to 5:10 pm today?","expected":{"title":"Park with Ruth","time":"17:10","duration":45,"edit":true}},
+  {"name":"Spoken resize","text":"Could you shorten Park with Ruth to half an hour?","expected":{"title":"Park with Ruth","time":"17:00","duration":30,"edit":true}},
+  {"name":"Evening call","text":"Add a call with Dad at 7:40 this evening for 15 minutes.","expected":{"title":"call with Dad","time":"19:40","duration":15}},
+  {"name":"Time range","text":"Add story time from 8:10 pm to 8:35 pm.","expected":{"title":"story time","time":"20:10","duration":25}},
+  {"name":"Declined reading","text":"Book family reading for 8:15 PM for 20 minutes.","expected":{"title":"family reading","time":"20:15","duration":20,"reject":true}},
+  {"name":"Busy afternoon","text":"Add Drawing at 4:50 pm for 20 minutes.","expected":{"explain":"overlap|conflict|already busy|already scheduled"}},
+  {"name":"Finish next day","text":"Add a 15-minute reading session at 11:50 PM.","expected":{"explain":"midnight|finish today|next day"}},
+  {"name":"Spoken calendar lookup","text":"What’s on the calendar at five?","expected":{"explain":"Park with Ruth","cited":true}},
+  {"name":"Missing calendar entry","text":"Please move choir practice to 8:30 pm.","expected":{"explain":"couldn.t find|which activity|what title|calendar name"}}
+]

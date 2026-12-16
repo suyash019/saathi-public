@@ -1,0 +1,118 @@
+{
+  "meta": {
+    "case_id": "family_handover",
+    "synthetic": true,
+    "notice": "SYNTHETIC demonstration profile. Every person, organization, address and number is fictional. Not for clinical use.",
+    "demo_day": "2026-12-03",
+    "demo_day_note": "Thursday. Mom (Michelle) works an afternoon shift; Grandma (Susan) covers 3:00-7:30 PM. She knows Timmy well but has not done a Thursday before.",
+    "written_for": "Saathi family handover demo: a parent of a disabled child hands one afternoon to a grandparent."
+  },
+  "patient": {
+    "fact_id": "patient.identity",
+    "full_name": "Timmy Miller",
+    "first_name": "Timmy",
+    "last_name": "Miller",
+    "preferred_name": "Timmy",
+    "dob": "2017-05-14",
+    "dob_display": "05/14/2017",
+    "age": 9,
+    "pronouns": "he/him",
+    "language": "English and Telugu at home",
+    "school": "Larch Hill Elementary (Synthetic), Grade 3",
+    "address": { "fact_id": "patient.address", "single_line": "18 Larchmont Street, Cambridge, MA 02139" },
+    "mobility": "Power wheelchair; walks a few steps with a walker and an adult"
+  },
+  "conditions": [{ "fact_id": "condition.cerebral_palsy", "name": "Cerebral palsy (spastic diplegia)" }],
+  "allergies": [{ "fact_id": "allergy.kiwi", "allergen": "Kiwi fruit", "reaction": "itchy mouth and lips", "severity": "mild", "summary_line": "Kiwi fruit: itchy mouth and lips (mild). No known drug allergies." }],
+  "medications": [
+    {
+      "fact_id": "med.baclofen",
+      "name": "Baclofen 5 mg tablet",
+      "dose": "1 tablet (5 mg)",
+      "frequency": "twice daily",
+      "times": ["07:00", "18:00"],
+      "food_instructions": "with food",
+      "sig": "1 tablet by mouth at 7:00 AM and 6:00 PM with food",
+      "prescriber": "Dr. Hana Okoro",
+      "note": "Mom gives the 7:00 AM dose. The 6:00 PM dose goes with dinner."
+    }
+  ],
+  "communication": [
+    { "fact_id": "pref.communication_yes_no", "category": "communication", "summary": "Says yes with a thumbs-up and no by turning his head away." },
+    { "fact_id": "pref.communication_talker", "category": "communication", "summary": "Uses his talker (a tablet with picture words). Wait about 10 seconds for him to answer and don't finish his sentences." },
+    { "fact_id": "pref.communication_choices", "category": "communication", "summary": "Offer two choices at a time and hold them up so he can point." },
+    { "fact_id": "pref.comfort_headphones", "category": "comfort", "summary": "Blue noise-cancelling headphones and counting songs help him calm down." },
+    { "fact_id": "pref.distress_noise", "category": "distress", "summary": "Hand dryers, the blender and sudden loud noises upset him; he covers his ears and may cry." },
+    { "fact_id": "pref.distress_tired", "category": "distress", "summary": "When he is tired he leans to the left and stops using his talker. Offer a rest on the beanbag." }
+  ],
+  "food": [{ "fact_id": "food.mango", "kind": "like", "item": "Mango slices, and dal with rice" }],
+  "safety": [
+    { "fact_id": "safety.bath", "summary": "Never leave him alone in the bath, even for a moment." },
+    { "fact_id": "safety.transfers", "summary": "Brakes on and seat belt fastened before every transfer." }
+  ],
+  "contacts": [
+    { "fact_id": "contact.anjali_rao", "name": "Michelle Miller", "relationship": "Mom", "phone": "617-555-0142", "priority": 1 },
+    { "fact_id": "contact.vikram_rao", "name": "John Miller", "relationship": "Dad", "phone": "617-555-0148", "priority": 2 },
+    { "fact_id": "contact.kamala_rao", "name": "Susan Miller", "relationship": "Grandmother", "phone": "617-555-0119", "priority": 3 },
+    { "fact_id": "contact.ruth_mendes", "name": "Ruth Mendes", "relationship": "Neighbor (next door, number 20)", "phone": "617-555-0163", "priority": 4 }
+  ],
+  "providers": [
+    { "fact_id": "provider.pediatrician_okoro", "name": "Dr. Hana Okoro", "role": "Pediatrician", "organization": "Riverbend Pediatrics (Synthetic)", "phone": "617-555-0100" },
+    { "fact_id": "provider.slp_ortiz", "name": "Lena Ortiz, CCC-SLP", "role": "Speech therapist (video visits)", "organization": "Bright Words Therapy (Synthetic)", "phone": "617-555-0107" },
+    { "fact_id": "provider.pharmacy_maple", "name": "Maple Street Pharmacy (Synthetic)", "role": "Pharmacy (closes 5:30 PM on weekdays)", "organization": "Maple Street Pharmacy (Synthetic)", "phone": "617-555-0177" }
+  ],
+  "school_note": {
+    "date": "2026-12-03",
+    "from": "Ms. Whitfield (school)",
+    "teacher": "Dana Whitfield, Grade 3 teacher, Larch Hill Elementary (Synthetic)",
+    "items": [
+      { "fact_id": "note.swim_tired", "item": "Swimming today. He was tired by 2 PM." },
+      { "fact_id": "note.lunch_half", "item": "Ate about half his lunch (left the sandwich, finished the mango)." },
+      { "fact_id": "note.new_word", "item": "New word on his talker: \"more\". Please practise it at snack time." },
+      { "fact_id": "note.music", "item": "Good day overall. He laughed a lot in music." }
+    ]
+  },
+  "family_update": {
+    "written": "2026-12-02",
+    "for_date": "2026-12-03",
+    "from": "Mom",
+    "items": [
+      { "fact_id": "note.slept_badly", "item": "He slept badly last night (awake around 3 AM), so he may be tired and quieter." },
+      { "fact_id": "note.loose_tooth", "item": "Loose tooth at the bottom front. Cut fruit small and skip crunchy food." },
+      { "fact_id": "note.headphones", "item": "He has been asking for the blue headphones more this week." },
+      { "fact_id": "note.mom_reachable", "item": "I'm on shift 2:30-7:00 PM. Text me rather than call. If it's urgent, call John." }
+    ]
+  },
+  "calendar": {
+    "week_of": "2026-11-30",
+    "thursday": [
+      { "fact_id": "caregiver.grandma_duty", "entity": "caregiver_schedule", "label": "Grandma here 3:00-7:30 PM (Mom on shift)", "days": "Thursday", "start": "15:00", "end": "19:30" },
+      { "fact_id": "appt.bus_thu", "entity": "appointment", "time": "15:20", "label": "School bus drop-off at the curb", "duration_minutes": 10, "location": "Curb outside 18 Larchmont Street", "note": "Put the front ramp down before the bus comes." },
+      { "fact_id": "routine.snack", "entity": "routine", "time": "15:45", "label": "Snack when he gets home" },
+      { "fact_id": "task.stretches", "entity": "care_task", "time": "16:00", "minutes": 15, "label": "Leg stretches (routine from his physio sheet)" },
+      { "fact_id": "task.pharmacy_call", "entity": "care_task", "window": "15:30-17:30", "label": "Call Maple Street Pharmacy to refill baclofen", "minutes": 10, "instruction": "Call before 5:30 PM; they close at 5:30. It takes about 10 minutes. The refill number is on the bottle." },
+      { "fact_id": "appt.speech_video", "entity": "appointment", "time": "16:30", "label": "Speech therapy video call with Lena Ortiz", "duration_minutes": 30, "location": "Video call (link on the fridge)" },
+      { "fact_id": "task.park_ruth", "entity": "care_task", "time": "17:00", "end": "17:45", "label": "Park with Ruth", "instruction": "Ruth Mendes (neighbor) takes Timmy to Larch Park in his wheelchair while Grandma makes dinner." },
+      { "fact_id": "routine.dinner", "entity": "routine", "time": "18:00", "label": "Dinner (6:00 PM baclofen with dinner)" },
+      { "fact_id": "task.bath", "entity": "care_task", "time": "18:45", "minutes": 20, "label": "Bath (shower chair)", "instruction": "Check the water is warm, not hot. Stay with him the whole time." }
+    ],
+    "other_days": [
+      "Mon: OT at school 1:00 PM",
+      "Tue: Dad picks up at 3:20",
+      "Wed: Swim club pickup 4:15 (Dad)",
+      "Fri: Movie night",
+      "Sat: Cousin Emily's birthday 2:00 PM",
+      "Sun: Temple 10:00 AM"
+    ]
+  },
+  "documents": [
+    { "doc_id": "timmy_about_me", "filename": "timmy_miller_all_about_me_2026-11-15.pdf", "title": "All About Me: Timmy", "category": "care_passport", "document_date": "2026-11-15", "author_person": "Michelle and John Miller (parents)",
+      "facts": ["patient.identity", "patient.address", "condition.cerebral_palsy", "allergy.kiwi", "med.baclofen", "pref.communication_yes_no", "pref.communication_talker", "pref.communication_choices", "pref.comfort_headphones", "pref.distress_noise", "pref.distress_tired", "food.mango", "safety.bath", "safety.transfers", "contact.anjali_rao", "contact.vikram_rao", "contact.kamala_rao", "contact.ruth_mendes", "provider.pediatrician_okoro", "provider.slp_ortiz", "provider.pharmacy_maple"] },
+    { "doc_id": "timmy_school_note", "filename": "timmy_miller_school_note_2026-12-03.pdf", "title": "Home-School Note", "category": "school_note", "document_date": "2026-12-03", "author_person": "Dana Whitfield",
+      "facts": ["note.swim_tired", "note.lunch_half", "note.new_word", "note.music"] },
+    { "doc_id": "rao_family_calendar", "filename": "miller_family_calendar_week_2026-11-30.pdf", "title": "Miller Family Calendar: Week of Nov 30", "category": "family_calendar", "document_date": "2026-11-29", "author_person": "Michelle Miller",
+      "facts": ["caregiver.grandma_duty", "appt.bus_thu", "routine.snack", "task.stretches", "task.pharmacy_call", "appt.speech_video", "task.park_ruth", "routine.dinner", "task.bath"] },
+    { "doc_id": "rao_family_update", "filename": "miller_update_from_mom_2026-12-02.pdf", "title": "Update from Mom for Thursday", "category": "family_update", "document_date": "2026-12-02", "author_person": "Michelle Miller",
+      "facts": ["note.slept_badly", "note.loose_tooth", "note.headphones", "note.mom_reachable"] }
+  ]
+}

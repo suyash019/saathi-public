@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "synthetic": true,
+    "generated_for": "caregiver app demo - second-patient isolation test case",
+    "as_of": "2026-11-27",
+    "banner": "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "timezone": "America/New_York",
+    "schema_version": "1.0",
+    "patient_key": "harold",
+    "text_conventions": "ASCII only. Times in arrays are 24-hour HH:MM local time. Every fact object carries a fact_id '<entity>.<slug>'. Fact ids are scoped to THIS patient: some ids (patient.identity, med.acetaminophen, agency.juniper_lane, provider.care_manager_bellamy, appt.care_manager_visit) intentionally reuse ids that also exist in the Maya profile.",
+    "shared_with_other_patients": {
+      "agency": "Juniper Lane Home Care (Synthetic) also serves Maya R. Ellison (tools/docgen/canonical/maya.json)",
+      "staff": ["Monique Bellamy, RN (care manager)", "Celia Marchetti, HHA", "Patrice Dumont, HHA"]
+    }
+  },
+  "patient": {
+    "fact_id": "patient.identity",
+    "full_name": "Harold J. Bishop",
+    "legal_name": "Harold James Bishop",
+    "first_name": "Harold",
+    "last_name": "Bishop",
+    "preferred_name": "Harold",
+    "dob": "1942-06-09",
+    "dob_display": "06/09/1942",
+    "age": 84,
+    "sex": "Male",
+    "language": "English",
+    "marital_status": "Married",
+    "mrn": "SYN-000913",
+    "mrn_issuer": "Mystic Harbor Hospital (Synthetic)",
+    "agency_client_id": "JLHC-SYN-1184",
+    "address": {
+      "fact_id": "patient.address",
+      "street": "22 Wexley Terrace, Apt 1",
+      "city": "Somerville",
+      "state": "MA",
+      "zip": "02144",
+      "single_line": "22 Wexley Terrace, Apt 1, Somerville, MA 02144",
+      "home_type": "First-floor apartment in a two-family house; 4 front steps with handrails on both sides"
+    },
+    "phone": {
+      "fact_id": "patient.phone",
+      "home": "617-555-0173"
+    },
+    "living_situation": {
+      "fact_id": "patient.living_situation",
+      "summary": "Lives with his wife, Eleanor Bishop, who manages his pill packs and is home most of the day."
+    },
+    "payer": {
+      "fact_id": "patient.payer",
+      "primary": "Original Medicare Part A and Part B",
+      "medicare_number": "SYN-MBI-00-0913 (synthetic)",
+      "private_duty_care": "Private pay (hourly agency visits)"
+    },
+    "code_status": {
+      "fact_id": "patient.code_status",
+      "value": "DNR/DNI",
+      "detail": "Do not resuscitate; do not intubate; transfer to hospital is acceptable (MOLST signed 2026-09-15). Original MOLST is on the refrigerator door."
+    }
+  },
+  "conditions": [
+    {"fact_id": "condition.hfref", "name": "Chronic systolic (congestive) heart failure (ejection fraction 35%)", "icd10": "I50.22"},
+    {"fact_id": "condition.afib", "name": "Permanent atrial fibrillation", "icd10": "I48.21"},
+    {"fact_id": "condition.ckd3a", "name": "Chronic kidney disease, stage 3a", "icd10": "N18.31"}
+  ],
+  "allergies": [
+    {"fact_id": "allergy.codeine", "allergen": "Codeine", "reaction": "Severe nausea and vomiting", "severity": "moderate",
+     "summary_line": "Codeine - severe nausea and vomiting - moderate"}
+  ],
+  "diet": [
+    {"fact_id": "diet.sodium_2000", "summary_line": "Low sodium: no more than 2,000 mg sodium a day; no added salt at the table."},
+    {"fact_id": "diet.fluid_limit", "summary_line": "Fluid limit 1.5 liters (about 6 cups) a day from all drinks, soup and ice cream."}
+  ],
+  "medications": [
+    {"fact_id": "med.apixaban", "name": "Apixaban 2.5 mg tablet", "dose": "2.5 mg (1 tablet)", "route": "by mouth",
+     "frequency": "twice daily", "times": ["08:00", "20:00"], "prn": false, "purpose": "Stroke prevention (atrial fibrillation)",
+     "prescriber_fact_id": "provider.cardiology_achterberg",
+     "sig": "Take 1 tablet (2.5 mg) by mouth twice daily at 8 AM and 8 PM.",
+     "special_instructions": "Blood thinner: do not skip doses; no ibuprofen, naproxen or aspirin unless the cardiologist says so."},
+    {"fact_id": "med.metoprolol_succinate", "name": "Metoprolol succinate ER 25 mg tablet", "dose": "25 mg (1 tablet)", "route": "by mouth",
+     "frequency": "once daily in the morning", "times": ["08:00"], "prn": false, "purpose": "Heart failure and heart rate control",
+     "prescriber_fact_id": "provider.cardiology_achterberg",
+     "sig": "Take 1 tablet (25 mg) by mouth once daily at 8 AM. Do not crush or chew.",
+     "special_instructions": "Call the cardiology office if the pulse is below 50 or the top blood pressure number is below 90."},
+    {"fact_id": "med.furosemide", "name": "Furosemide 40 mg tablet", "dose": "40 mg (1 tablet)", "route": "by mouth",
+     "frequency": "once daily in the morning", "times": ["08:00"], "prn": false, "purpose": "Water pill (heart failure)",
+     "prescriber_fact_id": "provider.cardiology_achterberg",
+     "sig": "Take 1 tablet (40 mg) by mouth once daily at 8 AM."},
+    {"fact_id": "med.spironolactone", "name": "Spironolactone 25 mg tablet", "dose": "12.5 mg (1/2 tablet)", "route": "by mouth",
+     "frequency": "once daily in the morning", "times": ["08:00"], "prn": false, "purpose": "Heart failure",
+     "prescriber_fact_id": "provider.cardiology_achterberg",
+     "sig": "Take 1/2 tablet (12.5 mg) by mouth once daily at 8 AM."},
+    {"fact_id": "med.acetaminophen", "name": "Acetaminophen 500 mg tablet", "dose": "500 mg (1 tablet)", "route": "by mouth",
+     "frequency": "every 6 hours as needed for pain", "times": [], "prn": true, "prn_indication": "Pain or headache",
+     "prn_min_interval_hours": 6, "max_daily_dose": "3,000 mg in 24 hours", "purpose": "Pain (preferred over ibuprofen or naproxen)",
+     "prescriber_fact_id": "provider.pcp_halvorsen",
+     "sig": "Take 1 tablet (500 mg) by mouth every 6 hours as needed for pain. Do not take more than 3,000 mg in 24 hours."}
+  ],
+  "monitoring": [
+    {"fact_id": "monitor.daily_weight", "times": ["07:30"],
+     "summary_line": "Weigh every morning at 07:30 after urinating and before breakfast, same scale, and write it in the log.",
+     "call_rule": "Call the cardiology office for a gain of 2 lb in one day or 5 lb in one week."},
+    {"fact_id": "monitor.bp_pulse", "times": ["07:45"],
+     "summary_line": "Check blood pressure and pulse every morning at 07:45, seated, before morning medicines."}
+  ],
+  "functional_status": [
+    {"fact_id": "func.mobility", "summary_line": "Walks with a four-wheeled rollator indoors and outdoors; gets short of breath on more than one flight of stairs."},
+    {"fact_id": "func.bathing", "summary_line": "Showers on a shower chair with standby help."}
+  ],
+  "agency": {
+    "fact_id": "agency.juniper_lane",
+    "name": "Juniper Lane Home Care (Synthetic)",
+    "address": "1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+    "phone": "781-555-0160",
+    "after_hours_on_call": "781-555-0161",
+    "client_id": "JLHC-SYN-1184",
+    "care_manager_fact_id": "provider.care_manager_bellamy",
+    "service_start": "2026-11-30",
+    "services": "Hourly personal care, medication reminders, light housekeeping, low-sodium meal preparation and walking practice"
+  },
+  "caregivers": [
+    {"fact_id": "caregiver.weekday_aide", "name": "Patrice Dumont", "credentials": "HHA", "phone": "781-555-0166",
+     "days": ["Monday", "Wednesday", "Friday"], "start": "08:00", "end": "12:00", "start_date": "2026-11-30",
+     "summary_line": "Patrice Dumont, HHA: Monday, Wednesday and Friday 08:00-12:00, starting 11/30/2026."},
+    {"fact_id": "caregiver.saturday_aide", "name": "Celia Marchetti", "credentials": "HHA", "phone": "781-555-0165",
+     "days": ["Saturday"], "start": "09:00", "end": "12:00", "start_date": "2026-12-05",
+     "summary_line": "Celia Marchetti, HHA: Saturday 09:00-12:00, starting 12/05/2026."}
+  ],
+  "care_tasks": [
+    {"fact_id": "care.morning_meds_reminder", "summary_line": "08:00 remind Harold to take his morning pill pack and record it (Eleanor fills the pack)."},
+    {"fact_id": "care.weight_log_review", "summary_line": "Review the weight and blood pressure log at the start of each visit; call the care manager if any reading meets a call rule."},
+    {"fact_id": "care.shower", "summary_line": "Shower on the shower chair on Monday and Friday with standby help."},
+    {"fact_id": "care.walk", "summary_line": "Walk with the rollator for 10 minutes during each visit, resting as needed."}
+  ],
+  "appointments": [
+    {"fact_id": "appt.care_manager_visit", "status": "scheduled", "type": "Agency RN care manager supervisory visit",
+     "date": "2026-12-10", "day": "Thursday", "time": "13:30", "duration_minutes": 45,
+     "location": "Home - 22 Wexley Terrace, Apt 1, Somerville, MA 02144", "provider_fact_id": "provider.care_manager_bellamy",
+     "summary_line": "Care manager visit Thursday 12/10/2026 at 1:30 PM at home."},
+    {"fact_id": "appt.cardiology", "status": "scheduled", "type": "Cardiology follow-up",
+     "date": "2026-12-14", "day": "Monday", "time": "10:00", "duration_minutes": 30,
+     "location": "Mystic Valley Heart Associates (Synthetic), 210 Holloway Street, Suite 300, Medford, MA 02155",
+     "provider_fact_id": "provider.cardiology_achterberg", "transport": "Son Thomas drives",
+     "summary_line": "Cardiology follow-up with Dr. Achterberg Monday 12/14/2026 at 10:00 AM (bring the weight log)."}
+  ],
+  "contacts": [
+    {"fact_id": "contact.eleanor_bishop", "name": "Eleanor Bishop", "relationship": "Wife (lives with Harold)", "priority": 1,
+     "phone_home": "617-555-0173", "phone_mobile": "617-555-0180"},
+    {"fact_id": "contact.thomas_bishop", "name": "Thomas Bishop", "relationship": "Son; health care proxy agent", "priority": 2,
+     "phone_mobile": "617-555-0181", "email": "thomas.bishop@example.com", "city": "Medford, MA"}
+  ],
+  "providers": [
+    {"fact_id": "provider.cardiology_achterberg", "name": "Samuel Achterberg, MD", "specialty": "Cardiology",
+     "organization": "Mystic Valley Heart Associates (Synthetic)", "address": "210 Holloway Street, Suite 300, Medford, MA 02155",
+     "phone": "617-555-0174", "fax": "617-555-0175", "npi": "0000000000 (synthetic)"},
+    {"fact_id": "provider.pcp_halvorsen", "name": "Oren Halvorsen, MD", "specialty": "Family medicine (primary care)",
+     "organization": "Lowell Street Family Medicine (Synthetic)", "address": "61 Dunmore Street, Somerville, MA 02144",
+     "phone": "617-555-0176", "fax": "617-555-0177", "npi": "0000000000 (synthetic)"},
+    {"fact_id": "provider.pharmacy_marlowe", "name": "Marlowe Square Pharmacy (Synthetic)", "type": "Pharmacy",
+     "address": "9 Marlowe Square, Somerville, MA 02143", "phone": "617-555-0178"},
+    {"fact_id": "provider.hospital_mystic_harbor", "name": "Mystic Harbor Hospital (Synthetic)", "type": "Hospital",
+     "address": "300 Harborview Parkway, Medford, MA 02155", "phone": "617-555-0179", "notes": "Preferred hospital"},
+    {"fact_id": "provider.care_manager_bellamy", "name": "Monique Bellamy, RN", "type": "Agency RN care manager",
+     "organization": "Juniper Lane Home Care (Synthetic)", "phone": "781-555-0162", "email": "monique.bellamy@example.org"}
+  ],
+  "safety_precautions": [
+    {"fact_id": "safety.heart_failure_signs", "summary_line": "Call the cardiology office the same day for weight gain (2 lb in a day or 5 lb in a week), new ankle swelling, more shortness of breath or needing more pillows to sleep. Call 911 for chest pain, severe shortness of breath or fainting."},
+    {"fact_id": "safety.bleeding_apixaban", "summary_line": "On apixaban (blood thinner): report nosebleeds that do not stop, blood in urine or stool, black stools or a fall with a head bump; call 911 for a head injury."},
+    {"fact_id": "safety.fall_risk", "summary_line": "Fall risk: rollator within reach, brakes locked before sitting, non-skid shoes, night lights on."}
+  ],
+  "advance_directives": [
+    {"fact_id": "advance.molst", "summary_line": "MOLST signed 2026-09-15: DNR/DNI; transfer to hospital acceptable. Original on the refrigerator door."},
+    {"fact_id": "advance.health_care_proxy", "summary_line": "Health care proxy agent: Thomas Bishop (son), 617-555-0181."}
+  ],
+  "documents": [
+    {"doc_id": "harold_med_list", "filename": "harold_bishop_medication_list_2026-11-20.pdf",
+     "title": "Current Medication List", "category": "medication_list", "document_date": "2026-11-20",
+     "author_org": "Lowell Street Family Medicine (Synthetic)", "author_person": "Oren Halvorsen, MD",
+     "facts": ["patient.identity", "patient.address", "allergy.codeine", "med.apixaban", "med.metoprolol_succinate",
+               "med.furosemide", "med.spironolactone", "med.acetaminophen", "provider.pcp_halvorsen",
+               "provider.cardiology_achterberg", "provider.pharmacy_marlowe", "condition.hfref", "condition.afib",
+               "condition.ckd3a"]},
+    {"doc_id": "harold_plan_of_care", "filename": "harold_bishop_agency_plan_of_care_2026-11-25.pdf",
+     "title": "Client Plan of Care", "category": "agency_plan_of_care", "document_date": "2026-11-25",
+     "author_org": "Juniper Lane Home Care (Synthetic)", "author_person": "Monique Bellamy, RN",
+     "facts": ["patient.identity", "patient.address", "patient.living_situation", "agency.juniper_lane",
+               "caregiver.weekday_aide", "caregiver.saturday_aide", "care.morning_meds_reminder",
+               "care.weight_log_review", "care.shower", "care.walk", "monitor.daily_weight", "monitor.bp_pulse",
+               "diet.sodium_2000", "diet.fluid_limit", "appt.care_manager_visit", "appt.cardiology",
+               "safety.heart_failure_signs", "safety.fall_risk", "func.mobility", "provider.care_manager_bellamy",
+               "patient.code_status"]},
+    {"doc_id": "harold_emergency_sheet", "filename": "harold_bishop_emergency_information_2026-11-25.pdf",
+     "title": "Emergency Information Sheet", "category": "emergency_information", "document_date": "2026-11-25",
+     "author_org": "Juniper Lane Home Care (Synthetic)", "author_person": "Monique Bellamy, RN",
+     "facts": ["patient.identity", "patient.address", "patient.phone", "patient.code_status", "advance.molst",
+               "advance.health_care_proxy", "condition.hfref", "condition.afib", "condition.ckd3a", "allergy.codeine",
+               "med.apixaban", "med.metoprolol_succinate", "med.furosemide", "med.spironolactone", "med.acetaminophen",
+               "contact.eleanor_bishop", "contact.thomas_bishop", "provider.cardiology_achterberg",
+               "provider.pcp_halvorsen", "provider.hospital_mystic_harbor", "safety.bleeding_apixaban", "agency.juniper_lane"]}
+  ]
+}

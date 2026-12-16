@@ -1,0 +1,9 @@
+# Generated fixtures and media are binary: never convert line endings (fixture checksums depend on exact bytes).
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.docx binary
+*.mp4 binary
+*.woff2 binary

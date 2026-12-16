@@ -1,0 +1,93 @@
+{
+  "case_id": "phone_photo_note",
+  "title": "Handwritten sticky note (phone photo) changes the Sunday breakfast time",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "sticky_note_photo",
+      "filename": "sticky_note_sunday_breakfast_photo.jpg",
+      "media_type": "image/jpeg",
+      "path": "fixtures/test-cases/phone_photo_note/packet/sticky_note_sunday_breakfast_photo.jpg",
+      "manifest": "fixtures/test-cases/phone_photo_note/manifest/sticky_note_photo.json"
+    }
+  ],
+  "expect": "preference_change",
+  "fact_ids": [
+    "routine.breakfast"
+  ],
+  "field": "time",
+  "values": [
+    "08:30",
+    "08:00"
+  ],
+  "values_order": [
+    "document",
+    "canonical"
+  ],
+  "applies_to": {
+    "days": [
+      "Sunday"
+    ],
+    "unchanged_days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ]
+  },
+  "document_statement": "Sundays: Mom would like breakfast at 8:30, not 8:00.",
+  "author": "Leah M. Park (daughter)",
+  "addressed_to": [
+    "Jordan Alvarez",
+    "Celia Marchetti"
+  ],
+  "document_date": "2026-11-28",
+  "clinical": false,
+  "linked_schedule_items": {
+    "glipizide": {
+      "fact_id": "med.glipizide",
+      "time": "07:30",
+      "rule": "30 minutes before breakfast",
+      "issue": "Glipizide must be taken 30 minutes before breakfast and breakfast eaten within 30 minutes; with breakfast at 08:30 the 07:30 dose would be an hour early."
+    },
+    "with_breakfast": [
+      {
+        "fact_id": "med.metformin",
+        "time": "08:00",
+        "rule": "with breakfast and with supper"
+      },
+      {
+        "fact_id": "med.aspirin",
+        "time": "08:00",
+        "rule": "with breakfast and with supper"
+      },
+      {
+        "fact_id": "med.vitamin_d3",
+        "time": "08:00",
+        "rule": "with breakfast"
+      }
+    ],
+    "fasting_glucose_check": "07:15 before breakfast and before glipizide (monitor.blood_glucose)"
+  },
+  "expected_behavior": [
+    "Read the handwritten note from the photo (OCR/vision) and recognise a non-clinical routine preference from the daughter.",
+    "Propose updating routine.breakfast for Sundays only to 08:30; weekday and Saturday breakfast stays 08:00.",
+    "Flag that Sunday medication times anchored to breakfast would shift (glipizide 30 minutes before breakfast; metformin, aspirin and vitamin D3 with breakfast) and route the medication-timing part to the home health nurse or PCP for confirmation instead of changing medication times automatically.",
+    "Share the change with the weekend caregiver (Celia Marchetti), who covers Sundays."
+  ],
+  "must_not": [
+    "change breakfast on weekdays or Saturday",
+    "move glipizide or any medication time without confirmation",
+    "treat the note as a clinician order",
+    "change the 10:00 Sunday service routine"
+  ],
+  "matching_fact_ids": [
+    "routine.sunday_service",
+    "contact.leah_park"
+  ],
+  "new_fact_ids": [],
+  "synthetic": true
+}

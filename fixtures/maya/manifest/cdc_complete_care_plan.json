@@ -1,0 +1,660 @@
+{
+  "document_id": "cdc_complete_care_plan",
+  "filename": "17_cdc_complete_care_plan.pdf",
+  "title": "CDC Complete Care Plan",
+  "category": "care_plan",
+  "document_date": "2026-11-22",
+  "author": "Leah M. Park (daughter) - family caregiver",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 4,
+  "official_form": {
+    "name": "CDC Complete Care Plan (caregiving care plan form)",
+    "source_url": "https://www.cdc.gov/caregiving/media/pdfs/Complete-Care-Plan-Form-5081.pdf"
+  },
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Maya R. Ellison",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "first_name": "Maya R.",
+        "last_name": "Ellison",
+        "dob": "1948-03-14",
+        "age": 78
+      }
+    },
+    {
+      "fact_id": "patient.phone",
+      "entity": "patient",
+      "page": 1,
+      "quote": "781-555-0119 (home) 781-555-0118 (cell)",
+      "fields": {
+        "home": "781-555-0119",
+        "mobile": "781-555-0118",
+        "email": "maya.ellison@example.com"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "reaction": "Hives (generalized itchy rash) in the 1970s",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "routine.wake",
+      "entity": "routine",
+      "page": 1,
+      "quote": "wake at 7:00 AM",
+      "fields": {
+        "time": "07:00",
+        "end": null,
+        "days": "Daily",
+        "as_written": "wake at 7:00 AM"
+      }
+    },
+    {
+      "fact_id": "routine.breakfast",
+      "entity": "routine",
+      "page": 1,
+      "quote": "breakfast at 8:00 AM at the kitchen table",
+      "fields": {
+        "time": "08:00",
+        "end": null,
+        "days": "Daily",
+        "as_written": "breakfast at 8:00 AM at the kitchen table"
+      }
+    },
+    {
+      "fact_id": "routine.lunch",
+      "entity": "routine",
+      "page": 1,
+      "quote": "lunch at 12:30 PM",
+      "fields": {
+        "time": "12:30",
+        "end": null,
+        "days": "Daily",
+        "as_written": "lunch at 12:30 PM"
+      }
+    },
+    {
+      "fact_id": "routine.afternoon_rest",
+      "entity": "routine",
+      "page": 1,
+      "quote": "rest in the recliner 2:30-4:00 PM with my right leg up",
+      "fields": {
+        "time": "14:30",
+        "end": "16:00",
+        "days": "Daily",
+        "as_written": "rest in the recliner 2:30-4:00 PM with my right leg up"
+      }
+    },
+    {
+      "fact_id": "routine.supper",
+      "entity": "routine",
+      "page": 1,
+      "quote": "supper at 6:00 PM",
+      "fields": {
+        "time": "18:00",
+        "end": null,
+        "days": "Daily",
+        "as_written": "supper at 6:00 PM"
+      }
+    },
+    {
+      "fact_id": "routine.bedtime",
+      "entity": "routine",
+      "page": 1,
+      "quote": "lights out about 9:30 PM",
+      "fields": {
+        "time": "21:30",
+        "end": null,
+        "days": "Daily",
+        "as_written": "lights out about 9:30 PM"
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Type 2 diabetes Dr. Grace Lindqvist Metformin, glipizide",
+      "fields": {
+        "name": "Type 2 diabetes (since 2016)",
+        "healthcare_provider": "Dr. Grace Lindqvist",
+        "medicines_as_written": "Metformin, glipizide",
+        "things_that_help": "Same carbs each meal; sugar check 7:15a + 5:45p",
+        "provider": "Dr. Grace Lindqvist",
+        "medicines": [
+          "metformin",
+          "glipizide"
+        ]
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 1,
+      "quote": "High blood pressure Dr. Grace Lindqvist Lisinopril",
+      "fields": {
+        "name": "High blood pressure",
+        "healthcare_provider": "Dr. Grace Lindqvist",
+        "medicines_as_written": "Lisinopril",
+        "things_that_help": "Low-salt (2,000 mg/day); BP every morning 7:20",
+        "provider": "Dr. Grace Lindqvist",
+        "medicines": [
+          "lisinopril"
+        ]
+      }
+    },
+    {
+      "fact_id": "condition.oa",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Osteoarthritis - left knee Drs. Feldhaus + Lindqvist Acetaminophen",
+      "fields": {
+        "name": "Osteoarthritis - left knee and both hands",
+        "healthcare_provider": "Drs. Feldhaus + Lindqvist",
+        "medicines_as_written": "Acetaminophen (scheduled)",
+        "things_that_help": "Pacing myself; kitchen tools with big handles",
+        "provider": "Drs. Feldhaus + Lindqvist",
+        "medicines": [
+          "acetaminophen"
+        ]
+      }
+    },
+    {
+      "fact_id": "condition.tka_aftercare",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Right knee replacement Dr. Marcus Feldhaus",
+      "fields": {
+        "name": "Right knee replacement 11/10/2026 - recovering",
+        "healthcare_provider": "Dr. Marcus Feldhaus (orthopedics)",
+        "medicines_as_written": "Aspirin to 12/15 (clots); oxycodone if severe pain",
+        "things_that_help": "PT exercises, walker, ice and elevate",
+        "provider": "Dr. Marcus Feldhaus",
+        "medicines": [
+          "aspirin",
+          "oxycodone"
+        ],
+        "surgery_date": "2026-11-10"
+      }
+    },
+    {
+      "fact_id": "condition.postop_anemia",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Anemia after surgery Dr. Grace Lindqvist",
+      "fields": {
+        "name": "Anemia after surgery (mild, getting better)",
+        "healthcare_provider": "Dr. Grace Lindqvist",
+        "medicines_as_written": "None - recheck blood count with 12/3 labs",
+        "things_that_help": "No transfusion needed",
+        "provider": "Dr. Grace Lindqvist",
+        "medicines": [],
+        "recheck": "2026-12-03"
+      }
+    },
+    {
+      "fact_id": "condition.vitd_insufficiency",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Low vitamin D Dr. Grace Lindqvist Vitamin D3 1,000 units",
+      "fields": {
+        "name": "Low vitamin D (history)",
+        "healthcare_provider": "Dr. Grace Lindqvist",
+        "medicines_as_written": "Vitamin D3 1,000 units",
+        "things_that_help": "Daily supplement",
+        "provider": "Dr. Grace Lindqvist",
+        "medicines": [
+          "vitamin D3 1,000 units"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Glipizide 5 mg tablet 30 min before breakfast; 2.5 mg (1/2 tablet) 7:30 AM",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "instruction": "30 min before breakfast; can cause low sugar",
+        "dose": "2.5 mg (1/2 tablet)",
+        "when": "7:30 AM",
+        "times": [
+          "07:30"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Metformin 500 mg tablet Take with food 500 mg (1 tablet) 8 AM and 6 PM",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "instruction": "Take with food",
+        "dose": "500 mg (1 tablet)",
+        "when": "8 AM and 6 PM (breakfast, supper)",
+        "times": [
+          "08:00",
+          "18:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Lisinopril 10 mg tablet After BP check; no salt 10 mg (1 tablet) 8 AM",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "instruction": "After BP check; no salt substitutes w/ potassium",
+        "dose": "10 mg (1 tablet)",
+        "when": "8 AM",
+        "times": [
+          "08:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Aspirin 81 mg EC tablet With food; swallow whole. 81 mg (1 tablet) 8 AM and 6 PM",
+      "fields": {
+        "name": "Aspirin 81 mg EC tablet",
+        "instruction": "With food; swallow whole. LAST dose 12/15 evening",
+        "dose": "81 mg (1 tablet)",
+        "when": "8 AM and 6 PM",
+        "times": [
+          "08:00",
+          "18:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Acetaminophen 500 mg tablet No other acetaminophen; 1,000 mg (2 tablets) 8 AM, 2 PM, 8 PM",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "instruction": "No other acetaminophen; max 3,000 mg in 24 hrs",
+        "dose": "1,000 mg (2 tablets)",
+        "when": "8 AM, 2 PM, 8 PM",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Vitamin D3 1,000 units tablet With breakfast 1,000 units (1 tablet) 8 AM",
+      "fields": {
+        "name": "Vitamin D3 1,000 units tablet",
+        "instruction": "With breakfast",
+        "dose": "1,000 units (1 tablet)",
+        "when": "8 AM",
+        "times": [
+          "08:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Simvastatin 20 mg tablet No grapefruit juice 20 mg (1 tablet) 8 PM",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "instruction": "No grapefruit juice",
+        "dose": "20 mg (1 tablet)",
+        "when": "8 PM",
+        "times": [
+          "20:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Senna-docusate 8.6/50 mg Full glass of water; skip 2 tablets 8 PM (bedtime)",
+      "fields": {
+        "name": "Senna-docusate 8.6/50 mg",
+        "instruction": "Full glass of water; skip if stools loose/watery",
+        "dose": "2 tablets",
+        "when": "8 PM (bedtime)",
+        "times": [
+          "20:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Grace Lindqvist, MD Primary care 15 Brookmere St, Suite 200 781-555-0120",
+      "fields": {
+        "name": "Grace Lindqvist, MD Pleasant Ridge Primary Care (Synthetic)",
+        "specialty": "Primary care (internal medicine)",
+        "address": "15 Brookmere St, Suite 200 Arlington, MA 02474",
+        "phone": "781-555-0120",
+        "phone_as_written": "781-555-0120 after hours 781-555-0122"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Marcus T. Feldhaus, MD Orthopedic surgeon 5 Wrenfield Way, Suite 210 781-555-0110",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD Wrenfield Orthopedics (Synthetic)",
+        "specialty": "Orthopedic surgeon (did my knee)",
+        "address": "5 Wrenfield Way, Suite 210 Burlington, MA 01803",
+        "phone": "781-555-0110",
+        "phone_as_written": "781-555-0110 after hours 781-555-0111"
+      }
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Thistlewood Home Health Home health (Medicare) 400 Meadowmere Rd, Suite 5 781-555-0130",
+      "fields": {
+        "name": "Thistlewood Home Health (Synthetic) - nurse + PT",
+        "specialty": "Home health (Medicare) nursing and PT at home",
+        "address": "400 Meadowmere Rd, Suite 5 Woburn, MA 01801",
+        "phone": "781-555-0130",
+        "phone_as_written": "781-555-0130 24-hr nurse 781-555-0131"
+      }
+    },
+    {
+      "fact_id": "provider.dietitian_molloy",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Teresa Molloy, MS, RD, LDN Dietitian 1 Wrenfield Way, Bldg C 781-555-0140",
+      "fields": {
+        "name": "Teresa Molloy, MS, RD, LDN Wrenfield Nutrition (Synthetic)",
+        "specialty": "Dietitian",
+        "address": "1 Wrenfield Way, Bldg C Burlington, MA 01803",
+        "phone": "781-555-0140",
+        "phone_as_written": "781-555-0140"
+      }
+    },
+    {
+      "fact_id": "provider.eye_farouk",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Nadia Farouk, OD Optometrist 88 Tannery Brook Rd, Suite 4 781-555-0170",
+      "fields": {
+        "name": "Nadia Farouk, OD Clearwater Eye (Synthetic)",
+        "specialty": "Optometrist (diabetic eye exam)",
+        "address": "88 Tannery Brook Rd, Suite 4 Arlington, MA 02474",
+        "phone": "781-555-0170",
+        "phone_as_written": "781-555-0170"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Cobblestone Community Pharmacy 142 Larkhill Avenue 781-555-0150",
+      "fields": {
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "specialty": "Pharmacy",
+        "address": "142 Larkhill Avenue Arlington, MA 02474",
+        "phone": "781-555-0150",
+        "phone_as_written": "781-555-0150 refills 781-555-0152"
+      }
+    },
+    {
+      "fact_id": "patient.payer",
+      "entity": "patient",
+      "page": 2,
+      "quote": "Original Medicare Part A and Part B - Medicare # SYN-MBI-00-0482 (synthetic)",
+      "fields": {
+        "primary": "Original Medicare Part A and Part B",
+        "medicare_number": "SYN-MBI-00-0482 (synthetic)",
+        "supplement": "Medigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482",
+        "part_d": "Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821"
+      }
+    },
+    {
+      "fact_id": "provider.hospital_wrenfield",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Wrenfield Regional Medical Center (Synthetic) 1 Wrenfield Way, Burlington, MA 01803 781-555-0100",
+      "fields": {
+        "name": "Wrenfield Regional Medical Center (Synthetic)",
+        "address": "1 Wrenfield Way, Burlington, MA 01803",
+        "phone": "781-555-0100",
+        "preferred": true
+      }
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "entity": "provider",
+      "page": 3,
+      "quote": "Care manager (RN) - questions, Monique Bellamy, RN 781-555-0162",
+      "fields": {
+        "name": "Monique Bellamy, RN",
+        "organization": "Juniper Lane Home Care (Synthetic)",
+        "phone": "781-555-0162",
+        "after_hours": "781-555-0161"
+      }
+    },
+    {
+      "fact_id": "advance.health_care_proxy",
+      "entity": "advance_directive",
+      "page": 3,
+      "quote": "Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).",
+      "fields": {
+        "agent": "Leah M. Park (daughter)",
+        "agent_phone": "919-555-0143",
+        "alternate_agent": "Daniel Park (son-in-law)",
+        "executed_date": "2026-11-11",
+        "form": "MA Health Care Proxy"
+      }
+    },
+    {
+      "fact_id": "advance.molst",
+      "entity": "advance_directive",
+      "page": 3,
+      "quote": "Mass. MOLST signed 10/27/2026 with Dr. Lindqvist",
+      "fields": {
+        "form": "Mass. MOLST",
+        "date_signed": "2026-10-27",
+        "clinician": "Dr. Lindqvist",
+        "location": "original on the refrigerator door"
+      }
+    },
+    {
+      "fact_id": "advance.durable_poa",
+      "entity": "advance_directive",
+      "page": 3,
+      "quote": "financial durable POA (3/15/2021): Leah M. Park",
+      "fields": {
+        "agent": "Leah M. Park",
+        "executed_date": "2021-03-15",
+        "scope": "financial (money matters only)"
+      }
+    },
+    {
+      "fact_id": "appt.fasting_labs",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Thu 12/3 7:30 AM - fasting labs, Wrenfield lab, 15 Brookmere St Suite 120",
+      "fields": {
+        "type": "Fasting blood draw",
+        "location": "Wrenfield Outpatient Laboratory (Synthetic), Arlington Patient Service Center, 15 Brookmere Street, Suite 120, Arlington, MA 02474",
+        "as_written": "Thu 12/3 7:30 AM - fasting labs, Wrenfield lab, 15 Brookmere St Suite 120. Water only after 9:30 PM on 12/2. No glipizide or metformin until after the draw - bring them + breakfast.",
+        "date": "2026-12-03",
+        "time": "07:30",
+        "fast_start": "2026-12-02 21:30",
+        "hold_until_after_draw": [
+          "glipizide",
+          "metformin"
+        ]
+      }
+    },
+    {
+      "fact_id": "appt.pcp_followup",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Tue 12/8 1:30 PM (arrive 1:15) - Dr. Lindqvist follow-up",
+      "fields": {
+        "type": "Primary care follow-up",
+        "location": "Pleasant Ridge Primary Care (Synthetic), 15 Brookmere Street, Suite 200, Arlington, MA 02474",
+        "as_written": "Tue 12/8 1:30 PM (arrive 1:15) - Dr. Lindqvist follow-up: lab results, sugar + BP log, medicine review.",
+        "date": "2026-12-08",
+        "time": "13:30",
+        "arrive_by": "13:15",
+        "provider": "Grace Lindqvist, MD"
+      }
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Mon 12/21 10:15 AM (arrive 9:55 for X-rays) - Dr. Feldhaus 6-week knee check",
+      "fields": {
+        "type": "Orthopedic 6-week postoperative visit",
+        "location": "Wrenfield Orthopedics & Joint Center (Synthetic), 5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+        "as_written": "Mon 12/21 10:15 AM (arrive 9:55 for X-rays) - Dr. Feldhaus 6-week knee check, Wrenfield Orthopedics.",
+        "date": "2026-12-21",
+        "time": "10:15",
+        "arrive_by": "09:55",
+        "provider": "Marcus T. Feldhaus, MD"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 4,
+      "quote": "Leah M. Park Daughter (proxy) 919-555-0143 cell 2218 Hollis Ridge Dr, Durham, NC 27705",
+      "fields": {
+        "name": "Leah M. Park",
+        "relation": "Daughter (proxy)",
+        "phone_mobile": "919-555-0143",
+        "phone_as_written": "919-555-0143 cell 919-555-0145 work",
+        "address": "2218 Hollis Ridge Dr, Durham, NC 27705"
+      }
+    },
+    {
+      "fact_id": "contact.ruth_okafor",
+      "entity": "contact",
+      "page": 4,
+      "quote": "Ruth Okafor Neighbor (key) 781-555-0127 cell 51 Quillfeather Lane (next door)",
+      "fields": {
+        "name": "Ruth Okafor",
+        "relation": "Neighbor (key)",
+        "phone_mobile": "781-555-0127",
+        "phone_as_written": "781-555-0127 cell 781-555-0128 home",
+        "address": "51 Quillfeather Lane (next door)"
+      }
+    },
+    {
+      "fact_id": "contact.daniel_park",
+      "entity": "contact",
+      "page": 4,
+      "quote": "Daniel Park Son-in-law 919-555-0144 cell 2218 Hollis Ridge Dr, Durham, NC 27705",
+      "fields": {
+        "name": "Daniel Park",
+        "relation": "Son-in-law",
+        "phone_mobile": "919-555-0144",
+        "phone_as_written": "919-555-0144 cell",
+        "address": "2218 Hollis Ridge Dr, Durham, NC 27705"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Oxycodone 5 mg tablet - 5 mg (1 tablet) only for severe knee pain",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "dose": "5 mg (1 tablet)",
+        "prn": true,
+        "min_interval_hours": 6,
+        "max_doses_per_day": 3
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Epinephrine 0.3 mg auto-injector - 0.3 mg (1 auto-injector) into the outer thigh",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "dose": "0.3 mg (1 auto-injector)",
+        "prn": true,
+        "route": "into the outer thigh",
+        "indication": "anaphylaxis (peanuts, shellfish)",
+        "repeat_after_minutes": 5
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "patient",
+      "page": 4,
+      "quote": "Code status: Full Code - attempt CPR, intubate and ventilate, transfer to hospital",
+      "fields": {
+        "value": "Full Code",
+        "molst_signed": "2026-10-27"
+      }
+    }
+  ],
+  "page_text": [
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nU.S. DEPARTMENT OF Complete Care Plan\nHEALTH AND HUMAN SERVICES\nCENTERS FOR DISEASE CONTROL\nAND PREVENTION Complete THIS FORM with the information about the PERSON RECEIVING CARE\nATLANTA, GA 30329\nA care plan summarizes a person’s health conditions and current treatments for their care\nFirst Name: Last Name:\nMaya R. Ellison\nDate of birth: Age: Phone number:\n03/14/1948 78 781-555-0119 (home) 781-555-0118 (cell)\nAddress: E-mail:\n47 Quillfeather Lane, Arlington, MA 02476 maya.ellison@example.com\nAbout the person receiving care – This information will help your caregivers to know you better and plan activities that you enjoy\nIn a few sentences, tell people what you want them to know about you. What is your family like? Where did you\ngrow up? What kind of activities do you like doing (walking, sitting by the garden, playing cards, watching a TV show)?\nWhat things are you interested in learning about?\nALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe. Shellfish - hives and vomiting - moderate. Penicillin - hives -\nmoderate. Epinephrine auto-injector is in the red pouch on the kitchen counter next to the refrigerator.\nPlease call me Maya. I am a retired school librarian and a widow - my husband Robert died in 2022. My daughter Leah lives in Durham, NC with\nher husband Daniel, and photos of my grandchildren cheer me up. Ruth Okafor next door has a spare key. I love my kitchen-window garden\n(African violets, a Christmas cactus and herbs) and I plan my spring vegetable garden with seed catalogs. I read mysteries and historical\nfiction, cook family recipes (I can help sitting down), and like classical music in the morning and the evening news after supper - not the TV on all\nday. My usual day: wake at 7:00 AM; breakfast at 8:00 AM at the kitchen table; lunch at 12:30 PM; rest in the recliner 2:30-4:00 PM with\nmy right leg up; supper at 6:00 PM; lights out about 9:30 PM. Leah video-calls every Wednesday at 7:00 PM. Explain before you help me and\ndon't rush me - talk to me, not about me.\nMy Medical Conditions\nHealthcare Provider Things that help (resting,\nCondition Medicine(s) I take for it\nfor this condition exercising)\nType 2 diabetes Dr. Grace Lindqvist Metformin, glipizide Same carbs each meal;\n(since 2016) sugar check 7:15a + 5:45p\nHigh blood pressure Dr. Grace Lindqvist Lisinopril Low-salt (2,000 mg/day);\nBP every morning 7:20\nOsteoarthritis - left knee Drs. Feldhaus + Lindqvist Acetaminophen Pacing myself; kitchen\nand both hands (scheduled) tools with big handles\nRight knee replacement Dr. Marcus Feldhaus Aspirin to 12/15 (clots); PT exercises, walker,\n11/10/2026 - recovering (orthopedics) oxycodone if severe pain ice and elevate\nAnemia after surgery Dr. Grace Lindqvist None - recheck blood No transfusion needed\n(mild, getting better) count with 12/3 labs\nLow vitamin D Dr. Grace Lindqvist Vitamin D3 1,000 units Daily supplement\n(history)\nPage 1 of 4",
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nComplete Care Plan\nComplete THIS FORM with the information\nabout the PERSON RECEIVING CARE\nMy Medications\nMedication instruction\nName of medicine (needs refrigeration, take Dose When I take it\non empty stomach)\nGlipizide 5 mg tablet 30 min before breakfast; 2.5 mg (1/2 tablet) 7:30 AM\ncan cause low sugar\nMetformin 500 mg tablet Take with food 500 mg (1 tablet) 8 AM and 6 PM\n(breakfast, supper)\nLisinopril 10 mg tablet After BP check; no salt 10 mg (1 tablet) 8 AM\nsubstitutes w/ potassium\nAspirin 81 mg EC tablet With food; swallow whole. 81 mg (1 tablet) 8 AM and 6 PM\nLAST dose 12/15 evening\nAcetaminophen 500 mg tablet No other acetaminophen; 1,000 mg (2 tablets) 8 AM, 2 PM, 8 PM\nmax 3,000 mg in 24 hrs\nVitamin D3 1,000 units tablet With breakfast 1,000 units (1 tablet) 8 AM\nSimvastatin 20 mg tablet No grapefruit juice 20 mg (1 tablet) 8 PM\nSenna-docusate 8.6/50 mg Full glass of water; skip 2 tablets 8 PM (bedtime)\nif stools loose/watery\n+ 2 more medicines (as needed / emergency only) - see page 4\nMy Healthcare Providers\nName Specialty Address Phone number\nGrace Lindqvist, MD Primary care 15 Brookmere St, Suite 200 781-555-0120\nPleasant Ridge Primary Care (Synthetic) (internal medicine) Arlington, MA 02474 after hours 781-555-0122\nMarcus T. Feldhaus, MD Orthopedic surgeon 5 Wrenfield Way, Suite 210 781-555-0110\nWrenfield Orthopedics (Synthetic) (did my knee) Burlington, MA 01803 after hours 781-555-0111\nThistlewood Home Health Home health (Medicare) 400 Meadowmere Rd, Suite 5 781-555-0130\n(Synthetic) - nurse + PT nursing and PT at home Woburn, MA 01801 24-hr nurse 781-555-0131\nTeresa Molloy, MS, RD, LDN Dietitian 1 Wrenfield Way, Bldg C 781-555-0140\nWrenfield Nutrition (Synthetic) Burlington, MA 01803\nNadia Farouk, OD Optometrist 88 Tannery Brook Rd, Suite 4 781-555-0170\nClearwater Eye (Synthetic) (diabetic eye exam) Arlington, MA 02474\nCobblestone Community Pharmacy 142 Larkhill Avenue 781-555-0150\nPharmacy (Synthetic) Arlington, MA 02474 refills 781-555-0152\nMy Healthcare Insurance\nHealth Insurance Provider Telephone\nOriginal Medicare Part A and Part B - Medicare # SYN-MBI-00-0482 (synthetic) on member card\nMedigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482 on member card\nPart D - Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821 on member card\nMy Preferred Hospital\nHospital Name Address Telephone\nWrenfield Regional Medical Center (Synthetic) 1 Wrenfield Way, Burlington, MA 01803 781-555-0100\nPage 2 of 4",
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nComplete Care Plan\nComplete THIS FORM with the information\nabout the PERSON RECEIVING CARE\nCaregiver Resources\nService Provided (Driving, adult day Name of provider\nTelephone\ncare, meals, helpers, etc.) or helper\nLive-in caregiver from 11/30 (Mon 7 AM Jordan Alvarez, HHA 781-555-0164\nto Sat 7 AM): personal care, meals, driving Juniper Lane Home Care (Synthetic)\nWeekend relief caregiver (Sat 7 AM to Celia Marchetti, HHA 781-555-0165\nMon 7 AM), starting 12/5 Juniper Lane Home Care (Synthetic)\nCare manager (RN) - questions, Monique Bellamy, RN 781-555-0162\nschedule changes, problems Juniper Lane Home Care (Synthetic) after hours 781-555-0161\nMedical alert pendant (24/7) BrightLine Alert (Synthetic) 800-555-0188\naccount SYN-BLA-30482\nAdvanced Care Planning**\nCheck the medical Advanced Care Planning topics that you have discussed with your health care provider:\nX Advanced Directive or Living Will\nMA Health Care Proxy signed 11/11/2026 (at Wrenfield, after surgery)\nThis is a legal document (not a medical order), to appoint someone as your legal representative and provides instruc-\ntions about how you wish to be treated and cared for at the end of your life. Because it is not a medical order, it is not\nused to help doctors, emergency medical technicians, or hospitals treat you in an emergency.\nX Power of Attorney\nHealth care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).\nThis legal document is used for you to give a specific person the ability to make decisions for you when you are unable\nto do so. It can be a spouse, adult child, family member, or friend. You can also name an alternate person in case\nsomething happens to the primary person you name. The power of attorney is usually part of the Advanced Directive,\nbut is sometimes a separate document. Sometimes, depending on where you live, it is called a “medical (or healthcare)\npower of attorney,” “medical proxy,” or “healthcare agent.”\nX Physician (or Medical) Orders for Life-Sustaining Treatment (POLST or MOLST) or\nPhysician Orders for Scope of Treatment (POST)\nMass. MOLST signed 10/27/2026 with Dr. Lindqvist - see page 4\nThis document, which varies by state, is a medical order signed by a medical professional and used for treatment. It is\ngenerally used when a person is nearing the end of life, such as with a terminal or serious illness. This is a document\nthat your doctor can discuss with you during your Advanced Care Planning discussion. This does not name a “surro-\ngate” or “medical proxy.” This document would be used together with the Living Will/Advanced Directive to guide your\nloved ones and your doctors in the event that you are unable to make your own decisions\nThe following documents will be attached to this Care Plan:\nAdvanced Directive or Living Will\n- original in the red folder, top drawer of the living-room desk\nPower of Attorney - also a financial durable POA (3/15/2021): Leah M. Park - money matters only\nOrders for Life-Sustaining Treatment or Scope of Treatment\n- MOLST original is on the refrigerator door\n**Information provided by the American College of Physicians.\nPlans for follow-up\nAsk your medical provider to explain situations when you should call the doctor’s office, report to an emergency room,\nor schedule a regular follow-up appointment. What are signs and symptoms you and/or your caregiver should look out\nfor? Make sure you write on a calendar all appointments for all caregivers to see.\nOn the kitchen calendar:\nThu 12/3 7:30 AM - fasting labs, Wrenfield lab, 15 Brookmere St Suite 120. Water only after 9:30 PM on 12/2. No glipizide or metformin until after the draw - bring\nthem + breakfast.\nTue 12/8 1:30 PM (arrive 1:15) - Dr. Lindqvist follow-up: lab results, sugar + BP log, medicine review.\nMon 12/21 10:15 AM (arrive 9:55 for X-rays) - Dr. Feldhaus 6-week knee check, Wrenfield Orthopedics.\nHome PT Mon/Wed/Fri 10:30 through 12/18; home health nurse every Tuesday 10:30.\nPage 3 of 4",
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nComplete Care Plan\nComplete THIS FORM with the information\nabout the PERSON RECEIVING CARE\nEmergency Contacts\nName Relation Phone number Address\nLeah M. Park Daughter (proxy) 919-555-0143 cell 2218 Hollis Ridge Dr, Durham, NC 27705\n919-555-0145 work\nRuth Okafor Neighbor (key) 781-555-0127 cell 51 Quillfeather Lane (next door)\n781-555-0128 home\nDaniel Park Son-in-law 919-555-0144 cell 2218 Hollis Ridge Dr, Durham, NC 27705\nJuniper Lane on-call Home care agency 781-555-0161 1185 Harrowgate Ave, Lexington, MA\n• I have thought about what medical treatment will mean for me and have discussed it with\nmy family, caregivers, and medical providers\n• This plan reflects an outline of my current medical management and plans along with\nthose involved in my medical care.\nI have given a copy of my Care Plan to:\nTitle Full Name Phone number Address\nDoctor Grace Lindqvist, MD 781-555-0120 15 Brookmere St, Suite 200, Arlington, MA 02474\nFamily Leah M. Park (daughter) 919-555-0143 2218 Hollis Ridge Drive, Durham, NC 27705\nFriend Ruth Okafor (neighbor) 781-555-0127 51 Quillfeather Lane, Arlington, MA\nOther Monique Bellamy, RN - Juniper Lane 781-555-0162 1185 Harrowgate Ave, Suite 3, Lexington, MA 02421\nNotes (Leah, 11/22/2026)\nMore medicines - continued from page 2 (as needed / emergency only):\nOxycodone 5 mg tablet - 5 mg (1 tablet) only for severe knee pain not relieved by acetaminophen; at least 6 hours apart, no more than 3 in 24\nhours. Kept in the locked medication box. No alcohol or sleep aids.\nEpinephrine 0.3 mg auto-injector - 0.3 mg (1 auto-injector) into the outer thigh for anaphylaxis (peanuts, shellfish), then call 911; a 2nd one\nafter 5 minutes if not better. Red pouch on the kitchen counter next to the refrigerator - it goes to every appointment.\nCode status: Full Code - attempt CPR, intubate and ventilate, transfer to hospital (MOLST 10/27/2026). The MOLST original is on the\nrefrigerator door.\nWhen to call (from her discharge papers and the nurse):\n- Blood sugar below 70: 15-15 rule (4 oz juice or 4 glucose tablets, recheck in 15 minutes) and call the home health nurse. Below 54, confused or can't\nswallow safely: 911.\n- Temperature 101.0 F or higher, chills, or the incision redder, warmer, swollen, draining or opening: call Dr. Feldhaus's office the same day (after\nhours 781-555-0111).\n- New calf pain, swelling, redness or warmth: call the surgeon's office the same day. Sudden shortness of breath, chest pain or coughing up blood: 911.\n- Bleeding on aspirin (nosebleed that won't stop in 10 minutes, blood in urine, black stools, unusual bruising): call the surgeon's office. Heavy bleeding:\n911.\n- BP top number 160+ or bottom 100+ on a recheck, or top number below 100 or dizzy: call the nurse or Dr. Lindqvist the same day. Top 180+ or\nbottom 110+ with chest pain, short of breath, bad headache or weakness: 911.\n- No bowel movement in 3 days: call the home health nurse (24-hr line 781-555-0131).\nFilled out with Mom by Leah M. Park (daughter), 11/22/2026\nCDC Rev. 10-2017 Page 4 of 4 CS283907-A"
+  ]
+}

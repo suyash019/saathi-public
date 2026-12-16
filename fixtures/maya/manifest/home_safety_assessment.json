@@ -1,0 +1,392 @@
+{
+  "document_id": "home_safety_assessment",
+  "filename": "09_home_safety_assessment.pdf",
+  "title": "Home Safety Assessment",
+  "category": "safety_assessment",
+  "document_date": "2026-11-17",
+  "author": "Monique Bellamy, RN, Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 5,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client: Maya R. Ellison | DOB: 03/14/1948 | Age: 78 | Client ID: JLHC-SYN-1127",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "agency_client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476",
+        "home_type": "Two-story Cape-style single-family home that she owns",
+        "cross_street_for_ems": "Between Larkhill Avenue and Tannery Brook Road"
+      }
+    },
+    {
+      "fact_id": "patient.living_situation",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Lives independently in her own single-family home in Arlington, MA. Before surgery she lived alone and was fully independent.",
+      "fields": {
+        "lived_alone_before_surgery": true,
+        "pets": "None",
+        "daughter_staying": "2026-11-12 to 2026-11-29",
+        "live_in_caregiver_start": "2026-11-30",
+        "sleeping_arrangement": "Maya sleeps in the first-floor bedroom; caregiver uses the second-floor bedroom and bathroom"
+      }
+    },
+    {
+      "fact_id": "func.morse_history_of_falling",
+      "entity": "fall_risk_item",
+      "page": 1,
+      "quote": "History of falling (past 3 months) No - no falls 0",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "item": "History of falling (past 3 months)",
+        "response": "No",
+        "detail": "No falls",
+        "score": 0
+      }
+    },
+    {
+      "fact_id": "func.morse_secondary_diagnosis",
+      "entity": "fall_risk_item",
+      "page": 1,
+      "quote": "Secondary diagnosis Yes - more than one medical diagnosis 15",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "item": "Secondary diagnosis",
+        "response": "Yes",
+        "detail": "More than one medical diagnosis",
+        "score": 15
+      }
+    },
+    {
+      "fact_id": "func.morse_ambulatory_aid",
+      "entity": "fall_risk_item",
+      "page": 1,
+      "quote": "Ambulatory aid Crutches/cane/walker - rolling walker 15",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "item": "Ambulatory aid",
+        "response": "Crutches/cane/walker",
+        "detail": "Rolling walker",
+        "score": 15
+      }
+    },
+    {
+      "fact_id": "func.morse_iv_access",
+      "entity": "fall_risk_item",
+      "page": 1,
+      "quote": "IV or saline lock No - none 0",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "item": "IV or saline lock",
+        "response": "No",
+        "detail": "None",
+        "score": 0
+      }
+    },
+    {
+      "fact_id": "func.morse_gait",
+      "entity": "fall_risk_item",
+      "page": 1,
+      "quote": "Gait Impaired - pushes up from chair arms; relies on walker for balance 20",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "item": "Gait",
+        "response": "Impaired",
+        "detail": "Pushes up from chair arms; relies on walker for balance",
+        "score": 20
+      }
+    },
+    {
+      "fact_id": "func.morse_mental_status",
+      "entity": "fall_risk_item",
+      "page": 1,
+      "quote": "Mental status Oriented to own ability - knows her limits and asks for help 0",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "item": "Mental status",
+        "response": "Oriented to own ability",
+        "detail": "Knows her limits and asks for help",
+        "score": 0
+      }
+    },
+    {
+      "fact_id": "func.morse_total",
+      "entity": "fall_risk_score",
+      "page": 1,
+      "quote": "Morse Fall Scale 50 - high fall risk.",
+      "fields": {
+        "instrument": "Morse Fall Scale",
+        "total": 50,
+        "risk_level": "High fall risk",
+        "risk_cutoffs": "0-24 low risk; 25-44 moderate risk; 45 or higher high risk (agency policy)"
+      }
+    },
+    {
+      "fact_id": "safety.fall_risk",
+      "entity": "safety_precaution",
+      "page": 1,
+      "quote": "High fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights on, pendant worn, standby for walking and stairs.",
+      "fields": {
+        "risk_level": "High",
+        "morse_total": 50,
+        "measures": [
+          "Rolling walker within reach at all times, including at the bedside at night",
+          "Keep walkways clear of cords, clutter and rugs",
+          "Non-skid closed-back footwear; no socks alone on floors",
+          "Night lights on in bedroom, hallway and bathroom",
+          "Medical alert pendant worn at all times",
+          "Standby supervision for walking, showers and the front steps",
+          "Sit to dress; use grab bars and the raised toilet seat",
+          "If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager"
+        ]
+      }
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 2,
+      "quote": "Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her own using armrests.",
+      "fields": {
+        "device": "Front-wheeled rolling walker",
+        "transfers": "Independent with armrests and walker",
+        "stairs": "3 front steps with handrail, standby assist",
+        "driving": "Not driving",
+        "weight_bearing": "as tolerated, right leg",
+        "supervision": "supervision for walking"
+      }
+    },
+    {
+      "fact_id": "pt.precautions",
+      "entity": "physical_therapy_precaution",
+      "page": 2,
+      "quote": "Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.",
+      "fields": {
+        "items": [
+          "Do not put a pillow or towel roll under the knee when resting or sleeping; keep the knee straight (the roll is used only during short arc quads, then removed)",
+          "No kneeling on the right knee",
+          "Do not twist or pivot on the right leg; take small steps to turn",
+          "Sit in firm chairs with armrests; avoid low soft couches",
+          "No tub baths, hot tubs or swimming until the surgeon clears the incision",
+          "Wear supportive closed-back non-skid shoes or slippers",
+          "No driving until cleared by the surgeon"
+        ]
+      }
+    },
+    {
+      "fact_id": "pt.stairs",
+      "entity": "physical_therapy_precaution",
+      "page": 2,
+      "quote": "Front steps: use the handrail, go up with the left leg first and down with the right leg first, one step at a time, with the caregiver standing one step below her.",
+      "fields": {
+        "entry": "front entry",
+        "up_first": "left leg",
+        "down_first": "right leg",
+        "caregiver_position": "one step below"
+      }
+    },
+    {
+      "fact_id": "func.vision",
+      "entity": "functional_status",
+      "page": 2,
+      "quote": "Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic retinopathy on last dilated exam (2025-12-09).",
+      "fields": {
+        "glasses": "progressive",
+        "cataracts": "early, both eyes, not limiting",
+        "retinopathy": "none on last dilated exam 2025-12-09"
+      }
+    },
+    {
+      "fact_id": "safety.home_steps",
+      "entity": "home_safety_finding",
+      "page": 2,
+      "quote": "Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail and is not used.",
+      "fields": {
+        "entrance": "front entry",
+        "steps": 3,
+        "handrail": "right side going up",
+        "side_door": "2 steps, no rail, not used",
+        "porch_light": "timer from 16:30",
+        "ice_melt": "kept by the front door"
+      }
+    },
+    {
+      "fact_id": "safety.winter",
+      "entity": "home_safety_finding",
+      "page": 2,
+      "quote": "No walking outdoors on snow or ice; a contracted snow service clears the driveway and front steps, and the caregiver spreads ice melt on the steps before any outing.",
+      "fields": {
+        "snow_service": "Brookside Snow Removal (Synthetic), 781-555-0175",
+        "outdoor_walking": "none on snow or ice",
+        "ice_melt": "caregiver spreads ice melt on the steps before any outing"
+      }
+    },
+    {
+      "fact_id": "safety.home_layout",
+      "entity": "home_safety_finding",
+      "page": 2,
+      "quote": "Maya lives on the first floor (bedroom, full bathroom, kitchen, living room); she does not use the basement or second-floor stairs during recovery.",
+      "fields": {
+        "living_floor": "first floor",
+        "rooms_used": [
+          "bedroom",
+          "full bathroom",
+          "kitchen",
+          "living room"
+        ],
+        "walker_path": "at least 36 inches wide",
+        "bed_height_in": 21,
+        "recliner": "firm seat and armrests",
+        "laundry": "basement (caregiver only)"
+      }
+    },
+    {
+      "fact_id": "safety.rugs_cords",
+      "entity": "home_safety_finding",
+      "page": 2,
+      "quote": "Throw rugs removed 11/14/2026 and lamp and phone cords secured along walls.",
+      "fields": {
+        "throw_rugs_removed": "2026-11-14",
+        "cords": "secured along walls"
+      }
+    },
+    {
+      "fact_id": "safety.bathroom_equipment",
+      "entity": "home_safety_finding",
+      "page": 3,
+      "quote": "First-floor bathroom: grab bars in the shower and beside the toilet (installed 11/06/2026), raised toilet seat with arms, shower chair with back, handheld shower and non-slip mat.",
+      "fields": {
+        "grab_bars": "shower and beside the toilet, installed 2026-11-06",
+        "raised_toilet_seat": "with arms",
+        "shower_chair": "with back",
+        "handheld_shower": true,
+        "non_slip_mat": true,
+        "water_heater_f": 120,
+        "pendant": "waterproof, stays on in the shower"
+      }
+    },
+    {
+      "fact_id": "safety.lighting",
+      "entity": "home_safety_finding",
+      "page": 3,
+      "quote": "Night lights in the bedroom, hallway and bathroom; lamp and cordless phone within reach of the bed.",
+      "fields": {
+        "night_lights": [
+          "bedroom",
+          "hallway",
+          "bathroom"
+        ],
+        "bedside": "lamp with a touch base and cordless phone",
+        "switches": "reachable at room entrances"
+      }
+    },
+    {
+      "fact_id": "safety.smoke_co",
+      "entity": "home_safety_finding",
+      "page": 4,
+      "quote": "Smoke and carbon monoxide alarms on both floors tested 11/14/2026; fire extinguisher under the kitchen sink.",
+      "fields": {
+        "floors": "both",
+        "tested": "2026-11-14",
+        "extinguisher": "under the kitchen sink",
+        "test_schedule": "monthly (first Monday)",
+        "battery_change": "March and November"
+      }
+    },
+    {
+      "fact_id": "func.dme",
+      "entity": "durable_medical_equipment",
+      "page": 4,
+      "quote": "Equipment: rolling walker, shower chair, handheld shower, grab bars, raised toilet seat with arms, reacher, sock aid, long-handled sponge and shoehorn, cold packs, medical alert pendant, bedside chime.",
+      "fields": {
+        "items": [
+          "Front-wheeled rolling walker",
+          "Shower chair with back",
+          "Handheld shower head",
+          "Grab bars in the shower and beside the toilet",
+          "Raised toilet seat with arms",
+          "Reacher",
+          "Sock aid",
+          "Long-handled sponge",
+          "Long-handled shoehorn",
+          "Two reusable cold packs",
+          "Medical alert pendant",
+          "Bedside wireless chime",
+          "Locked medication box",
+          "Weekly AM/PM pill organizer",
+          "Home glucose meter",
+          "Automatic upper-arm blood pressure cuff"
+        ]
+      }
+    },
+    {
+      "fact_id": "safety.emergency_plan",
+      "entity": "safety_precaution",
+      "page": 4,
+      "quote": "Emergency: call 911, then the agency on-call line (781-555-0161) and Leah (919-555-0143). Full Code. MOLST is on the refrigerator door.",
+      "fields": {
+        "first_call": "911",
+        "agency_on_call": "781-555-0161",
+        "family": "Leah M. Park 919-555-0143",
+        "code_status": "Full Code",
+        "molst_location": "refrigerator door",
+        "measures": [
+          "Address for 911: 47 Quillfeather Lane, Arlington, between Larkhill Avenue and Tannery Brook Road",
+          "Give EMTs the emergency information sheet, medication list and MOLST from the refrigerator door",
+          "Preferred hospital: Wrenfield Regional Medical Center (Synthetic)",
+          "Unlock the front door and turn on the porch light for EMS"
+        ]
+      }
+    },
+    {
+      "fact_id": "contact.medical_alert",
+      "entity": "contact",
+      "page": 4,
+      "quote": "BrightLine Alert (Synthetic) monitoring center Medical alert pendant service (24/7) 800-555-0188 Account SYN-BLA-30482",
+      "fields": {
+        "name": "BrightLine Alert (Synthetic) monitoring center",
+        "phone": "800-555-0188",
+        "account": "SYN-BLA-30482",
+        "service": "Medical alert pendant service (24/7)"
+      }
+    },
+    {
+      "fact_id": "safety.home_recommendations",
+      "entity": "home_safety_recommendation",
+      "page": 5,
+      "quote": "Recommended: add a second handrail on the left side of the front steps (Leah arranging), add a motion-sensor night light in the kitchen, and move everyday kitchen items to counter height.",
+      "fields": {
+        "items": [
+          "second handrail on the left side of the front steps (Leah arranging)",
+          "motion-sensor night light in the kitchen",
+          "move everyday kitchen items to counter height"
+        ],
+        "status": "Open as of 2026-11-17"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nClient Services - RN Care Management\njuniperlane.office@example.org\nPrivate-duty home care | License SYN-HCA-0193 (synthetic)\nHOME SAFETY ASSESSMENT Assessment date 11/17/2026\nVisit type Initial, in home\nEnvironmental walkthrough and fall-risk screen - initial in-home visit\nClient ID JLHC-SYN-1127\nAssessor Monique Bellamy, RN\nClient: Maya R. Ellison | DOB: 03/14/1948 | Age: 78 | Client ID: JLHC-SYN-1127\nA. CLIENT AND HOME\nAddress 47 Quillfeather Lane, Arlington, MA 02476\nDirections for EMS Between Larkhill Avenue and Tannery Brook Road\nType of home Two-story Cape-style single-family home that she owns\nHome phone 781-555-0119\nPets in home None\nPresent at visit Maya R. Ellison (client); Leah M. Park (daughter)\nLiving situation. Lives independently in her own single-family home in Arlington, MA. Before surgery she lived alone and\nwas fully independent. Her daughter, Leah M. Park, has stayed with her since discharge on 11/12/2026 and returns home\non 11/29/2026. Juniper Lane interim hourly visits start 11/18/2026; a live-in caregiver (to be assigned) starts Monday\n11/30/2026 at 7:00 AM. Maya sleeps in the first-floor bedroom; caregiver uses the second-floor bedroom and bathroom.\nReason for assessment. Home safety walkthrough before private-duty services begin, after a right total knee arthroplasty\non 11/10/2026 and hospital discharge on 11/12/2026. Each room Maya uses was walked with her and her daughter; she\ndemonstrated walking with her walker between the bedroom, bathroom, kitchen and living room.\nB. FALL RISK SCREEN - MORSE FALL SCALE\nFalls history: No falls in the past 12 months (reported 11/17/2026).\nItem Finding Points\nHistory of falling (past 3 months) No - no falls 0\nSecondary diagnosis Yes - more than one medical diagnosis 15\nAmbulatory aid Crutches/cane/walker - rolling walker 15\nIV or saline lock No - none 0\nGait Impaired - pushes up from chair arms; relies on walker for balance 20\nMental status Oriented to own ability - knows her limits and asks for help 0\nTotal score High fall risk 50\nScoring: history of falling no 0 / yes 25; secondary diagnosis no 0 / yes 15; ambulatory aid none, bed rest or nurse assist 0 / crutches, cane or walker 15 / furniture 30; IV or\nsaline lock no 0 / yes 20; gait normal, bed rest or wheelchair 0 / weak 10 / impaired 20; mental status oriented to own ability 0 / overestimates or forgets limitations 15. Risk\nlevels: 0-24 low risk; 25-44 moderate risk; 45 or higher high risk (agency policy).\nInstrument: Morse Fall Scale. Morse JM, Morse RM, Tylko SJ. Canadian Journal on Aging 1989;8(4):366-377. Re-laid out by the agency; not the publisher's form.\nFall risk result\nMorse Fall Scale 50 - high fall risk. High fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights\non, pendant worn, standby for walking and stairs.\nJLHC Form HS-300 Home Safety Assessment (Rev. 03/2026) Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 | Assessed 11/17/2026 Juniper Lane Home Care (Synthetic)\nC. MOBILITY, PRECAUTIONS AND SENSES\nMobility Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision;\nstandby assist on the 3 front steps; transfers on her own using armrests.\nWeight bearing Weight bearing as tolerated on the right leg; use the rolling walker for all walking until the physical therapist\nclears a cane.\nKnee precautions Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on\nthe right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.\nSteps Front steps: use the handrail, go up with the left leg first and down with the right leg first, one step at a time,\nwith the caregiver standing one step below her.\nVision Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic retinopathy on\nlast dilated exam (2025-12-09).\nHearing Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.\nNight-time Continent of bladder and bowel; gets up about once a night to urinate using her walker.\nCognition Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.\nD. ROOM-BY-ROOM WALKTHROUGH\nYes = meets the safety item; No = hazard found (see recommendations in section G); N/A = not applicable during recovery.\n1. Exterior, entrances and steps\nEntrances: Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail\nand is not used.\nItem checked Yes No N/A Findings / action\nEntry steps have a sturdy handrail [X] [ ] [ ] Front entry: 3 steps, handrail on the right going up.\nHandrails on both sides of entry steps [ ] [X] [ ] No rail on the left side going up. Add a second handrail\n(recommendation 1).\nSecond exit safe to use [ ] [X] [ ] Side door: 2 steps, no rail. Not to be used.\nEntrance lit after dark [X] [ ] [ ] Porch light on a timer from 4:30 PM.\nSnow and ice removal arranged [X] [ ] [ ] Snow service: Brookside Snow Removal (Synthetic), 781-555-0175;\nice melt kept by the front door.\nHome easy for EMS to find and enter [X] [ ] [ ] Between Larkhill Avenue and Tannery Brook Road. Neighbor Ruth\nOkafor keeps a spare house key.\nWinter: No walking outdoors on snow or ice; a contracted snow service clears the driveway and front steps, and the\ncaregiver spreads ice melt on the steps before any outing.\n2. Living room, hallway and floors\nLayout: Maya lives on the first floor (bedroom, full bathroom, kitchen, living room); she does not use the basement or\nsecond-floor stairs during recovery.\nRugs and cords: Throw rugs removed 11/14/2026 and lamp and phone cords secured along walls.\nItem checked Yes No N/A Findings / action\nClear walker path, at least 36 inches wide [X] [ ] [ ] Between bedroom, bathroom, kitchen and living room.\nThrow rugs removed or secured [X] [ ] [ ] Removed 11/14/2026.\nCords kept out of walkways [X] [ ] [ ] Lamp and phone cords secured along walls.\nFloors free of clutter [X] [ ] [ ] Keep the floor clear of shoes, bags and laundry baskets.\nFirm chair with armrests [X] [ ] [ ] Recliner with firm seat and armrests in the living room; avoid low soft\ncouches.\nLight switches reachable at room entrances [X] [ ] [ ] Reachable at room entrances.\nNight light in hallway [X] [ ] [ ] In place.\nJLHC Form HS-300 Home Safety Assessment (Rev. 03/2026) Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 | Assessed 11/17/2026 Juniper Lane Home Care (Synthetic)\n3. Kitchen\nItem checked Yes No N/A Findings / action\nEveryday items within easy reach [ ] [X] [ ] Move everyday kitchen items to counter height (recommendation 3).\nNight lighting in kitchen [ ] [X] [ ] Add a motion-sensor night light (recommendation 2).\nFire extinguisher present [X] [ ] [ ] Under the kitchen sink.\nEmergency papers posted [X] [ ] [ ] Emergency information sheet, medication list and MOLST on the\nrefrigerator door.\nAllergy emergency kit located [X] [ ] [ ] Epinephrine twin pack in the red pouch on the kitchen counter next\nto the refrigerator.\nLow blood sugar supplies on hand [X] [ ] [ ] Glucose tablets (4 g each) in the kitchen drawer and on the\nnightstand; 4 oz juice boxes in the refrigerator door.\n4. Bathroom (first floor)\nEquipment: First-floor bathroom: grab bars in the shower and beside the toilet (installed 11/06/2026), raised toilet seat with\narms, shower chair with back, handheld shower and non-slip mat.\nItem checked Yes No N/A Findings / action\nGrab bars at toilet and in shower [X] [ ] [ ] Installed 11/06/2026.\nRaised toilet seat [X] [ ] [ ] With arms.\nShower seat and handheld shower [X] [ ] [ ] Shower chair with back; handheld shower.\nNon-slip surface in shower [X] [ ] [ ] Non-slip mat.\nHot water 120 F or lower [X] [ ] [ ] Water heater set to 120 F.\nNight light in bathroom [X] [ ] [ ] In place.\nAlert device usable in shower [X] [ ] [ ] Pendant is waterproof and stays on in the shower.\nTub bathing [ ] [ ] [X] No tub baths, hot tubs or swimming until the surgeon clears the\nincision.\n5. Bedroom (first floor) and lighting\nLighting: Night lights in the bedroom, hallway and bathroom; lamp and cordless phone within reach of the bed.\nItem checked Yes No N/A Findings / action\nBedroom on the main living floor [X] [ ] [ ] First-floor bedroom; no stairs needed.\nBed height suits transfers [X] [ ] [ ] Bed height 21 inches; transfers on her own using armrests.\nLamp and phone within reach of bed [X] [ ] [ ] Bedside lamp with a touch base; cordless phone.\nNight light in bedroom [X] [ ] [ ] In place.\nWalker at the bedside at night [X] [ ] [ ] Gets up about once a night to urinate using her walker.\nGlucose tablets at the bedside [X] [ ] [ ] On the nightstand.\n6. Interior stairs, basement and second floor\nItem checked Yes No N/A Findings / action\nClient uses interior stairs [ ] [ ] [X] Does not use the basement or second-floor stairs during recovery.\nLaundry on the client's living floor [ ] [ ] [X] Washer and dryer in the basement (caregiver only).\nLive-in caregiver sleeping area [X] [ ] [ ] Second-floor bedroom and bathroom.\nJLHC Form HS-300 Home Safety Assessment (Rev. 03/2026) Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 | Assessed 11/17/2026 Juniper Lane Home Care (Synthetic)\n7. Fire, carbon monoxide and medication storage\nAlarms: Smoke and carbon monoxide alarms on both floors tested 11/14/2026; fire extinguisher under the kitchen sink.\nItem checked Yes No N/A Findings / action\nSmoke alarm on each floor [X] [ ] [ ] Both floors; tested 11/14/2026.\nCarbon monoxide alarm on each floor [X] [ ] [ ] Both floors; tested 11/14/2026.\nAlarm testing schedule [X] [ ] [ ] Test alarms monthly (first Monday); replace batteries in March and\nNovember.\nOpioid stored locked [X] [ ] [ ] Locked medication box; nurse counts tablets weekly.\nE. DURABLE MEDICAL EQUIPMENT AND SAFETY DEVICES IN THE HOME\nPresent: Equipment: rolling walker, shower chair, handheld shower, grab bars, raised toilet seat with arms, reacher, sock\naid, long-handled sponge and shoehorn, cold packs, medical alert pendant, bedside chime.\nIn Equipment Use / location In Equipment Use / location\nhome home\n[X] Front-wheeled rolling All walking; within reach at all [X] Long-handled shoehorn Shoes\nwalker times, including at the bedside at\nnight\n[X] Shower chair with back Seated showers, first-floor [X] Two reusable cold packs Knee icing; rotate in the freezer\nbathroom\n[X] Handheld shower head Seated showers [X] Medical alert pendant Worn at all times, including in the\nshower\n[X] Grab bars in the shower Installed 11/06/2026 [X] Bedside wireless chime Calls for help at night\nand beside the toilet\n[X] Raised toilet seat with arms First-floor bathroom [X] Locked medication box Oxycodone\n[X] Reacher Lower-body dressing [X] Weekly AM/PM pill Filled by the home health nurse\norganizer\n[X] Sock aid Lower-body dressing [X] Home glucose meter Glucose checks twice daily\n[X] Long-handled sponge Washing lower legs and feet [X] Automatic upper-arm blood Blood pressure once daily\npressure cuff\nAdditional equipment needed: none at this visit. Home modifications are listed in section G.\nF. EMERGENCY READINESS\nEmergency: call 911, then the agency on-call line (781-555-0161) and Leah (919-555-0143). Full Code. MOLST is on\nthe refrigerator door.\n• Address for 911: 47 Quillfeather Lane, Arlington, between Larkhill Avenue and Tannery Brook Road\n• Give EMTs the emergency information sheet, medication list and MOLST from the refrigerator door\n• Preferred hospital: Wrenfield Regional Medical Center (Synthetic)\n• Unlock the front door and turn on the porch light for EMS\nEmergency contact / service Role Phone Other\nBrightLine Alert (Synthetic) monitoring center Medical alert pendant service (24/7) 800-555-0188 Account SYN-BLA-30482\nLeah M. Park (daughter, health care proxy) Priority 1 contact 919-555-0143 Work 919-555-0145\nRuth Okafor (neighbor) Spare house key 781-555-0127 Home 781-555-0128\nJuniper Lane on-call line 24 hours a day, 7 days a week 781-555-0161 Office 781-555-0160\nMedical alert: Pendant worn around the neck at all times, including in the shower. Pressing it connects to the monitoring center, which calls 911 if\nneeded and then Leah and Ruth.\nJLHC Form HS-300 Home Safety Assessment (Rev. 03/2026) Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 | Assessed 11/17/2026 Juniper Lane Home Care (Synthetic)\nG. FINDINGS, RECOMMENDATIONS AND PLAN\nRecommended: add a second handrail on the left side of the front steps (Leah arranging), add a motion-sensor\nnight light in the kitchen, and move everyday kitchen items to counter height.\n# Recommendation Area Status\n1 Add a second handrail on the left side of the front steps Entrance (front steps) Open as of 11/17/2026; Leah\narranging\n2 Add a motion-sensor night light in the kitchen Kitchen Open as of 11/17/2026\n3 Move everyday kitchen items to counter height Kitchen Open as of 11/17/2026\nFall precautions for all caregivers\n• Rolling walker within reach at all times, including at the bedside at night\n• Keep walkways clear of cords, clutter and rugs\n• Non-skid closed-back footwear; no socks alone on floors\n• Night lights on in bedroom, hallway and bathroom\n• Medical alert pendant worn at all times\n• Standby supervision for walking, showers and the front steps\n• Sit to dress; use grab bars and the raised toilet seat\n• If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager\nFollow-up: open items are re-checked by the RN care manager at supervisory visits (service agreement: RN care manager supervisory visit within\n14 days of live-in start and at least every 60 days; phone check-in weekly).\nAssessment reviewed with the client and her daughter; copy placed in the Juniper Lane client binder in the home.\n11/17/2026 11/17/2026\nAssessor signature Date Client signature Date\nMonique Bellamy, RN Maya R. Ellison\n11/17/2026\nFamily member present Date\nLeah M. Park (daughter)\nMonique Bellamy, RN | Tel 781-555-0162 | monique.bellamy@example.org | After hours: agency on-call 781-555-0161\nJLHC Form HS-300 Home Safety Assessment (Rev. 03/2026) Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

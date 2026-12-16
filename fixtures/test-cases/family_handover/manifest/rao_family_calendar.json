@@ -1,0 +1,126 @@
+{
+  "document_id": "rao_family_calendar",
+  "filename": "miller_family_calendar_week_2026-11-30.pdf",
+  "title": "Miller Family Calendar: Week of Nov 30",
+  "category": "family_calendar",
+  "document_date": "2026-11-29",
+  "author": "Michelle Miller",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "caregiver.grandma_duty",
+      "entity": "caregiver_schedule",
+      "page": 1,
+      "quote": "Grandma here 3:00-7:30 PM (Mom on shift)",
+      "fields": {
+        "days": "Thursday",
+        "start": "15:00",
+        "end": "19:30"
+      }
+    },
+    {
+      "fact_id": "appt.bus_thu",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "3:20 PM School bus drop-off at the curb",
+      "fields": {
+        "title": "School bus drop-off at the curb",
+        "date": "2026-12-03",
+        "time": "15:20",
+        "duration_minutes": 10,
+        "location": "Curb outside 18 Larchmont Street",
+        "caregiver_role": "Put the front ramp down before the bus comes."
+      }
+    },
+    {
+      "fact_id": "routine.snack",
+      "entity": "routine",
+      "page": 1,
+      "quote": "3:45 PM Snack when he gets home",
+      "fields": {
+        "meal": "snack",
+        "time": "15:45"
+      }
+    },
+    {
+      "fact_id": "task.stretches",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "4:00 PM Leg stretches (routine from his physio sheet)",
+      "fields": {
+        "task": "Leg stretches (routine from his physio sheet)",
+        "days": "Thursday",
+        "times": "16:00",
+        "minutes_per_occurrence": 15
+      }
+    },
+    {
+      "fact_id": "task.pharmacy_call",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Call Maple Street Pharmacy to refill baclofen",
+      "fields": {
+        "task": "Call Maple Street Pharmacy to refill baclofen",
+        "days": "Thursday",
+        "times": "15:30-17:30",
+        "minutes_per_occurrence": 10,
+        "instruction": "Call before 5:30 PM; they close at 5:30. It takes about 10 minutes. The refill number is on the bottle."
+      }
+    },
+    {
+      "fact_id": "appt.speech_video",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "4:30 PM Speech therapy video call with Lena Ortiz",
+      "fields": {
+        "title": "Speech therapy video call with Lena Ortiz",
+        "date": "2026-12-03",
+        "time": "16:30",
+        "duration_minutes": 30,
+        "location": "Video call (link on the fridge)"
+      }
+    },
+    {
+      "fact_id": "task.park_ruth",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "5:00 PM-5:45 PM Park with Ruth",
+      "fields": {
+        "task": "Park with Ruth",
+        "days": "Thursday",
+        "times": "17:00",
+        "end": "17:45",
+        "instruction": "Ruth Mendes (neighbor) takes Timmy to Larch Park in his wheelchair while Grandma makes dinner."
+      }
+    },
+    {
+      "fact_id": "routine.dinner",
+      "entity": "routine",
+      "page": 1,
+      "quote": "6:00 PM Dinner (6:00 PM baclofen with dinner)",
+      "fields": {
+        "meal": "dinner",
+        "time": "18:00"
+      }
+    },
+    {
+      "fact_id": "task.bath",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "6:45 PM Bath (shower chair)",
+      "fields": {
+        "task": "Bath (shower chair)",
+        "days": "Thursday",
+        "times": "18:45",
+        "minutes_per_occurrence": 20,
+        "instruction": "Check the water is warm, not hot. Stay with him the whole time."
+      }
+    }
+  ],
+  "page_text": [
+    "Miller Family (Synthetic)\nFamily calendar\n18 Larchmont Street, Cambridge, MA 02139 | Tel 617-555-0142\nFAMILY CALENDAR Printed 11/29/2026\nWeek of Monday 11/30/2026\nThursday 12/03/2026\nGrandma here 3:00-7:30 PM (Mom on shift)\n3:20 PM School bus drop-off at the curb\nPut the front ramp down before the bus comes.\n3:45 PM Snack when he gets home\n4:00 PM Leg stretches (routine from his physio sheet)\nCall Maple Street Pharmacy to refill baclofen\nCall before 5:30 PM; they close at 5:30. It takes about 10 minutes. The refill number is on the bottle.\n4:30 PM Speech therapy video call with Lena Ortiz\n5:00 PM-5:45 PM Park with Ruth\nRuth Mendes (neighbor) takes Timmy to Larch Park in his wheelchair while Grandma makes dinner.\n6:00 PM Dinner (6:00 PM baclofen with dinner)\n6:45 PM Bath (shower chair)\nCheck the water is warm, not hot. Stay with him the whole time.\nRest of the week\nMon: OT at school 1:00 PM\nTue: Dad picks up at 3:20\nWed: Swim club pickup 4:15 (Dad)\nFri: Movie night\nSat: Cousin Emily's birthday 2:00 PM\nSun: Temple 10:00 AM\nMiller family calendar - week of 11/30/2026 Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

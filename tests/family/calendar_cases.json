@@ -1,0 +1,85 @@
+[
+  {
+    "name": "Named event",
+    "text": "Could you please create an event called Puzzle club at 7:25 PM for 25 minutes?",
+    "expected": {
+      "title": "Puzzle club",
+      "time": "19:25",
+      "duration": 25
+    }
+  },
+  {
+    "name": "Voice and duration",
+    "text": "Schedule a half an hour of watercolor at 8:15 p.m.",
+    "expected": {
+      "title": "watercolor",
+      "time": "20:15",
+      "duration": 30,
+      "voice": true
+    }
+  },
+  {
+    "name": "24-hour clock",
+    "text": "Put Origami on the calendar for 21:10.",
+    "expected": {
+      "title": "Origami",
+      "time": "21:10",
+      "duration": 30
+    }
+  },
+  {
+    "name": "Carer handoff",
+    "text": "Please schedule a 10-minute call with Nani at 7:40 PM.",
+    "expected": {
+      "title": "call with Nani",
+      "time": "19:40",
+      "duration": 10,
+      "role": "family_caregiver"
+    }
+  },
+  {
+    "name": "Reschedule",
+    "text": "Could you shift Park with Ruth to 17:12?",
+    "expected": {
+      "title": "Park with Ruth",
+      "time": "17:12",
+      "duration": 45,
+      "edit": true
+    }
+  },
+  {
+    "name": "Shorter activity",
+    "text": "Change the park to 35 mins today.",
+    "expected": {
+      "title": "Park with Ruth",
+      "time": "17:00",
+      "duration": 35,
+      "edit": true
+    }
+  },
+  {
+    "name": "Decline",
+    "text": "Book Story circle for 9:05 PM for 15 minutes.",
+    "expected": {
+      "title": "Story circle",
+      "time": "21:05",
+      "duration": 15,
+      "reject": true
+    }
+  },
+  {
+    "name": "Occupied time",
+    "text": "Put puzzles on our calendar at 4:40 PM.",
+    "expected": "overlap|conflict|already busy"
+  },
+  {
+    "name": "Unknown target",
+    "text": "Reschedule the choir rehearsal for 7:50 PM.",
+    "expected": "couldn't find|which activity|what title"
+  },
+  {
+    "name": "Day boundary",
+    "text": "Add stargazing at 11:45 PM for 40 minutes.",
+    "expected": "midnight|finish today|next day"
+  }
+]

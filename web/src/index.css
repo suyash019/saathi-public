@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Parent DM Sans";
+  src: url("./components/parent/dm-sans.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
+
+/* The brand colours are independent of clinical and calendar status colours. */
+@theme {
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-sans: "Parent DM Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --color-ink: #1d2828;
+  --color-muted: #58645f;
+  --color-line: #dfe4de;
+  --color-canvas: #faf9f6;
+  --color-surface: #ffffff;
+  --color-primary: #155c49;
+  --color-primary-strong: #103f34;
+  --color-primary-soft: #eaf3ee;
+  --color-plum: #782d70;
+  --color-forest: #17634d;
+  --color-forest-strong: #104b3b;
+  --color-mint: #e8f4ed;
+  --color-accent: #c9773a;
+  --color-accent-soft: #f8eadf;
+  --color-danger: #b3261e;
+  --color-danger-soft: #fbe9e7;
+  --color-warn: #8a5a00;
+  --color-warn-soft: #fff3d6;
+  --color-ok: #2e6b2f;
+  --color-ok-soft: #e6f2e2;
+
+  /* Task category colors (calendar). Keep in sync with server/scheduling categories. */
+  --color-cat-medication: #b3261e;
+  --color-cat-therapy: #6a4bb3;
+  --color-cat-appointment: #1f5fa8;
+  --color-cat-meal: #c9773a;
+  --color-cat-personal-care: #2f7d6d;
+  --color-cat-household: #6b7280;
+  --color-cat-errand: #7c5e2a;
+  --color-cat-companionship: #4d7c8a;
+  --color-cat-monitoring: #a3366b;
+  --color-cat-recreation: #5b7a1f;
+  --color-cat-break: #9ca3af;
+  --color-cat-other: #475569;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* FullCalendar theming hooks */
+.fc {
+  --fc-border-color: var(--color-line);
+  --fc-today-bg-color: #edf5ef;
+  --fc-now-indicator-color: var(--color-danger);
+  --fc-button-bg-color: var(--color-surface);
+  --fc-button-border-color: var(--color-line);
+  --fc-button-text-color: var(--color-ink);
+  --fc-button-hover-bg-color: var(--color-primary-soft);
+  --fc-button-hover-border-color: var(--color-line);
+  --fc-button-active-bg-color: var(--color-primary);
+  --fc-button-active-border-color: var(--color-primary);
+  font-size: 0.85rem;
+}
+
+/* Shared logo proportions. */
+.saathi-logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  width: clamp(88px, 12vh, 128px);
+  flex: none;
+  gap: 3px;
+  vertical-align: middle;
+}
+.saathi-logo-mark { width: 100%; height: auto; aspect-ratio: 100 / 66; object-fit: cover; }
+.saathi-wordmark { width: 80%; height: auto; }
+.saathi-logo-header { width: auto; flex-direction: row; gap: 8px; }
+.saathi-logo-header .saathi-logo-mark { width: 46px; }
+.saathi-logo-header .saathi-wordmark { width: 73px; }
+.saathi-launcher-mark { width: 2.6rem; background: white; padding: 3px; border-radius: 20px; }
+.saathi-progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 8px;
+  padding-block: 14px;
+  text-align: center;
+  color: var(--color-primary);
+  font-size: .9375rem;
+  font-weight: 600;
+}
+.saathi-progress canvas {
+  width: min(100%, 184px);
+  height: auto;
+  aspect-ratio: 640 / 420;
+}
+@media (max-width: 39.99rem) {
+  .saathi-logo-header .saathi-wordmark { width: 64px; }
+  .saathi-logo-header .saathi-logo-mark { width: 40px; }
+}
+
+/* ---- Family shell (Grandma, Mom): calm, large type, phone-first. */
+.family-shell .family-main { font-size: 1.0625rem; line-height: 1.55; } /* 17px base */
+/* Give both roles the same navigation, even when a sheet opens over Today. */
+.family-shell > header > div { max-width: 1168px; }
+.family-shell > header nav a { font-weight: 600; }
+.family-shell > header nav a[aria-current] { color: var(--color-forest); border-color: currentColor; }
+.family-tabbar { padding-bottom: env(safe-area-inset-bottom); }
+.family-tabbar a[aria-current] { --color-primary-soft: var(--color-mint); color: var(--color-forest); font-weight: 700; }
+.family-shell :is(button:not(:disabled), summary) { cursor: pointer; }
+.family-shell :is(input, textarea, select) { accent-color: var(--color-primary); }
+.family-main :where(header) > h1, .page-title {
+  font: 400 clamp(2rem, 4vw, 2.8rem)/1.12 var(--font-display);
+  letter-spacing: -.04em;
+}
+@media (min-width: 48rem) {
+  .family-shell > header > div { height: 68px; }
+  .family-shell > header nav { margin-inline: auto; gap: clamp(4px, 1.5vw, 24px); }
+  .family-shell > header nav + div { margin-left: 0; }
+}
+@media (max-width: 63.99rem) {
+  /* Lift "Ask Saathi" above the bottom tab bar. */
+  .family-shell .assistant-launcher { bottom: calc(5rem + env(safe-area-inset-bottom)); }
+}
+
+/* Session timeline: one rail down the left of the cards. */
+.session-timeline .timeline-rail::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 2px;
+  background: var(--color-line);
+}
+.session-timeline > li:last-of-type .timeline-rail::before { bottom: 1rem; }
+
+.saathi-input-tool {
+  display: inline-grid; flex: none; place-items: center; color: var(--color-primary);
+  width: 40px; height: 42px; border-radius: 50%;
+}
+.saathi-input-tool:hover, .saathi-input-tool[aria-pressed="true"] { background: var(--color-canvas); }
+.saathi-input-tool:disabled { opacity: .52; }
+.saathi-photo { margin: auto; width: min(430px, 92vw); padding: 20px; border-radius: 22px; background: var(--color-surface); color: var(--color-ink); }
+.saathi-photo::backdrop { background: #13204255; }

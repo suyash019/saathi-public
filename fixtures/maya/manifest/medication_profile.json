@@ -1,0 +1,532 @@
+{
+  "document_id": "medication_profile",
+  "filename": "04_medication_profile.pdf",
+  "title": "Pharmacy Patient Medication Profile",
+  "category": "medication_list",
+  "document_date": "2026-11-25",
+  "author": "Alan Mercer, RPh, Cobblestone Community Pharmacy (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 5,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient name Maya R. Ellison Date of birth 03/14/1948 (age 78)",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "sex": "Female",
+        "language": "English",
+        "pharmacy_patient_id": "CCP-SYN-55810"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Address 47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "address": "47 Quillfeather Lane, Arlington, MA 02476",
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476",
+        "county": "Middlesex"
+      }
+    },
+    {
+      "fact_id": "patient.phone",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Home phone 781-555-0119 Mobile phone 781-555-0118",
+      "fields": {
+        "home": "781-555-0119",
+        "mobile": "781-555-0118",
+        "email": "maya.ellison@example.com"
+      }
+    },
+    {
+      "fact_id": "patient.payer",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Part D (primary for prescriptions) Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821, RxBIN 000000 (synthetic)",
+      "fields": {
+        "part_d": "Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821, RxBIN 000000 (synthetic), RxPCN SYNRX, RxGroup SYN482",
+        "primary": "Original Medicare Part A and Part B",
+        "medicare_number": "SYN-MBI-00-0482 (synthetic)",
+        "supplement": "Medigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "type": "food",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "type": "food",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "type": "medication",
+        "reaction": "Hives (generalized itchy rash) in the 1970s",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Metformin 500 mg tablet: Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "generic_name": "metformin hydrochloride",
+        "strength": "500 mg",
+        "dose": "500 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2016-05-10",
+        "end_date": null,
+        "rx_number": "RX 7104882",
+        "last_fill_date": "2026-11-02",
+        "quantity_dispensed": "180 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+        "prn": false,
+        "food_instructions": "Take with food (with breakfast and with supper).",
+        "special_instructions": "On the fasting lab day, Thursday 12/03/2026, do not take before the blood draw; bring it and take it with breakfast right after the draw (Dr. Lindqvist's instructions). Call the PCP if she cannot eat or drink, is vomiting, or is scheduled for a scan with contrast dye.",
+        "auxiliary_labels": [
+          "TAKE WITH FOOD"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Glipizide 5 mg tablet: Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "generic_name": "glipizide",
+        "strength": "5 mg (scored tablet)",
+        "dose": "2.5 mg (1/2 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily, 30 minutes before breakfast",
+        "times": [
+          "07:30"
+        ],
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2021-09-14",
+        "end_date": null,
+        "rx_number": "RX 7104883",
+        "last_fill_date": "2026-11-02",
+        "quantity_dispensed": "45 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+        "prn": false,
+        "food_instructions": "Take 30 minutes before breakfast and eat breakfast within 30 minutes. If breakfast will be skipped, skip this dose and call the PCP office.",
+        "special_instructions": "Can cause low blood sugar. Know the signs (shaky, sweaty, confused, fast heartbeat, very hungry) and follow the 15-15 rule if glucose is below 70 mg/dL. On the fasting lab day, Thursday 12/03/2026, do not take before the blood draw; bring it and take it with breakfast right after the draw (Dr. Lindqvist's instructions). Half tablets are prepared by the home health nurse when filling the weekly organizer.",
+        "auxiliary_labels": [
+          "TAKE 30 MINUTES BEFORE A MEAL",
+          "MAY CAUSE LOW BLOOD SUGAR"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Lisinopril 10 mg tablet: Take 1 tablet (10 mg) by mouth once daily in the morning.",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "generic_name": "lisinopril",
+        "strength": "10 mg",
+        "dose": "10 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "purpose": "High blood pressure",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2012-06-20",
+        "end_date": null,
+        "rx_number": "RX 7104884",
+        "last_fill_date": "2026-11-02",
+        "quantity_dispensed": "90 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1 tablet (10 mg) by mouth once daily in the morning.",
+        "prn": false,
+        "food_instructions": "May be taken with or without food. Do not use salt substitutes that contain potassium.",
+        "special_instructions": "Blood pressure is checked at 07:20 before this dose. Call the nurse or PCP the same day if the top number is below 100 or she is dizzy or lightheaded when standing; have her rise slowly. Call 911 for swelling of the face, lips, tongue or throat or trouble breathing.",
+        "auxiliary_labels": [
+          "DO NOT USE SALT SUBSTITUTES CONTAINING POTASSIUM WITHOUT ASKING YOUR DOCTOR"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Simvastatin 20 mg tablet: Take 1 tablet (20 mg) by mouth once daily in the evening.",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "generic_name": "simvastatin",
+        "strength": "20 mg",
+        "dose": "20 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily in the evening",
+        "times": [
+          "20:00"
+        ],
+        "purpose": "Cholesterol - heart attack and stroke prevention (diabetes)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2017-03-08",
+        "end_date": null,
+        "rx_number": "RX 7104885",
+        "last_fill_date": "2026-11-02",
+        "quantity_dispensed": "90 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1 tablet (20 mg) by mouth once daily in the evening.",
+        "prn": false,
+        "food_instructions": "Avoid grapefruit juice.",
+        "special_instructions": "Report unexplained muscle pain, tenderness or weakness, or dark tea-colored urine, to the PCP.",
+        "auxiliary_labels": [
+          "AVOID GRAPEFRUIT JUICE"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Aspirin 81 mg delayed-release tablet: Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "generic_name": "aspirin (enteric-coated)",
+        "strength": "81 mg",
+        "dose": "81 mg (1 tablet)",
+        "form": "delayed-release (enteric-coated) tablet",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "purpose": "Prevent blood clots after knee replacement (VTE prophylaxis)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-11",
+        "end_date": "2026-12-15",
+        "rx_number": "RX 7106120",
+        "last_fill_date": "2026-11-12",
+        "quantity_dispensed": "70 tablets",
+        "days_supply": 35,
+        "refills_remaining": 0,
+        "next_refill_request_by": null,
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+        "prn": false,
+        "food_instructions": "Take with food. Swallow whole; do not crush or chew.",
+        "special_instructions": "Stop after the evening dose on 12/15/2026. Do not take ibuprofen, naproxen or other NSAIDs unless the surgeon approves. Watch for bleeding (nosebleeds, bleeding gums, blood in urine, black or bloody stools, unusual bruising) and call the surgeon's office. Do not stop early without talking to the surgeon.",
+        "auxiliary_labels": [
+          "TAKE WITH FOOD",
+          "DO NOT CRUSH OR CHEW"
+        ],
+        "course": "35 days after surgery; last dose is the evening dose on Tuesday 12/15/2026"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Acetaminophen 500 mg tablet: Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "generic_name": "acetaminophen",
+        "strength": "500 mg",
+        "dose": "1,000 mg (2 tablets)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "three times daily (scheduled)",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ],
+        "purpose": "Knee pain after surgery and osteoarthritis pain (scheduled)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "end_date": null,
+        "rx_number": "RX 7106121",
+        "last_fill_date": "2026-11-12",
+        "quantity_dispensed": "180 tablets",
+        "days_supply": 30,
+        "refills_remaining": 1,
+        "next_refill_request_by": "2026-12-03",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+        "prn": false,
+        "food_instructions": "May be taken with or without food.",
+        "special_instructions": "Do not take any other product that contains acetaminophen (check labels for acetaminophen or APAP, such as cold and flu or 'PM' sleep products). Do not exceed 3,000 mg in 24 hours.",
+        "auxiliary_labels": [
+          "DO NOT TAKE WITH OTHER PRODUCTS CONTAINING ACETAMINOPHEN"
+        ],
+        "max_daily_dose": "3,000 mg acetaminophen in 24 hours from all sources",
+        "planned_review": "Continue on schedule until the 6-week orthopedic visit on 12/21/2026, then as directed"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Oxycodone 5 mg tablet: Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "generic_name": "oxycodone hydrochloride (immediate release)",
+        "strength": "5 mg",
+        "dose": "5 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "every 6 hours as needed for severe pain",
+        "times": [],
+        "purpose": "Severe breakthrough knee pain not relieved by acetaminophen",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "end_date": null,
+        "rx_number": "RX 7106122",
+        "last_fill_date": "2026-11-12",
+        "quantity_dispensed": "20 tablets",
+        "days_supply": 7,
+        "refills_remaining": 0,
+        "next_refill_request_by": null,
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+        "prn": true,
+        "food_instructions": "May be taken with food if it upsets her stomach.",
+        "special_instructions": "Schedule II: no refills; a new prescription from the surgeon's office is required. Kept in the locked medication box; the nurse counts tablets weekly. May be taken 30-45 minutes before an exercise session if needed. Causes drowsiness and constipation: no alcohol, no sleep aids, no driving. Call 911 if she is very hard to wake or her breathing is slow or shallow. Goal is to need none by the 6-week visit. Dispose of leftover tablets at the pharmacy take-back kiosk.",
+        "auxiliary_labels": [
+          "MAY CAUSE DROWSINESS",
+          "ALCOHOL MAY INTENSIFY THIS EFFECT",
+          "CAUTION: FEDERAL LAW PROHIBITS THE TRANSFER OF THIS DRUG TO ANY PERSON OTHER THAN THE PATIENT FOR WHOM IT WAS PRESCRIBED"
+        ],
+        "prn_indication": "Severe knee pain (7 or higher on a 0-10 scale, or pain that keeps her from doing her exercises) not relieved by scheduled acetaminophen",
+        "prn_min_interval_hours": 6,
+        "prn_max_doses_per_day": 3,
+        "max_daily_dose": "15 mg (3 tablets) in 24 hours",
+        "controlled_substance_schedule": "C-II"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 5,
+      "quote": "Sennosides 8.6 mg / docusate sodium 50 mg tablet: Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "generic_name": "sennosides and docusate sodium",
+        "strength": "8.6 mg sennosides / 50 mg docusate sodium",
+        "dose": "2 tablets",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily at bedtime (evening medicines)",
+        "times": [
+          "20:00"
+        ],
+        "purpose": "Prevent constipation while taking oxycodone (bowel regimen)",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "start_date": "2026-11-12",
+        "end_date": null,
+        "rx_number": "RX 7106123",
+        "last_fill_date": "2026-11-12",
+        "quantity_dispensed": "60 tablets",
+        "days_supply": 30,
+        "refills_remaining": 0,
+        "next_refill_request_by": "2026-12-03",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+        "prn": false,
+        "food_instructions": "Take with a full glass of water.",
+        "special_instructions": "Hold (skip) the dose if stools are loose or watery. Call the home health nurse if there is no bowel movement in 3 days.",
+        "auxiliary_labels": [],
+        "planned_review": "Stop when she no longer takes oxycodone and bowels are regular"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 5,
+      "quote": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet: Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "generic_name": "cholecalciferol",
+        "strength": "25 mcg (1,000 units)",
+        "dose": "1,000 units (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily with breakfast",
+        "times": [
+          "08:00"
+        ],
+        "purpose": "Vitamin D supplement (bone health; history of low vitamin D)",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2020-02-11",
+        "end_date": null,
+        "rx_number": null,
+        "last_fill_date": "2026-10-20",
+        "quantity_dispensed": "100 tablets (over-the-counter bottle)",
+        "days_supply": 100,
+        "refills_remaining": null,
+        "next_refill_request_by": "2027-01-21",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+        "prn": false,
+        "food_instructions": "Take with a meal.",
+        "special_instructions": "Over-the-counter supplement recommended by Dr. Lindqvist; purchased at Cobblestone Community Pharmacy (Synthetic).",
+        "auxiliary_labels": [],
+        "otc": true
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 5,
+      "quote": "Epinephrine 0.3 mg auto-injector: Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "generic_name": "epinephrine injection, USP auto-injector",
+        "strength": "0.3 mg/0.3 mL",
+        "dose": "0.3 mg (1 auto-injector)",
+        "form": "auto-injector",
+        "route": "intramuscular, into the outer thigh (through clothing if needed)",
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector",
+        "times": [],
+        "purpose": "Emergency treatment of a severe allergic reaction (anaphylaxis) to peanuts or shellfish",
+        "prescriber": "Grace Lindqvist, MD",
+        "start_date": "2019-05-02",
+        "end_date": null,
+        "rx_number": "RX 7098817",
+        "last_fill_date": "2026-08-14",
+        "quantity_dispensed": "2 auto-injectors (1 twin pack)",
+        "days_supply": 365,
+        "refills_remaining": 1,
+        "next_refill_request_by": "2027-07-15",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "sig": "Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.",
+        "prn": true,
+        "food_instructions": null,
+        "special_instructions": "Call 911 right after using it. Have her lie down with legs raised (or sit up if breathing is hard). Storage: red zippered pouch on the kitchen counter next to the refrigerator, at room temperature; never refrigerate. The pouch goes with Maya to every appointment and outing. Device expires 08/2027.",
+        "auxiliary_labels": [
+          "FOR EMERGENCY USE",
+          "STORE AT ROOM TEMPERATURE"
+        ],
+        "prn_indication": "Signs of anaphylaxis after a possible peanut or shellfish exposure: trouble breathing or wheezing, throat tightness or hoarse voice, swelling of lips or tongue, widespread hives with vomiting, or fainting",
+        "prn_min_interval_hours": null,
+        "prn_max_doses_per_day": 2,
+        "max_daily_dose": "2 doses (0.6 mg); more than two doses only under direct medical supervision",
+        "device_expiration": "2027-08",
+        "prn_repeat_rule": "If symptoms do not improve or get worse, a second dose with a new auto-injector may be given starting 5 minutes after the first"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Cobblestone Community Pharmacy (Synthetic), 142 Larkhill Avenue, Arlington, MA 02474 - Tel 781-555-0150 - Refills 781-555-0152 - Fax 781-555-0151",
+      "fields": {
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "address": "142 Larkhill Avenue, Arlington, MA 02474",
+        "phone": "781-555-0150",
+        "refill_line": "781-555-0152",
+        "fax": "781-555-0151",
+        "hours": "Monday-Friday 09:00-19:00; Saturday 09:00-14:00; Sunday closed",
+        "delivery": "Free delivery Tuesday and Friday afternoons when ordered by noon the day before",
+        "pharmacist": "Alan Mercer, RPh",
+        "ncpdp": "SYN-0000000 (synthetic)"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Grace Lindqvist, MD - Internal medicine (primary care), Pleasant Ridge Primary Care (Synthetic).",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "specialty": "Internal medicine (primary care)",
+        "organization": "Pleasant Ridge Primary Care (Synthetic)",
+        "address": "15 Brookmere Street, Suite 200, Arlington, MA 02474",
+        "phone": "781-555-0120",
+        "after_hours": "781-555-0122",
+        "fax": "781-555-0121"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Marcus T. Feldhaus, MD - Orthopedic surgery (joint replacement), Wrenfield Orthopedics & Joint Center (Synthetic).",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD",
+        "specialty": "Orthopedic surgery (joint replacement)",
+        "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+        "address": "5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+        "phone": "781-555-0110",
+        "after_hours": "781-555-0111",
+        "fax": "781-555-0112"
+      }
+    }
+  ],
+  "page_text": [
+    "Cobblestone Community Pharmacy (Synthetic)\nRefill line 781-555-0152 | NCPDP SYN-0000000 (synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150 | Fax 781-555-0151\nPATIENT MEDICATION PROFILE Printed 11/25/2026 10:42\nProfile as of 11/25/2026\nActive prescriptions, over-the-counter items and allergy record - prepared\nPharmacist Alan Mercer, RPh\nfor patient and caregiver review\nPatient ID CCP-SYN-55810\nPatient\nPatient name Maya R. Ellison Date of birth 03/14/1948 (age 78)\nSex Female Language English\nAddress 47 Quillfeather Lane, Arlington, MA 02476 County Middlesex\nHome phone 781-555-0119 Mobile phone 781-555-0118\nEmail maya.ellison@example.com Primary prescriber Grace Lindqvist, MD\nPrescription Coverage and Third-Party Plans\nPlan Plan name and identifiers\nPart D (primary for prescriptions) Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821, RxBIN 000000 (synthetic), RxPCN\nSYNRX, RxGroup SYN482\nMedical (Part B items) Original Medicare Part A and Part B - Medicare number SYN-MBI-00-0482 (synthetic)\nSupplement Medigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482\nAllergies and Adverse Drug Reactions\nAllergen - reaction - severity, with notes on file\nPeanuts - anaphylaxis (hives, lip and throat swelling) - severe. Food allergy. Confirmed by allergist (skin testing, 1994).\nShellfish - hives and vomiting - moderate. Food allergy. Shrimp, crab, lobster and other crustaceans; she also avoids clams, mussels,\noysters and scallops on her allergist's advice.\nPenicillin - hives - moderate. Medication allergy. Received cefazolin for surgery on 11/10/2026 without reaction.\nAllergy screening runs automatically on every new prescription and refill. Tell the pharmacist about any new reaction.\nPrescribers on File\nGrace Lindqvist, MD - Internal medicine (primary care), Pleasant Ridge Primary Care (Synthetic). 15 Brookmere Street, Suite\n200, Arlington, MA 02474. Tel 781-555-0120; after hours 781-555-0122; fax 781-555-0121.\nMarcus T. Feldhaus, MD - Orthopedic surgery (joint replacement), Wrenfield Orthopedics & Joint Center (Synthetic). 5\nWrenfield Way, Suite 210, Burlington, MA 01803. Tel 781-555-0110; after hours 781-555-0111; fax 781-555-0112.\nDispensing Pharmacy\nCobblestone Community Pharmacy (Synthetic), 142 Larkhill Avenue, Arlington, MA 02474 - Tel 781-555-0150 - Refills\n781-555-0152 - Fax 781-555-0151\nHours: Monday-Friday 09:00-19:00; Saturday 09:00-14:00; Sunday closed. Delivery: Free delivery Tuesday and Friday afternoons when ordered by noon\nthe day before. Pharmacist in charge: Alan Mercer, RPh.\nPharmacist Notes on Profile\n- Aspirin 81 mg is a 35-day course after knee replacement: stop after the evening dose on 12/15/2026. No refills on file.\n- Acetaminophen limit: 3,000 mg acetaminophen in 24 hours from all sources. Check cold, flu and sleep products for acetaminophen or APAP.\n- Oxycodone is a Schedule II controlled substance (C-II): no refills; a new prescription from the surgeon's office is required. Unused tablets can be\nreturned to the take-back kiosk at this pharmacy.\n- Glipizide half tablets are prepared by the home health nurse when filling the weekly organizer. Bring this profile and all bottles to appointments.\nPatient Medication Profile - printed 11/25/2026 10:42 - RxSYN Dispensing v8 (synthetic) Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | Patient ID CCP-SYN-55810 Cobblestone Community Pharmacy (Synthetic)\nActive Medication Summary\nRx # Medication Last fill Qty Days Refills Prescriber Status\n7104882 Metformin 500 mg tablet 11/02/2026 180 tablets 90 2 Lindqvist, G. MD Active\n7104883 Glipizide 5 mg tablet 11/02/2026 45 tablets 90 2 Lindqvist, G. MD Active\n7104884 Lisinopril 10 mg tablet 11/02/2026 90 tablets 90 2 Lindqvist, G. MD Active\n7104885 Simvastatin 20 mg tablet 11/02/2026 90 tablets 90 2 Lindqvist, G. MD Active\n7106120 Aspirin 81 mg delayed-release tablet 11/12/2026 70 tablets 35 0 Feldhaus, M. MD Ends 12/15/2026\n7106121 Acetaminophen 500 mg tablet 11/12/2026 180 tablets 30 1 Feldhaus, M. MD Active\n7106122 Oxycodone 5 mg tablet 11/12/2026 20 tablets 7 0 Feldhaus, M. MD Active (PRN)\n7106123 Sennosides 8.6 mg / docusate sodium 50 mg 11/12/2026 60 tablets 30 0 Feldhaus, M. MD Active\ntablet\nOTC Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) 10/20/2026 100 tablets 100 - Lindqvist, G. MD Active (OTC)\ntablet\n7098817 Epinephrine 0.3 mg auto-injector 08/14/2026 2 auto-injectors 365 1 Lindqvist, G. MD Active (PRN)\nRx # = prescription number on the bottle label. Refills = refills remaining on the current prescription. OTC = over-the-counter item recorded on the profile at the patient's request.\nDaily Dosing Schedule (scheduled medicines)\nTimes are the patient's daily schedule recorded with the prescriptions. As-needed and emergency medicines are listed below the grid.\nMedicine 07:30 08:00 14:00 18:00 20:00\nGlipizide 5 mg tablet 1/2 tablet\nAcetaminophen 500 mg tablet 2 tablets 2 tablets 2 tablets\nAspirin 81 mg delayed-release tablet 1 tablet 1 tablet\nLisinopril 10 mg tablet 1 tablet\nMetformin 500 mg tablet 1 tablet 1 tablet\nVitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet 1 tablet\nSennosides 8.6 mg / docusate sodium 50 mg tablet 2 tablets\nSimvastatin 20 mg tablet 1 tablet\nAs needed: Oxycodone 5 mg tablet - every 6 hours as needed for severe pain; maximum 15 mg (3 tablets) in 24 hours.\nAs needed: Epinephrine 0.3 mg auto-injector - once as needed for anaphylaxis; may repeat once with the second auto-injector; maximum 2 doses (0.6\nmg); more than two doses only under direct medical supervision.\nMedication Detail\nEach block shows the directions on file (as printed on the prescription label), followed by the dispensing record and the counseling points on file.\nRX 7104882 METFORMIN 500 MG TABLET ACTIVE\nMetformin 500 mg tablet: Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.\nStrength 500 mg Dose 500 mg (1 tablet) Route by mouth\nFrequency twice daily with breakfast and supper Dose times 08:00, 18:00\nPrescriber Grace Lindqvist, MD Start date 05/10/2016 Stop date Ongoing\nLast filled 11/02/2026 Qty dispensed 180 tablets Days supply 90 days\nRefills left 2 Reorder by 01/24/2027 Generic name metformin hydrochloride\nPurpose Type 2 diabetes (blood sugar control)\nFood / fluids Take with food (with breakfast and with supper).\nSpecial On the fasting lab day, Thursday 12/03/2026, do not take before the blood draw; bring it and take it with breakfast right after the draw (Dr.\ninstructions Lindqvist's instructions). Call the PCP if she cannot eat or drink, is vomiting, or is scheduled for a scan with contrast dye.\nAux labels TAKE WITH FOOD\nPatient Medication Profile - printed 11/25/2026 10:42 - RxSYN Dispensing v8 (synthetic) Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | Patient ID CCP-SYN-55810 Cobblestone Community Pharmacy (Synthetic)\nRX 7104883 GLIPIZIDE 5 MG TABLET ACTIVE\nGlipizide 5 mg tablet: Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.\nStrength 5 mg (scored tablet) Dose 2.5 mg (1/2 tablet) Route by mouth\nFrequency once daily, 30 minutes before breakfast Dose times 07:30\nPrescriber Grace Lindqvist, MD Start date 09/14/2021 Stop date Ongoing\nLast filled 11/02/2026 Qty dispensed 45 tablets Days supply 90 days\nRefills left 2 Reorder by 01/24/2027 Generic name glipizide\nPurpose Type 2 diabetes (blood sugar control)\nFood / fluids Take 30 minutes before breakfast and eat breakfast within 30 minutes. If breakfast will be skipped, skip this dose and call the PCP office.\nSpecial Can cause low blood sugar. Know the signs (shaky, sweaty, confused, fast heartbeat, very hungry) and follow the 15-15 rule if glucose is\ninstructions below 70 mg/dL. On the fasting lab day, Thursday 12/03/2026, do not take before the blood draw; bring it and take it with breakfast right\nafter the draw (Dr. Lindqvist's instructions). Half tablets are prepared by the home health nurse when filling the weekly organizer.\nAux labels TAKE 30 MINUTES BEFORE A MEAL; MAY CAUSE LOW BLOOD SUGAR\nRX 7104884 LISINOPRIL 10 MG TABLET ACTIVE\nLisinopril 10 mg tablet: Take 1 tablet (10 mg) by mouth once daily in the morning.\nStrength 10 mg Dose 10 mg (1 tablet) Route by mouth\nFrequency once daily in the morning Dose times 08:00\nPrescriber Grace Lindqvist, MD Start date 06/20/2012 Stop date Ongoing\nLast filled 11/02/2026 Qty dispensed 90 tablets Days supply 90 days\nRefills left 2 Reorder by 01/24/2027 Generic name lisinopril\nPurpose High blood pressure\nFood / fluids May be taken with or without food. Do not use salt substitutes that contain potassium.\nSpecial Blood pressure is checked at 07:20 before this dose. Call the nurse or PCP the same day if the top number is below 100 or she is dizzy or\ninstructions lightheaded when standing; have her rise slowly. Call 911 for swelling of the face, lips, tongue or throat or trouble breathing.\nAux labels DO NOT USE SALT SUBSTITUTES CONTAINING POTASSIUM WITHOUT ASKING YOUR DOCTOR\nRX 7104885 SIMVASTATIN 20 MG TABLET ACTIVE\nSimvastatin 20 mg tablet: Take 1 tablet (20 mg) by mouth once daily in the evening.\nStrength 20 mg Dose 20 mg (1 tablet) Route by mouth\nFrequency once daily in the evening Dose times 20:00\nPrescriber Grace Lindqvist, MD Start date 03/08/2017 Stop date Ongoing\nLast filled 11/02/2026 Qty dispensed 90 tablets Days supply 90 days\nRefills left 2 Reorder by 01/24/2027 Generic name simvastatin\nPurpose Cholesterol - heart attack and stroke prevention (diabetes)\nFood / fluids Avoid grapefruit juice.\nSpecial Report unexplained muscle pain, tenderness or weakness, or dark tea-colored urine, to the PCP.\ninstructions\nAux labels AVOID GRAPEFRUIT JUICE\nPatient Medication Profile - printed 11/25/2026 10:42 - RxSYN Dispensing v8 (synthetic) Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | Patient ID CCP-SYN-55810 Cobblestone Community Pharmacy (Synthetic)\nRX 7106120 ASPIRIN 81 MG DELAYED-RELEASE TABLET ACTIVE | ENDS 12/15/2026\nAspirin 81 mg delayed-release tablet: Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the\nevening dose on 12/15/2026.\nStrength 81 mg Dose 81 mg (1 tablet) Route by mouth\nFrequency twice daily with breakfast and supper Dose times 08:00, 18:00\nPrescriber Marcus T. Feldhaus, MD Start date 11/11/2026 Stop date 12/15/2026\nLast filled 11/12/2026 Qty dispensed 70 tablets Days supply 35 days\nRefills left 0 Reorder by N/A - no refills Generic name aspirin (enteric-coated)\nPurpose Prevent blood clots after knee replacement (VTE prophylaxis)\nCourse 35 days after surgery; last dose is the evening dose on Tuesday 12/15/2026\nFood / fluids Take with food. Swallow whole; do not crush or chew.\nSpecial Stop after the evening dose on 12/15/2026. Do not take ibuprofen, naproxen or other NSAIDs unless the surgeon approves. Watch for\ninstructions bleeding (nosebleeds, bleeding gums, blood in urine, black or bloody stools, unusual bruising) and call the surgeon's office. Do not stop\nearly without talking to the surgeon.\nAux labels TAKE WITH FOOD; DO NOT CRUSH OR CHEW\nRX 7106121 ACETAMINOPHEN 500 MG TABLET ACTIVE\nAcetaminophen 500 mg tablet: Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed\n3,000 mg of acetaminophen in 24 hours.\nStrength 500 mg Dose 1,000 mg (2 tablets) Route by mouth\nFrequency three times daily (scheduled) Dose times 08:00, 14:00, 20:00\nPrescriber Marcus T. Feldhaus, MD Start date 11/12/2026 Stop date Ongoing\nLast filled 11/12/2026 Qty dispensed 180 tablets Days supply 30 days\nRefills left 1 Reorder by 12/03/2026 Generic name acetaminophen\nPurpose Knee pain after surgery and osteoarthritis pain (scheduled)\nPlanned Continue on schedule until the 6-week orthopedic visit on 12/21/2026, then as directed\nreview\nDaily 3,000 mg acetaminophen in 24 hours from all sources\nmaximum\nFood / fluids May be taken with or without food.\nSpecial Do not take any other product that contains acetaminophen (check labels for acetaminophen or APAP, such as cold and flu or 'PM' sleep\ninstructions products). Do not exceed 3,000 mg in 24 hours.\nAux labels DO NOT TAKE WITH OTHER PRODUCTS CONTAINING ACETAMINOPHEN\nRX 7106122 OXYCODONE 5 MG TABLET ACTIVE | CONTROLLED SUBSTANCE C-II\nOxycodone 5 mg tablet: Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by\nacetaminophen. Do not take more than 3 tablets in 24 hours.\nStrength 5 mg Dose 5 mg (1 tablet) Route by mouth\nFrequency every 6 hours as needed for severe pain Dose times As needed only (PRN)\nPrescriber Marcus T. Feldhaus, MD Start date 11/12/2026 Stop date Ongoing\nLast filled 11/12/2026 Qty dispensed 20 tablets Days supply 7 days\nRefills left 0 Reorder by N/A - no refills Generic name oxycodone hydrochloride\n(immediate release)\nPurpose Severe breakthrough knee pain not relieved by acetaminophen\nPRN rules As needed for: Severe knee pain (7 or higher on a 0-10 scale, or pain that keeps her from doing her exercises) not relieved by scheduled\nacetaminophen. At least 6 hours between doses. Maximum: 15 mg (3 tablets) in 24 hours.\nFood / fluids May be taken with food if it upsets her stomach.\nSpecial Schedule II: no refills; a new prescription from the surgeon's office is required. Kept in the locked medication box; the nurse counts tablets\ninstructions weekly. May be taken 30-45 minutes before an exercise session if needed. Causes drowsiness and constipation: no alcohol, no sleep\naids, no driving. Call 911 if she is very hard to wake or her breathing is slow or shallow. Goal is to need none by the 6-week visit. Dispose\nof leftover tablets at the pharmacy take-back kiosk.\nAux labels MAY CAUSE DROWSINESS; ALCOHOL MAY INTENSIFY THIS EFFECT; CAUTION: FEDERAL LAW PROHIBITS THE TRANSFER OF\nTHIS DRUG TO ANY PERSON OTHER THAN THE PATIENT FOR WHOM IT WAS PRESCRIBED\nPatient Medication Profile - printed 11/25/2026 10:42 - RxSYN Dispensing v8 (synthetic) Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | Patient ID CCP-SYN-55810 Cobblestone Community Pharmacy (Synthetic)\nRX 7106123 SENNOSIDES 8.6 MG / DOCUSATE SODIUM 50 MG TABLET ACTIVE\nSennosides 8.6 mg / docusate sodium 50 mg tablet: Take 2 tablets by mouth at bedtime. Hold for loose stools.\nStrength 8.6 mg sennosides / 50 mg Dose 2 tablets Route by mouth\ndocusate sodium\nFrequency once daily at bedtime (evening medicines) Dose times 20:00\nPrescriber Marcus T. Feldhaus, MD Start date 11/12/2026 Stop date Ongoing\nLast filled 11/12/2026 Qty dispensed 60 tablets Days supply 30 days\nRefills left 0 Reorder by 12/03/2026 Generic name sennosides and docusate sodium\nPurpose Prevent constipation while taking oxycodone (bowel regimen)\nPlanned Stop when she no longer takes oxycodone and bowels are regular\nreview\nFood / fluids Take with a full glass of water.\nSpecial Hold (skip) the dose if stools are loose or watery. Call the home health nurse if there is no bowel movement in 3 days.\ninstructions\nAux labels -\nOTC VITAMIN D3 (CHOLECALCIFEROL) 25 MCG (1,000 UNITS) TABLET ACTIVE | OVER THE COUNTER\nVitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet: Take 1 tablet (1,000 units) by mouth once daily with breakfast.\nStrength 25 mcg (1,000 units) Dose 1,000 units (1 tablet) Route by mouth\nFrequency once daily with breakfast Dose times 08:00\nPrescriber Grace Lindqvist, MD Start date 02/11/2020 Stop date Ongoing\nLast filled 10/20/2026 Qty dispensed 100 tablets (over-the-counter Days supply 100 days\nbottle)\nRefills left N/A (OTC) Reorder by 01/21/2027 Generic name cholecalciferol\nPurpose Vitamin D supplement (bone health; history of low vitamin D)\nFood / fluids Take with a meal.\nSpecial Over-the-counter supplement recommended by Dr. Lindqvist; purchased at Cobblestone Community Pharmacy (Synthetic).\ninstructions\nAux labels -\nRX 7098817 EPINEPHRINE 0.3 MG AUTO-INJECTOR ACTIVE\nEpinephrine 0.3 mg auto-injector: Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911.\nMay repeat once in 5 minutes with the second auto-injector if symptoms do not improve.\nStrength 0.3 mg/0.3 mL Dose 0.3 mg (1 auto-injector) Route intramuscular, into the outer thigh\n(through clothing if needed)\nFrequency once as needed for anaphylaxis; may repeat once with the second auto-injector Dose times As needed only (PRN)\nPrescriber Grace Lindqvist, MD Start date 05/02/2019 Stop date Ongoing\nLast filled 08/14/2026 Qty dispensed 2 auto-injectors (1 twin pack) Days supply 365 days\nRefills left 1 Reorder by 07/15/2027 Generic name epinephrine injection, USP\nauto-injector\nPurpose Emergency treatment of a severe allergic reaction (anaphylaxis) to peanuts or shellfish\nPRN rules As needed for: Signs of anaphylaxis after a possible peanut or shellfish exposure: trouble breathing or wheezing, throat tightness or\nhoarse voice, swelling of lips or tongue, widespread hives with vomiting, or fainting. If symptoms do not improve or get worse, a second\ndose with a new auto-injector may be given starting 5 minutes after the first. Maximum: 2 doses (0.6 mg); more than two doses only under\ndirect medical supervision.\nSpecial Call 911 right after using it. Have her lie down with legs raised (or sit up if breathing is hard). Storage: red zippered pouch on the kitchen\ninstructions counter next to the refrigerator, at room temperature; never refrigerate. The pouch goes with Maya to every appointment and outing.\nDevice expires 08/2027.\nAux labels FOR EMERGENCY USE; STORE AT ROOM TEMPERATURE\nPharmacist review of this profile completed. *** End of profile ***\n11/25/2026\nPharmacist signature Date\nAlan Mercer, RPh, Pharmacist in charge\nThis profile lists prescriptions dispensed by this pharmacy and over-the-counter items recorded at the patient's request. It may not include medicines filled elsewhere.\nPatient Medication Profile - printed 11/25/2026 10:42 - RxSYN Dispensing v8 (synthetic) Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

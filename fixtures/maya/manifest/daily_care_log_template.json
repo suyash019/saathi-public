@@ -1,0 +1,476 @@
+{
+  "document_id": "daily_care_log_template",
+  "filename": "22_daily_care_log_template.pdf",
+  "title": "Daily Care Log",
+  "category": "care_log",
+  "document_date": "2026-11-27",
+  "author": "Monique Bellamy, RN (Juniper Lane Home Care (Synthetic))",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 3,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Maya R. Ellison Date of birth 03/14/1948",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "code_status",
+      "page": 1,
+      "quote": "Full Code - attempt CPR; intubation and ventilation acceptable",
+      "fields": {
+        "value": "Full Code",
+        "detail": "Attempt CPR; intubation and ventilation acceptable; transfer to hospital (MOLST signed 2026-10-27)"
+      }
+    },
+    {
+      "fact_id": "caregiver.profile",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Jordan Alvarez, HHA - live-in caregiver, Mon 07:00 to Sat 07:00 - mobile 781-555-0164",
+      "fields": {
+        "name": "Jordan Alvarez",
+        "credentials": "HHA",
+        "role": "live-in caregiver",
+        "phone": "781-555-0164",
+        "schedule": "Monday 07:00 to Saturday 07:00"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "reaction": "Hives (generalized itchy rash) in the 1970s",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.",
+      "fields": {
+        "type": "Fingerstick blood glucose",
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "frequency": "Twice daily",
+        "target": "90-150 mg/dL before meals"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.",
+      "fields": {
+        "type": "Home blood pressure",
+        "times": [
+          "07:20"
+        ],
+        "frequency": "Once daily",
+        "target": "Average below 130/80 mmHg"
+      }
+    },
+    {
+      "fact_id": "monitor.pain",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Ask pain score 0-10 before and after each exercise session and at bedtime; goal 3 or less at rest, 5 or less with exercise.",
+      "fields": {
+        "type": "Pain score (0-10)",
+        "times": null,
+        "frequency": "Before and 30 minutes after each exercise session, at bedtime, and whenever she reports pain",
+        "target": "3 or less at rest and 5 or less with exercise"
+      }
+    },
+    {
+      "fact_id": "monitor.bowel",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Record bowel movements daily; call the home health nurse if none in 3 days.",
+      "fields": {
+        "type": "Bowel movement tracking",
+        "times": null,
+        "frequency": "Daily - record each bowel movement in the care log",
+        "target": null
+      }
+    },
+    {
+      "fact_id": "monitor.incision",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Check the right knee incision daily at about 20:15 and after showers; call the surgeon for temperature 101.0 F or higher or any incision change.",
+      "fields": {
+        "type": "Incision and temperature check",
+        "times": [
+          "20:15"
+        ],
+        "frequency": "Daily during the evening routine (about 20:15) and after each shower",
+        "target": null
+      }
+    },
+    {
+      "fact_id": "monitor.dvt_signs",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Check both calves daily for new swelling, redness, warmth or pain.",
+      "fields": {
+        "type": "Leg check for blood clot signs",
+        "times": [
+          "20:15"
+        ],
+        "frequency": "Daily during the evening routine",
+        "target": null
+      }
+    },
+    {
+      "fact_id": "monitor.weight",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Weigh every Monday at 07:25 before breakfast.",
+      "fields": {
+        "type": "Weekly weight",
+        "times": [
+          "07:25"
+        ],
+        "frequency": "Weekly on Monday",
+        "target": null
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "07:30 Glipizide 5 mg tablet: 2.5 mg (1/2 tablet) by mouth, 30 minutes before breakfast",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "dose": "2.5 mg (1/2 tablet)",
+        "route": "by mouth",
+        "times": [
+          "07:30"
+        ],
+        "frequency": "once daily, 30 minutes before breakfast"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "08:00 Metformin 500 mg tablet: 500 mg (1 tablet) by mouth with breakfast",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "frequency": "twice daily with breakfast and supper"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "08:00 Aspirin 81 mg delayed-release tablet: 81 mg (1 tablet) by mouth with breakfast",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "dose": "81 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "frequency": "twice daily with breakfast and supper",
+        "end_date": "2026-12-15"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "08:00 Acetaminophen 500 mg tablet: 1,000 mg (2 tablets) by mouth",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "1,000 mg (2 tablets)",
+        "route": "by mouth",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ],
+        "frequency": "three times daily (scheduled)"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "08:00 Lisinopril 10 mg tablet: 10 mg (1 tablet) by mouth in the morning",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "dose": "10 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00"
+        ],
+        "frequency": "once daily in the morning"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 1,
+      "quote": "08:00 Vitamin D3 25 mcg (1,000 units) tablet: 1,000 units (1 tablet) by mouth with breakfast",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "dose": "1,000 units (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00"
+        ],
+        "frequency": "once daily with breakfast"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "20:00 Simvastatin 20 mg tablet: 20 mg (1 tablet) by mouth in the evening",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "dose": "20 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "20:00"
+        ],
+        "frequency": "once daily in the evening"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "20:00 Sennosides 8.6 mg / docusate sodium 50 mg tablet: 2 tablets by mouth at bedtime",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "dose": "2 tablets",
+        "route": "by mouth",
+        "times": [
+          "20:00"
+        ],
+        "frequency": "once daily at bedtime (evening medicines)"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Oxycodone 5 mg tablet: 5 mg (1 tablet) by mouth every 6 hours as needed for severe pain",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "dose": "5 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "every 6 hours as needed for severe pain",
+        "prn": true,
+        "prn_min_interval_hours": 6,
+        "prn_max_doses_per_day": 3
+      }
+    },
+    {
+      "fact_id": "pt.hep_schedule",
+      "entity": "exercise_schedule",
+      "page": 3,
+      "quote": "Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily.",
+      "fields": {
+        "sessions_per_day": 2,
+        "morning": "09:30 on Tuesday, Thursday, Saturday and Sunday; on Monday, Wednesday and Friday the 10:30 PT visit replaces the morning session",
+        "afternoon": "16:45 every day"
+      }
+    },
+    {
+      "fact_id": "pt.icing",
+      "entity": "physical_therapy",
+      "page": 3,
+      "quote": "Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling.",
+      "fields": {
+        "duration_minutes": 20,
+        "site": "right knee"
+      }
+    },
+    {
+      "fact_id": "pt.walker_ambulation",
+      "entity": "physical_therapy",
+      "page": 3,
+      "quote": "Walk with the rolling walker for 5-10 minutes 3 times a day (12:00, 13:15 and 19:00) with standby supervision, and get up to walk at least every 1-2 hours while awake.",
+      "fields": {
+        "times": [
+          "12:00",
+          "13:15",
+          "19:00"
+        ],
+        "duration": "5-10 minutes",
+        "supervision": "standby"
+      }
+    },
+    {
+      "fact_id": "diet.fluids",
+      "entity": "diet",
+      "page": 2,
+      "quote": "Goal - Fluids: 6-8 cups (48-64 oz) a day unless the nurse or doctor says otherwise; mostly water.",
+      "fields": {
+        "target_cups": "6-8",
+        "target_oz": "48-64"
+      }
+    },
+    {
+      "fact_id": "diet.consistent_carb",
+      "entity": "diet",
+      "page": 2,
+      "quote": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.",
+      "fields": {
+        "meal_carb_g": "45-60",
+        "snack_carb_g": "15-20",
+        "snacks_per_day": 2
+      }
+    },
+    {
+      "fact_id": "care.breakfast_prep",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Prepare breakfast at 07:40 and serve at 08:00 (45-60 g carbohydrate)",
+      "fields": {
+        "times": [
+          "07:40",
+          "08:00"
+        ],
+        "carbohydrate_g": "45-60"
+      }
+    },
+    {
+      "fact_id": "care.lunch_prep",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Prepare lunch at 12:15 and serve at 12:30 (45-60 g carbohydrate)",
+      "fields": {
+        "times": [
+          "12:15",
+          "12:30"
+        ],
+        "carbohydrate_g": "45-60"
+      }
+    },
+    {
+      "fact_id": "care.supper_prep",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Start supper at 17:15 with Maya helping seated from about 17:30; serve at 18:00 (45-60 g carbohydrate)",
+      "fields": {
+        "times": [
+          "17:15",
+          "18:00"
+        ],
+        "carbohydrate_g": "45-60"
+      }
+    },
+    {
+      "fact_id": "care.snacks",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Snacks at 16:30 and 20:00 (15-20 g carbohydrate each, with a protein food).",
+      "fields": {
+        "times": [
+          "16:30",
+          "20:00"
+        ],
+        "carbohydrate_g": "15-20"
+      }
+    },
+    {
+      "fact_id": "care.hydration",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Offer water with meals, medicines and exercise sessions; aim for 6-8 cups a day and note the total in the log.",
+      "fields": {
+        "target_cups": "6-8"
+      }
+    },
+    {
+      "fact_id": "care.exercise_assistance",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Exercise sessions at 09:30 (Tuesday and Thursday; PT visit at 10:30 on Monday, Wednesday and Friday) and 16:45 daily; set up, count, stand by, record pain.",
+      "fields": {
+        "times": [
+          "09:30",
+          "16:45"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.mobility_walks",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Walk with Maya and her walker for 5-10 minutes at 12:00, 13:15 and 19:00 (19:35 on Wednesday after the video call).",
+      "fields": {
+        "times": [
+          "12:00",
+          "13:15",
+          "19:00"
+        ],
+        "duration": "5-10 minutes"
+      }
+    },
+    {
+      "fact_id": "care.documentation",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Complete the daily care log by 21:00 and call the care manager with any concerns.",
+      "fields": {
+        "times": [
+          "21:00"
+        ]
+      }
+    }
+  ],
+  "page_text": [
+    "Juniper Lane Home Care (Synthetic)\nClient care records\n1185 Harrowgate Avenue, Suite 3 | Lexington, MA 02421 | Tel 781-555-0160 | Fax 781-555-0163 | juniperlane.office@example.org\nDAILY CARE LOG\nDate: ____ / ____ / 20____\nClient Maya R. Ellison Date of birth 03/14/1948\nClient ID JLHC-SYN-1127 Address 47 Quillfeather Lane, Arlington, MA 02476\nCode status Full Code - attempt CPR; intubation and ventilation acceptable; transfer to hospital (MOLST 10/27/2026 on refrigerator door)\nCaregiver Jordan Alvarez, HHA - live-in caregiver, Mon 07:00 to Sat 07:00 - mobile 781-555-0164\nRelief caregiver Celia Marchetti, HHA - weekends, Sat 07:00 to Mon 07:00 - mobile 781-555-0165\nCare manager Monique Bellamy, RN 781-555-0162 | Agency on-call (after hours) 781-555-0161\nALLERGIES Peanuts - anaphylaxis (hives, lip and throat swelling) - severe\nShellfish - hives and vomiting - moderate\nPenicillin - hives - moderate\nEpinephrine auto-injector: red zippered pouch on the kitchen counter next to the refrigerator.\nA. Health checks (record the result and initial)\nTime Check Result Initials\n07:15 Blood glucose before breakfast - Maya does her own fingerstick ________ mg/dL\n07:20 Blood pressure - seated, left arm, after 5 minutes rest, before morning medicines ______ / ______ mmHg pulse ______\n07:25 Weight (Mondays only) - before breakfast, light clothing ________ lb\n17:45 Blood glucose before supper ________ mg/dL\n20:15 Right knee incision (also after showers); temperature if warm or chills [ ] No change [ ] Change Temp ______\n20:15 Both calves: new swelling, redness, warmth or pain [ ] None [ ] Present\nBedtime Pain score at bedtime (0-10) ________ / 10\nAny time Extra glucose check for low blood sugar symptoms Time ______ ________ mg/dL\nB. Medication reminder record\nMaya takes her own medicines from the weekly organizer filled by the home health nurse: remind, watch and initial (do not fill the organizer or change doses). Report\nany missed or refused dose to the care manager the same day. Aspirin stops after the evening dose on 12/15/2026.\nTime Medicine and dose Taken Not taken Initials\n07:30 Glipizide 5 mg tablet: 2.5 mg (1/2 tablet) by mouth, 30 minutes before breakfast [ ] Taken [ ] Refused [ ] Missed\n08:00 Metformin 500 mg tablet: 500 mg (1 tablet) by mouth with breakfast [ ] Taken [ ] Refused [ ] Missed\n08:00 Aspirin 81 mg delayed-release tablet: 81 mg (1 tablet) by mouth with breakfast [ ] Taken [ ] Refused [ ] Missed\n08:00 Acetaminophen 500 mg tablet: 1,000 mg (2 tablets) by mouth [ ] Taken [ ] Refused [ ] Missed\n08:00 Lisinopril 10 mg tablet: 10 mg (1 tablet) by mouth in the morning [ ] Taken [ ] Refused [ ] Missed\n08:00 Vitamin D3 25 mcg (1,000 units) tablet: 1,000 units (1 tablet) by mouth with breakfast [ ] Taken [ ] Refused [ ] Missed\n14:00 Acetaminophen 500 mg tablet: 1,000 mg (2 tablets) by mouth [ ] Taken [ ] Refused [ ] Missed\n18:00 Metformin 500 mg tablet: 500 mg (1 tablet) by mouth with supper [ ] Taken [ ] Refused [ ] Missed\n18:00 Aspirin 81 mg delayed-release tablet: 81 mg (1 tablet) by mouth with supper [ ] Taken [ ] Refused [ ] Missed\n20:00 Acetaminophen 500 mg tablet: 1,000 mg (2 tablets) by mouth [ ] Taken [ ] Refused [ ] Missed\n20:00 Simvastatin 20 mg tablet: 20 mg (1 tablet) by mouth in the evening [ ] Taken [ ] Refused [ ] Missed\n20:00 Sennosides 8.6 mg / docusate sodium 50 mg tablet: 2 tablets by mouth at bedtime [ ] Taken [ ] Refused [ ] Missed\nAS NEEDED: Oxycodone 5 mg tablet: 5 mg (1 tablet) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen - at least 6 hours apart,\nno more than 3 tablets in 24 hours (locked box).\nTime taken Pain before (0-10) Hours since last dose Pain 1 hour after (0-10) Initials\nJLHC Form DCL-04 (Rev. 06/2026) One log per day - file in the client binder Page 1 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "DAILY CARE LOG | Maya R. Ellison | DOB 03/14/1948 | Date ____/____/20____ Juniper Lane Home Care (Synthetic)\nC. Meals, snacks and fluids\nCarbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks. Snacks at 16:30 and 20:00 (15-20 g carbohydrate each, with a protein food). Do not\nskip meals, especially breakfast after the glipizide dose. Peanut-free and shellfish-free.\nMeal or snack What she ate Amount eaten Water (cups)\nPrepare breakfast at 07:40 and serve at 08:00 (45-60 g carbohydrate) [ ] All [ ] 3/4 [ ] 1/2 [ ] <1/2\nPrepare lunch at 12:15 and serve at 12:30 (45-60 g carbohydrate) [ ] All [ ] 3/4 [ ] 1/2 [ ] <1/2\nAfternoon snack - 16:30 [ ] All [ ] 3/4 [ ] 1/2 [ ] <1/2\nStart supper at 17:15 with Maya helping seated from about 17:30; serve\nat 18:00 (45-60 g carbohydrate) [ ] All [ ] 3/4 [ ] 1/2 [ ] <1/2\nEvening snack - 20:00 [ ] All [ ] 3/4 [ ] 1/2 [ ] <1/2\nFluids: Offer water with meals, medicines and exercise sessions; aim for 6-8 cups a day and note the total in the log.\nGoal - Fluids: 6-8 cups (48-64 oz) a day unless the nurse or doctor says otherwise; mostly water.\nCups today (tick each cup): [ ] 1 [ ] 2 [ ] 3 [ ] 4 [ ] 5 [ ] 6 [ ] 7 [ ] 8\nD. Exercise, icing and walks\nCaregiver: Exercise sessions at 09:30 (Tuesday and Thursday; PT visit at 10:30 on Monday, Wednesday and Friday) and 16:45 daily; set up, count, stand by, record\npain.\nSession Done Pain before Pain after Ice 20 min Initials\nMorning exercises 09:30 (Tue, Thu, Sat, Sun) [ ] Done [ ] Iced\nPT visit 10:30 (Mon, Wed, Fri) - ice after the visit [ ] Done [ ] Iced\nAfternoon exercises 16:45 (daily) [ ] Done [ ] Iced\nWalks: Walk with Maya and her walker for 5-10 minutes at 12:00, 13:15 and 19:00 (19:35 on Wednesday after the video call).\nWalk with rolling walker Minutes / distance Supervision Initials\nWalk 1 - 12:00 [ ] Standby\nWalk 2 - 13:15 [ ] Standby\nWalk 3 - 19:00 [ ] Standby\nE. Personal care, household and elimination\n[ ] 07:00 Up with standby help; walker in reach; pendant on [ ] 07:30 Wash up at sink, lower-body dressing (reacher, sock aid)\n[ ] Shower (Tue/Fri) on shower chair [ ] Sponge bath [ ] 20:15 Evening routine; bedside set up; walker and chime in reach\n[ ] Dishes/counters [ ] Bed made [ ] Laundry (Mon/Thu) [ ] Trash (Wed) [ ] Bathroom (Wed) [ ] Vacuum/dust (Fri) [ ] Plants (Mon/Thu) [ ] Mail\nBowel movement today: [ ] Yes Time ______ [ ] No Date of last BM ______________ (none in 3 days: call the nurse)\nMood: [ ] Calm [ ] Cheerful [ ] Worried [ ] Low [ ] New confusion Activities / companionship: ______________________\nF. Night (22:00-06:00 sleep period) - log every call\nTime Reason (chime, bathroom, pain, other) Help given Minutes awake\nG. Notes, changes and concerns\nComplete the daily care log by 21:00 and call the care manager with any concerns. Called care manager today? [ ] No [ ] Yes - time ______\nCaregiver signature Time completed Reviewed by (care manager) Date\nJLHC Form DCL-04 (Rev. 06/2026) One log per day - file in the client binder Page 2 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "DAILY CARE LOG | Maya R. Ellison | DOB 03/14/1948 | Date ____/____/20____ Juniper Lane Home Care (Synthetic)\nClient-specific instructions and when to call (reference - keep with the log)\nPrinted from the client's care plan. Check the binder for the newest version; the care manager updates this page when orders change.\nBlood glucose: Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.\nWhen to act - Below 70 mg/dL: Treat with the 15-15 rule: 4 oz juice or 4 glucose tablets, recheck in 15 minutes, repeat if still below 70; when above 70, give a snack if\nthe next meal is more than 1 hour away. Call the home health nurse the same day. Below 54 mg/dL, or she is confused, very drowsy or cannot swallow safely: Call\n911. Give nothing by mouth if she cannot swallow safely. Above 300 mg/dL once, or above 250 mg/dL on two checks in a row: Call the PCP office the same day (after\nhours: on-call line 781-555-0122).\nBlood pressure: Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.\nWhen to act - Top number 160 or higher, or bottom number 100 or higher, on a recheck after 5 minutes: Call the home health nurse or PCP office the same day. Top\nnumber below 100, or dizziness or lightheadedness when standing: Have her sit or lie down, recheck, and call the nurse or PCP the same day. Top number 180 or\nhigher or bottom number 110 or higher with chest pain, shortness of breath, severe headache, weakness, confusion or trouble speaking: Call 911.\nPain: Ask pain score 0-10 before and after each exercise session and at bedtime; goal 3 or less at rest, 5 or less with exercise.\nWhen to act - Pain 7 or higher not relieved 1 hour after oxycodone, or a sudden new increase in knee pain: Call the surgeon's office (after hours 781-555-0111).\nIncision: Check the right knee incision daily at about 20:15 and after showers; call the surgeon for temperature 101.0 F or higher or any incision change.\nWhen to act - Temperature 101.0 F (38.3 C) or higher, chills, or increasing redness, warmth, swelling, drainage or opening of the incision: Call the surgeon's office the\nsame day (after hours 781-555-0111).\nBlood clot signs: Check both calves daily for new swelling, redness, warmth or pain.\nWhen to act - New calf pain, swelling, redness or warmth in either leg: Call the surgeon's office the same day. Sudden shortness of breath, chest pain or coughing up\nblood: Call 911.\nBowels: Record bowel movements daily; call the home health nurse if none in 3 days.\nWhen to act - No bowel movement in 3 days: Call the home health nurse. Loose or watery stools: Hold senna-docusate that evening and tell the nurse at the next\ncontact.\nWeight: Weigh every Monday at 07:25 before breakfast.\nWhen to act - Loss of 5 lb or more in a month, or poor appetite (eating less than half of meals) for 2 days: Tell the home health nurse or care manager.\nHome exercises: Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily.\nIcing: Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling.\nWalking: Walk with the rolling walker for 5-10 minutes 3 times a day (12:00, 13:15 and 19:00) with standby supervision, and get up to walk at least every 1-2\nhours while awake.\nDiet: Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks. Fluids: 6-8 cups (48-64 oz) a day unless the nurse or doctor says\notherwise; mostly water.\nAllergic reaction: Peanuts (severe) and shellfish: strict avoidance. Anaphylaxis: give the epinephrine auto-injector into the outer thigh, call 911, lie her down\nwith legs raised (sit up if breathing is hard); second dose after 5 minutes if not improving.\nWho to call\nEmergency 911 first - then the agency on-call line and Leah\nCare manager (non-emergency, first call) Monique Bellamy, RN 781-555-0162\nAgency office / on-call (24 hours) 781-555-0160 / 781-555-0161\nHome health nurse line (24 hours) Thistlewood Home Health (Synthetic) 781-555-0131\nSurgeon's office Marcus T. Feldhaus, MD 781-555-0110 (after hours 781-555-0111)\nPrimary care Grace Lindqvist, MD 781-555-0120 (after hours 781-555-0122)\nDaughter / health care proxy agent Leah M. Park 919-555-0143\nJLHC Form DCL-04 (Rev. 06/2026) One log per day - file in the client binder Page 3 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

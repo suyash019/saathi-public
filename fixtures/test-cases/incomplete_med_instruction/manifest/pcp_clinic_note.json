@@ -1,0 +1,281 @@
+{
+  "document_id": "pcp_clinic_note",
+  "filename": "pcp_office_visit_note_2026-12-08.pdf",
+  "title": "Primary Care Office Visit Note - post-hospital follow-up",
+  "category": "clinic_note",
+  "document_date": "2026-12-08",
+  "author": "Grace Lindqvist, MD",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient Maya R. Ellison Date of birth 03/14/1948 (age 78)",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "sex": "Female",
+        "mrn": "SYN-000482"
+      }
+    },
+    {
+      "fact_id": "appt.pcp_followup",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Date of service 12/08/2026 1:30 PM",
+      "fields": {
+        "date": "2026-12-08",
+        "time": "13:30",
+        "provider": "Grace Lindqvist, MD",
+        "type": "Office visit (post-hospital follow-up)",
+        "status": "completed"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metformin 500 mg tablet - Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "sig": "Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+        "dose": "500 mg (1 tablet)",
+        "frequency": "twice daily with breakfast and supper",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Glipizide 5 mg tablet - Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "sig": "Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+        "dose": "2.5 mg (1/2 tablet)",
+        "frequency": "once daily, 30 minutes before breakfast",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Lisinopril 10 mg tablet - Take 1 tablet (10 mg) by mouth once daily in the morning.",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "sig": "Take 1 tablet (10 mg) by mouth once daily in the morning.",
+        "dose": "10 mg (1 tablet)",
+        "frequency": "once daily in the morning",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Simvastatin 20 mg tablet - Take 1 tablet (20 mg) by mouth once daily in the evening.",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "sig": "Take 1 tablet (20 mg) by mouth once daily in the evening.",
+        "dose": "20 mg (1 tablet)",
+        "frequency": "once daily in the evening",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Aspirin 81 mg delayed-release tablet - Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "sig": "Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+        "dose": "81 mg (1 tablet)",
+        "frequency": "twice daily with breakfast and supper",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Acetaminophen 500 mg tablet - Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "sig": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+        "dose": "1,000 mg (2 tablets)",
+        "frequency": "three times daily (scheduled)",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Oxycodone 5 mg tablet - Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "sig": "Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+        "dose": "5 mg (1 tablet)",
+        "frequency": "every 6 hours as needed for severe pain",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Sennosides 8.6 mg / docusate sodium 50 mg tablet - Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "sig": "Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+        "dose": "2 tablets",
+        "frequency": "once daily at bedtime (evening medicines)",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet - Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "sig": "Take 1 tablet (1,000 units) by mouth once daily with breakfast.",
+        "dose": "1,000 units (1 tablet)",
+        "frequency": "once daily with breakfast",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Epinephrine 0.3 mg auto-injector - Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "sig": "Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.",
+        "dose": "0.3 mg (1 auto-injector)",
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector",
+        "status": "continued"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 2,
+      "quote": "1. Essential (primary) hypertension (I10) - above goal on lisinopril.",
+      "fields": {
+        "name": "Essential (primary) hypertension",
+        "icd10": "I10",
+        "assessment": "above goal on lisinopril",
+        "assessment_date": "2026-12-08"
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 2,
+      "quote": "2. Type 2 diabetes mellitus without complications (E11.9)",
+      "fields": {
+        "name": "Type 2 diabetes mellitus without complications",
+        "icd10": "E11.9"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 2,
+      "quote": "Continue home blood pressure checks once daily at 7:20 AM",
+      "fields": {
+        "frequency": "Once daily",
+        "times": [
+          "07:20"
+        ]
+      }
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "entity": "appointment",
+      "page": 2,
+      "quote": "Keep the 6-week orthopedic visit on 12/21/2026 at 10:15 AM.",
+      "fields": {
+        "date": "2026-12-21",
+        "time": "10:15"
+      }
+    },
+    {
+      "fact_id": "med.amlodipine",
+      "entity": "medication",
+      "page": 2,
+      "quote": "Start amlodipine 2.5 mg tablet by mouth.",
+      "fields": {
+        "name": "Amlodipine 2.5 mg tablet",
+        "dose": "2.5 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": null,
+        "times": [],
+        "start_date": "2026-12-08",
+        "prescriber": "Grace Lindqvist, MD",
+        "quantity_dispensed": "30 tablets",
+        "refills": 2,
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "status": "new"
+      }
+    },
+    {
+      "fact_id": "appt.pcp_bp_recheck",
+      "entity": "appointment",
+      "page": 2,
+      "quote": "Return to clinic in 4 weeks for a blood pressure recheck; the front desk will call with a date and time.",
+      "fields": {
+        "type": "Primary care blood pressure recheck",
+        "interval": "in 4 weeks",
+        "date": null,
+        "time": null,
+        "provider": "Grace Lindqvist, MD",
+        "status": "to be scheduled"
+      }
+    }
+  ],
+  "page_text": [
+    "15 Brookmere Street, Suite 200\nPleasant Ridge Primary Care (Synthetic)\nArlington, MA 02474\nTel 781-555-0120 | Fax 781-555-0121\nInternal Medicine | Primary Care\nOFFICE VISIT NOTE Date of service 12/08/2026 1:30 PM\nProvider Grace Lindqvist, MD\nPost-hospital follow-up - established patient\nVisit type Office visit\nMRN SYN-000482\nPatient Maya R. Ellison Date of birth 03/14/1948 (age 78)\nSex Female Accompanied by Jordan Alvarez, caregiver (Juniper Lane\nHome Care (Synthetic))\nChief Complaint\nFollow-up after hospital stay for right knee replacement; review of fasting labs; diabetes and blood pressure check;\nmedication review.\nHistory of Present Illness\nMs. Ellison is a 78-year-old woman seen for follow-up after a right total knee arthroplasty on 11/10/2026 by Dr. Feldhaus at\nWrenfield Regional Medical Center (Synthetic), discharged home on 11/12/2026. She is receiving home health physical\ntherapy three times a week and weekly skilled nursing visits, and has a live-in caregiver on weekdays. She reports knee\npain is improving with scheduled acetaminophen. Fasting labs were drawn on 12/03/2026. Her home blood pressure log\nwas reviewed: average 132/77 for 11/23-11/27/2026, with similar readings since, above her goal of below 130/80. No\ndizziness, chest pain, shortness of breath or leg swelling. No low blood sugars reported.\nCurrent Medications (reviewed at this visit)\nMetformin 500 mg tablet - Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.\nGlipizide 5 mg tablet - Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.\nLisinopril 10 mg tablet - Take 1 tablet (10 mg) by mouth once daily in the morning.\nSimvastatin 20 mg tablet - Take 1 tablet (20 mg) by mouth once daily in the evening.\nAspirin 81 mg delayed-release tablet - Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after\nthe evening dose on 12/15/2026.\nAcetaminophen 500 mg tablet - Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not\nexceed 3,000 mg of acetaminophen in 24 hours.\nOxycodone 5 mg tablet - Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by\nacetaminophen. Do not take more than 3 tablets in 24 hours.\nSennosides 8.6 mg / docusate sodium 50 mg tablet - Take 2 tablets by mouth at bedtime. Hold for loose stools.\nVitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet - Take 1 tablet (1,000 units) by mouth once daily with breakfast.\nEpinephrine 0.3 mg auto-injector - Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call\n911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve.\nAllergies\nPeanuts - anaphylaxis (hives, lip and throat swelling) - severe\nShellfish - hives and vomiting - moderate\nPenicillin - hives - moderate\nOffice Visit Note - Pleasant Ridge Primary Care (Synthetic) - printed 12/08/2026 Page 1 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | MRN SYN-000482 | DOB 03/14/1948 | DOS 12/08/2026 Pleasant Ridge Primary Care (Synthetic)\nVital Signs\nBlood pressure 138/78 mmHg (left arm, seated); repeat 136/76 mmHg after 5 minutes\nPulse 72 /min, regular\nTemperature 97.9 F (oral)\nRespirations 16 /min\nSpO2 98% on room air\nWeight 167 lb\nExamination\nGeneral: well appearing, walks into the room with a rolling walker. Heart: regular rate and rhythm, no murmur. Lungs: clear.\nExtremities: right knee incision healing well, no redness, warmth or drainage; no calf tenderness; no ankle swelling.\nResults\nFasting labs from 12/03/2026 (Hemoglobin A1c, Fasting lipid panel, Basic metabolic panel (kidney function and potassium),\nComplete blood count) were reviewed with the patient. See the separate laboratory report.\nAssessment and Plan\n1. Essential (primary) hypertension (I10) - above goal on lisinopril.\n• Start amlodipine 2.5 mg tablet by mouth.\n• Continue lisinopril 10 mg once daily in the morning.\n• Continue home blood pressure checks once daily at 7:20 AM, seated, left arm, before morning medicines; bring the log\nto the next visit.\n• Rise slowly from sitting or lying; call the office for dizziness or lightheadedness when standing.\n2. Type 2 diabetes mellitus without complications (E11.9)\n• Continue metformin 500 mg twice daily with breakfast and supper.\n• Continue glipizide 2.5 mg (1/2 tablet) once daily 30 minutes before breakfast.\n• Continue fingerstick glucose twice daily before breakfast and before supper.\n3. Aftercare following right total knee arthroplasty (Z47.1, Z96.651)\n• Per orthopedics. Aspirin 81 mg twice daily through the evening dose on 12/15/2026.\n• Keep the 6-week orthopedic visit on 12/21/2026 at 10:15 AM.\n4. Acute postoperative blood loss anemia, mild (D62) - CBC reviewed; no change in management.\nMedication Changes This Visit\nNEW amlodipine 2.5 mg tablet - 1 tablet by mouth. Disp: 30 tablets. Refills: 2.\nSent to Cobblestone Community Pharmacy (Synthetic), 142 Larkhill Avenue, Arlington, MA 02474 (e-prescription)\nUnchanged All other medications continued as listed above.\nFollow-up\nReturn to clinic in 4 weeks for a blood pressure recheck; the front desk will call with a date and time.\nPatient and caregiver verbalized understanding of the plan. A visit summary was given at check-out.\nElectronically signed by Grace Lindqvist, MD on 12/08/2026 at 16:52.\nOffice Visit Note - Pleasant Ridge Primary Care (Synthetic) - printed 12/08/2026 Page 2 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

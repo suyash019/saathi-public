@@ -1,0 +1,418 @@
+{
+  "document_id": "pt_home_exercise_program",
+  "filename": "07_pt_home_exercise_program.pdf",
+  "title": "Home Exercise Program - Right Total Knee Arthroplasty",
+  "category": "therapy_plan",
+  "document_date": "2026-11-23",
+  "author": "Rachel Nwosu, PT, DPT",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 5,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient: Maya R. Ellison | DOB: 03/14/1948 | Age: 78 | Sex: Female | HH Record: THH-SYN-20417",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "home_health_record_no": "THH-SYN-20417"
+      }
+    },
+    {
+      "fact_id": "pt.plan",
+      "entity": "physical_therapy_plan",
+      "page": 1,
+      "quote": "PT 3W5 - 3 visits a week (Monday, Wednesday and Friday) for 5 weeks",
+      "fields": {
+        "frequency": "3 visits a week (Monday, Wednesday and Friday) for 5 weeks",
+        "frequency_code": "PT 3W5",
+        "visit_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "visit_time": "10:30-11:30",
+        "first_visit": "2026-11-16",
+        "last_visit": "2026-12-18",
+        "evaluation_date": "2026-11-13",
+        "hep_updated": "2026-11-23"
+      }
+    },
+    {
+      "fact_id": "pt.weight_bearing",
+      "entity": "physical_therapy_precaution",
+      "page": 1,
+      "quote": "Weight bearing as tolerated on the right leg; use the rolling walker for all walking until the physical therapist clears a cane.",
+      "fields": {
+        "status": "Weight bearing as tolerated (WBAT), right leg",
+        "device": "rolling walker",
+        "side": "right"
+      }
+    },
+    {
+      "fact_id": "pt.hep_schedule",
+      "entity": "exercise_schedule",
+      "page": 1,
+      "quote": "Exercise sessions twice a day: 9:30 AM on Tuesday, Thursday, Saturday and Sunday",
+      "fields": {
+        "sessions_per_day": 2,
+        "morning": "09:30 on Tuesday, Thursday, Saturday and Sunday; on Monday, Wednesday and Friday the 10:30 PT visit replaces the morning session",
+        "afternoon": "16:45 every day"
+      }
+    },
+    {
+      "fact_id": "goal.knee_rom",
+      "entity": "care_goal",
+      "page": 1,
+      "quote": "Right knee bends to at least 110 degrees and straightens fully (0 degrees) 12/18/2026",
+      "fields": {
+        "goal": "Right knee bends to at least 110 degrees and straightens fully (0 degrees)",
+        "target_date": "2026-12-18",
+        "domain": "Physical therapy"
+      }
+    },
+    {
+      "fact_id": "goal.ambulation",
+      "entity": "care_goal",
+      "page": 1,
+      "quote": "Walk 300 feet with the rolling walker without standby help and begin cane training 12/18/2026",
+      "fields": {
+        "goal": "Walk 300 feet with the rolling walker without standby help and begin cane training",
+        "target_date": "2026-12-18",
+        "domain": "Physical therapy"
+      }
+    },
+    {
+      "fact_id": "goal.stairs",
+      "entity": "care_goal",
+      "page": 1,
+      "quote": "Go up and down the 3 front steps with the handrail with supervision only 12/11/2026",
+      "fields": {
+        "goal": "Go up and down the 3 front steps with the handrail with supervision only",
+        "target_date": "2026-12-11",
+        "domain": "Physical therapy"
+      }
+    },
+    {
+      "fact_id": "safety.fall_risk",
+      "entity": "safety_precaution",
+      "page": 1,
+      "quote": "High fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights on, pendant worn, standby for walking and stairs.",
+      "fields": {
+        "risk_level": "High",
+        "measures": [
+          "Rolling walker within reach at all times, including at the bedside at night",
+          "Keep walkways clear of cords, clutter and rugs",
+          "Non-skid closed-back footwear; no socks alone on floors",
+          "Night lights on in bedroom, hallway and bathroom",
+          "Medical alert pendant worn at all times",
+          "Standby supervision for walking, showers and the front steps",
+          "Sit to dress; use grab bars and the raised toilet seat",
+          "If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager"
+        ]
+      }
+    },
+    {
+      "fact_id": "pt.ankle_pumps",
+      "entity": "exercise",
+      "page": 2,
+      "quote": "Ankle pumps: 1 set of 20, 3 times a day.",
+      "fields": {
+        "name": "Ankle pumps",
+        "sets": 1,
+        "reps": 20,
+        "hold_seconds": null,
+        "duration_minutes": null,
+        "times_per_day": 3,
+        "equipment": null,
+        "position": "Lying on back or sitting with legs straight",
+        "schedule": "With the morning session, the afternoon session and at bedtime (about 20:45)",
+        "start_date": "2026-11-13",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.quad_sets",
+      "entity": "exercise",
+      "page": 2,
+      "quote": "Quad sets: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Quad sets",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "equipment": null,
+        "position": "Lying on back with the right leg straight",
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-11-13",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.glute_sets",
+      "entity": "exercise",
+      "page": 2,
+      "quote": "Glute sets: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Glute sets",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "equipment": null,
+        "position": "Lying on back with legs straight",
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-11-13",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.heel_slides",
+      "entity": "exercise",
+      "page": 2,
+      "quote": "Heel slides: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Heel slides",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "equipment": "Strap or long towel",
+        "position": "Lying on back on the bed",
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-11-13",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.short_arc_quads",
+      "entity": "exercise",
+      "page": 3,
+      "quote": "Short arc quads: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Short arc quads",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "equipment": "Rolled bath towel",
+        "position": "Lying on back with a rolled towel (about 6 inches thick) under the right knee",
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-11-23",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.straight_leg_raises",
+      "entity": "exercise",
+      "page": 3,
+      "quote": "Straight leg raises: 2 sets of 10, hold 3 seconds, 2 times a day.",
+      "fields": {
+        "name": "Straight leg raises",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 3,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "equipment": null,
+        "position": "Lying on back with the left knee bent and left foot flat",
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-11-23",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.seated_knee_flexion",
+      "entity": "exercise",
+      "page": 3,
+      "quote": "Seated knee bends: 1 set of 10, hold 10 seconds, 2 times a day.",
+      "fields": {
+        "name": "Seated knee bends",
+        "sets": 1,
+        "reps": 10,
+        "hold_seconds": 10,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "equipment": null,
+        "position": "Sitting in a firm chair with armrests",
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-11-23",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.heel_prop",
+      "entity": "exercise",
+      "page": 3,
+      "quote": "Heel prop: 10 minutes, 3 times a day.",
+      "fields": {
+        "name": "Heel prop (knee straightening stretch)",
+        "sets": 1,
+        "reps": 1,
+        "hold_seconds": null,
+        "duration_minutes": 10,
+        "times_per_day": 3,
+        "equipment": "Rolled towel or footstool",
+        "position": "Sitting in the recliner or lying down with the right heel on a rolled towel or footstool and nothing under the knee",
+        "schedule": "After the morning session, at the start of afternoon rest (14:30) and after the afternoon session",
+        "start_date": "2026-11-13",
+        "assistance": "Standby supervision"
+      }
+    },
+    {
+      "fact_id": "pt.walker_ambulation",
+      "entity": "exercise",
+      "page": 4,
+      "quote": "Walk with the rolling walker for 5-10 minutes 3 times a day (12:00 PM, 1:15 PM and 7:00 PM) with standby supervision, and get up to walk at least every 1-2 hours while awake.",
+      "fields": {
+        "times": [
+          "12:00",
+          "13:15",
+          "19:00"
+        ],
+        "duration_minutes": "5-10",
+        "times_per_day": 3,
+        "device": "rolling walker",
+        "supervision": "standby",
+        "frequency_while_awake": "at least every 1-2 hours"
+      }
+    },
+    {
+      "fact_id": "pt.icing",
+      "entity": "therapy_instruction",
+      "page": 4,
+      "quote": "Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling.",
+      "fields": {
+        "duration_minutes": 20,
+        "when": "after each exercise session and PT visit, and as needed for pain or swelling"
+      }
+    },
+    {
+      "fact_id": "pt.elevation",
+      "entity": "therapy_instruction",
+      "page": 4,
+      "quote": "Elevate the right leg 3 times a day for 20 minutes with pillows under the calf and heel, never under the knee.",
+      "fields": {
+        "times_per_day": 3,
+        "duration_minutes": 20,
+        "support": "pillows under the calf and heel, never under the knee"
+      }
+    },
+    {
+      "fact_id": "pt.precautions",
+      "entity": "physical_therapy_precaution",
+      "page": 4,
+      "quote": "Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.",
+      "fields": {
+        "items": [
+          "Do not put a pillow or towel roll under the knee when resting or sleeping; keep the knee straight (the roll is used only during short arc quads, then removed)",
+          "No kneeling on the right knee",
+          "Do not twist or pivot on the right leg; take small steps to turn",
+          "Sit in firm chairs with armrests; avoid low soft couches",
+          "No tub baths, hot tubs or swimming until the surgeon clears the incision",
+          "Wear supportive closed-back non-skid shoes or slippers",
+          "No driving until cleared by the surgeon"
+        ]
+      }
+    },
+    {
+      "fact_id": "pt.stairs",
+      "entity": "physical_therapy_precaution",
+      "page": 4,
+      "quote": "Front steps: use the handrail, go up with the left leg first and down with the right leg first, one step at a time, with the caregiver standing one step below her.",
+      "fields": {
+        "entry": "front entry, 3 steps, handrail on the right going up",
+        "up_first": "left leg",
+        "down_first": "right leg",
+        "caregiver_position": "one step below"
+      }
+    },
+    {
+      "fact_id": "monitor.pain",
+      "entity": "monitoring",
+      "page": 4,
+      "quote": "Ask pain score 0-10 before and after each exercise session and at bedtime; goal 3 or less at rest, 5 or less with exercise.",
+      "fields": {
+        "scale": "0-10",
+        "frequency": "Before and 30 minutes after each exercise session, at bedtime, and whenever she reports pain",
+        "target": "3 or less at rest and 5 or less with exercise"
+      }
+    },
+    {
+      "fact_id": "safety.dvt_pe",
+      "entity": "safety_precaution",
+      "page": 4,
+      "quote": "Call the surgeon the same day for new calf pain, swelling, redness or warmth; call 911 for sudden shortness of breath, chest pain or coughing up blood.",
+      "fields": {
+        "call_surgeon_same_day": "new calf pain, swelling, redness or warmth",
+        "call_911": "sudden shortness of breath, chest pain or coughing up blood"
+      }
+    },
+    {
+      "fact_id": "appt.pt_home_visits",
+      "entity": "appointment",
+      "page": 5,
+      "quote": "Home PT Monday, Wednesday and Friday at 10:30 AM through 12/18/2026.",
+      "fields": {
+        "recurrence": "Monday, Wednesday and Friday",
+        "time": "10:30",
+        "duration_minutes": 60,
+        "dates": [
+          "2026-11-30",
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-09",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-16",
+          "2026-12-18"
+        ],
+        "last_visit": "2026-12-18",
+        "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476"
+      }
+    },
+    {
+      "fact_id": "provider.pt_nwosu",
+      "entity": "provider",
+      "page": 5,
+      "quote": "Physical therapist Rachel Nwosu, PT, DPT 781-555-0133 rachel.nwosu@example.org",
+      "fields": {
+        "name": "Rachel Nwosu, PT, DPT",
+        "role": "Home health physical therapist",
+        "phone": "781-555-0133",
+        "email": "rachel.nwosu@example.org",
+        "organization": "Thistlewood Home Health (Synthetic)"
+      }
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "entity": "provider",
+      "page": 5,
+      "quote": "Agency office Thistlewood Home Health (Synthetic) 781-555-0130 Fax 781-555-0134",
+      "fields": {
+        "name": "Thistlewood Home Health (Synthetic)",
+        "phone": "781-555-0130",
+        "fax": "781-555-0134",
+        "after_hours": "781-555-0131",
+        "address": "400 Meadowmere Road, Suite 5, Woburn, MA 01801"
+      }
+    }
+  ],
+  "page_text": [
+    "400 Meadowmere Road, Suite 5\nThistlewood Home Health (Synthetic)\nWoburn, MA 01801\nTel 781-555-0130 | Fax 781-555-0134\nRehabilitation Services - Physical Therapy\nwww.example.org\nMedicare-certified home health agency\nHOME EXERCISE PROGRAM (HEP) Date issued 11/23/2026\nPT evaluation 11/13/2026\nPhysical therapy after right total knee arthroplasty - updated program\nTherapist Rachel Nwosu, PT, DPT\nTherapist phone 781-555-0133\nPatient: Maya R. Ellison | DOB: 03/14/1948 | Age: 78 | Sex: Female | HH Record: THH-SYN-20417\nDiagnosis Aftercare following right total knee arthroplasty (Z47.1, Z96.651)\nSurgery Right total knee arthroplasty (cemented) on 11/10/2026 - Marcus T. Feldhaus, MD\nAddress 47 Quillfeather Lane, Arlington, MA Hospital MRN SYN-000482\n02476\nCertification 11/13/2026 to 01/11/2027 Physician Marcus T. Feldhaus, MD (certifying)\nYour Physical Therapy Plan\nPlan of care: PT 3W5 - 3 visits a week (Monday, Wednesday and Friday) for 5 weeks, 10:30-11:30 AM, first visit\n11/16/2026, last visit 12/18/2026.\nAfter home therapy: Need for outpatient PT to be decided at the 6-week orthopedic visit on 12/21/2026.\nWeight bearing: Weight bearing as tolerated on the right leg; use the rolling walker for all walking until the\nphysical therapist clears a cane.\nExercise sessions twice a day: 9:30 AM on Tuesday, Thursday, Saturday and Sunday (on Monday, Wednesday and Friday\nthe 10:30 AM PT visit replaces the morning session) and 4:45 PM every day.\nCaregiver role during sessions: Set up the bed or chair and strap, cue and count repetitions, stand by for safety, record pain before and after, then\nstart icing.\nYour Day at a Glance\nTime Days Activity\n9:30 AM Tue, Thu, Sat, Sun Morning exercise session (exercises 1-8), then ice and elevate\n10:30-11:30 AM Mon, Wed, Fri Home PT visit (replaces the morning session), then ice and elevate\n12:00 PM and 1:15 PM Every day Walk with the rolling walker 5-10 minutes\n2:30 PM Every day Afternoon rest: elevate the right leg; heel prop 10 minutes\n4:45 PM Every day Afternoon exercise session (exercises 1-8), then ice and elevate\n7:00 PM Every day Walk with the rolling walker 5-10 minutes\nAbout 8:45 PM Every day Ankle pumps at bedtime (1 set of 20)\nTherapy Goals\nGoal Target date\nRight knee bends to at least 110 degrees and straightens fully (0 degrees) 12/18/2026\nWalk 300 feet with the rolling walker without standby help and begin cane training 12/18/2026\nGo up and down the 3 front steps with the handrail with supervision only 12/11/2026\nFall Prevention\nHigh fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights on, pendant worn,\nstandby for walking and stairs.\nIf she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager.\nTHH-PT-07 Home Exercise Program (Rev. 06/2026) Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | HH Record THH-SYN-20417 | Home Exercise Program Thistlewood Home Health (Synthetic)\nYour Exercises\nMove slowly and smoothly, breathe normally and do not hold your breath. Some discomfort is expected; sharp pain is not. Lying exercises are\ndone on the bed; seated exercises in a firm chair with armrests. The right (operated) leg is shown in red. Caregiver, for every exercise: stand by,\ncount repetitions, remind her to breathe; stop and note it if she has sharp pain.\n1. Ankle pumps\nCirculation | Started 11/13/2026\nAnkle pumps: 1 set of 20, 3 times a day.\nSets 1 Reps 20 Hold -- Times a day 3\nPosition: Lying on back or sitting with legs straight\nHow to: Slowly point both feet down, then pull toes up toward the nose. Keep the movement\nsmooth.\nWhen: With the morning session, the afternoon session and at bedtime (about 8:45 PM)\nEquipment: None\nAssistance: Standby supervision by caregiver\n2. Quad sets\nStrengthening | Started 11/13/2026\nQuad sets: 2 sets of 10, hold 5 seconds, 2 times a day.\nSets 2 Reps 10 Hold 5 sec Times a day 2\nPosition: Lying on back with the right leg straight\nHow to: Tighten the front thigh muscle and press the back of the right knee down toward the\nbed. Hold, then relax.\nWhen: Morning and afternoon sessions\nEquipment: None\nAssistance: Standby supervision by caregiver\n3. Glute sets\nStrengthening | Started 11/13/2026\nGlute sets: 2 sets of 10, hold 5 seconds, 2 times a day.\nSets 2 Reps 10 Hold 5 sec Times a day 2\nPosition: Lying on back with legs straight\nHow to: Squeeze the buttock muscles together. Hold, then relax.\nWhen: Morning and afternoon sessions\nEquipment: None\nAssistance: Standby supervision by caregiver\n4. Heel slides\nRange of motion | Started 11/13/2026\nHeel slides: 2 sets of 10, hold 5 seconds, 2 times a day.\nSets 2 Reps 10 Hold 5 sec Times a day 2\nPosition: Lying on back on the bed\nHow to: Slide the right heel toward the buttock, bending the knee as far as comfortable.\nHold, then slide back to straight. A strap around the foot may help.\nWhen: Morning and afternoon sessions\nEquipment: Strap or long towel\nAssistance: Standby supervision by caregiver\nTHH-PT-07 Home Exercise Program (Rev. 06/2026) Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | HH Record THH-SYN-20417 | Home Exercise Program Thistlewood Home Health (Synthetic)\n5. Short arc quads\nStrengthening | NEW - added 11/23/2026\nShort arc quads: 2 sets of 10, hold 5 seconds, 2 times a day.\nSets 2 Reps 10 Hold 5 sec Times a day 2\nPosition: Lying on back with a rolled towel (about 6 inches thick) under the right knee\nHow to: Tighten the thigh and lift the heel until the knee is straight. Hold, then lower slowly.\nRemove the towel roll as soon as the exercise is done.\nWhen: Morning and afternoon sessions\nEquipment: Rolled bath towel\nCaution: The towel roll is for this exercise only; never leave it under the knee\nAssistance: Standby supervision by caregiver\n6. Straight leg raises\nStrengthening | NEW - added 11/23/2026\nStraight leg raises: 2 sets of 10, hold 3 seconds, 2 times a day.\nSets 2 Reps 10 Hold 3 sec Times a day 2\nPosition: Lying on back with the left knee bent and left foot flat\nHow to: Tighten the right thigh to lock the knee straight, lift the right leg to the height of the\nleft knee, hold, then lower slowly.\nWhen: Morning and afternoon sessions\nEquipment: None\nCaution: If the knee bends while lifting, stop and do quad sets instead\nAssistance: Standby supervision by caregiver\n7. Seated knee bends\nRange of motion | NEW - added 11/23/2026\nSeated knee bends: 1 set of 10, hold 10 seconds, 2 times a day.\nSets 1 Reps 10 Hold 10 sec Times a day 2\nPosition: Sitting in a firm chair with armrests\nHow to: Slide the right foot back under the chair as far as comfortable, hold, then slide it\nforward again.\nWhen: Morning and afternoon sessions\nEquipment: None\nAssistance: Standby supervision by caregiver\n8. Heel prop (knee straightening stretch)\nStretch | Started 11/13/2026\nHeel prop: 10 minutes, 3 times a day.\nSets 1 Reps 1 Duration 10 min Times a day 3\nPosition: Sitting in the recliner or lying down with the right heel on a rolled towel or footstool\nand nothing under the knee\nHow to: Let the knee relax and straighten. Stay in position for 10 minutes.\nWhen: After the morning session, at the start of afternoon rest (2:30 PM) and after the\nafternoon session\nEquipment: Rolled towel or footstool\nAssistance: Standby supervision by caregiver\nTHH-PT-07 Home Exercise Program (Rev. 06/2026) Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | HH Record THH-SYN-20417 | Home Exercise Program Thistlewood Home Health (Synthetic)\nWalking, Ice and Elevation\nWalking program. Walk with the rolling walker for 5-10 minutes 3 times a day (12:00 PM, 1:15 PM and 7:00 PM) with\nstandby supervision, and get up to walk at least every 1-2 hours while awake. Caregiver: walker within reach at all times,\nincluding at night. Increase distance as tolerated. Stand close on her right side for supervision.\nIce. Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling. Thin\ntowel between the cold pack and skin; no more than 20 minutes at a time; check skin after. Two reusable cold packs rotate\nin the freezer.\nElevation. Elevate the right leg 3 times a day for 20 minutes with pillows under the calf and heel, never under the knee.\nAnkle above heart level. Usually combined with icing after the morning and afternoon sessions and at the start of the\nafternoon rest (2:30 PM).\nKnee Precautions\nUntil your surgeon tells you otherwise\nKnee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no\ntub baths, hot tubs or swimming until the surgeon clears the incision.\n• Do not put a pillow or towel roll under the knee when resting or sleeping; keep the knee straight (the roll is used only during short arc quads,\nthen removed)\n• No kneeling on the right knee\n• Do not twist or pivot on the right leg; take small steps to turn\n• Sit in firm chairs with armrests; avoid low soft couches\n• No tub baths, hot tubs or swimming until the surgeon clears the incision\n• Wear supportive closed-back non-skid shoes or slippers\n• No driving until cleared by the surgeon\nStairs\nFront steps: use the handrail, go up with the left leg first and down with the right leg first, one step at a time, with the\ncaregiver standing one step below her. Use the front entry (3 steps, handrail on the right going up). Do not use the side\ndoor (2 steps, no rail) or the basement or second-floor stairs.\nRemember: up with the good (left) leg, down with the operated (right) leg.\nPain Scores\nAsk pain score 0-10 before and after each exercise session and at bedtime; goal 3 or less at rest, 5 or less with exercise.\nWrite the scores in the exercise log.\nWhen to Stop and Call\nStop exercising and rest if you have sharp or sudden pain, new calf pain, dizziness or shortness of breath. Tell your\ntherapist at the next visit, or call sooner if it does not settle.\nBlood clot warning signs. Call the surgeon the same day for new calf pain, swelling, redness or warmth; call 911 for\nsudden shortness of breath, chest pain or coughing up blood.\nPain. Pain 7 or higher not relieved 1 hour after oxycodone, or a sudden new increase in knee pain: call the surgeon's office\n(after hours 781-555-0111).\nIncision. Call the surgeon the same day for temperature 101.0 F or higher, chills, or increasing redness, warmth, swelling,\ndrainage or opening of the incision.\nEmergency: call 911 for chest pain, sudden shortness of breath, or a fall with injury.\nTHH-PT-07 Home Exercise Program (Rev. 06/2026) Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | HH Record THH-SYN-20417 | Home Exercise Program Thistlewood Home Health (Synthetic)\nPhysical Therapy Visit Schedule\nHome PT Monday, Wednesday and Friday at 10:30 AM through 12/18/2026. Each visit lasts about 60 minutes\n(10:30-11:30 AM).\nWeek Monday Wednesday Friday\nWeek 1 Mon 11/16/2026 Wed 11/18/2026 Fri 11/20/2026\nWeek 2 Mon 11/23/2026 Wed 11/25/2026 Fri 11/27/2026\nWeek 3 Mon 11/30/2026 Wed 12/02/2026 Fri 12/04/2026\nWeek 4 Mon 12/07/2026 Wed 12/09/2026 Fri 12/11/2026\nWeek 5 Mon 12/14/2026 Wed 12/16/2026 Fri 12/18/2026\nBefore each visit: morning acetaminophen at 8:00 AM as scheduled; shorts or loose pants and supportive shoes; walker and cold pack ready;\nhallway clear.\nQuestions? Call Us\nContact Name Phone Other\nPhysical therapist Rachel Nwosu, PT, DPT 781-555-0133 rachel.nwosu@example.org\nAgency office Thistlewood Home Health (Synthetic) 781-555-0130 Fax 781-555-0134\n24-hour nurse line Thistlewood Home Health (Synthetic) 781-555-0131 Nights and weekends\nSurgeon's office Marcus T. Feldhaus, MD 781-555-0110 After hours 781-555-0111\nProgram reviewed with the patient and caregiver; copy left in the home folder.\n11/23/2026 11/23/2026\nPhysical therapist signature Date Patient or caregiver signature Date\nRachel Nwosu, PT, DPT Maya R. Ellison\nExercise and Pain Log\nWeek of: ______________ Bring this log to each PT visit. Pain 0 = no pain, 10 = worst pain.\nDay Session Pain before Pain after All exercises done Iced 20 min Initials\nMon AM / PT visit\nPM (4:45 PM)\nTue AM / PT visit\nPM (4:45 PM)\nWed AM / PT visit\nPM (4:45 PM)\nThu AM / PT visit\nPM (4:45 PM)\nFri AM / PT visit\nPM (4:45 PM)\nSat AM / PT visit\nPM (4:45 PM)\nSun AM / PT visit\nPM (4:45 PM)\nTHH-PT-07 Home Exercise Program (Rev. 06/2026) Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

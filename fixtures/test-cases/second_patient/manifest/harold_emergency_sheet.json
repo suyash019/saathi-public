@@ -1,0 +1,253 @@
+{
+  "document_id": "harold_emergency_sheet",
+  "filename": "harold_bishop_emergency_information_2026-11-25.pdf",
+  "title": "Emergency Information Sheet",
+  "category": "emergency_information",
+  "document_date": "2026-11-25",
+  "author": "Monique Bellamy, RN",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Name Harold J. Bishop",
+      "fields": {
+        "name": "Harold J. Bishop",
+        "dob": "1942-06-09"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "22 Wexley Terrace, Apt 1, Somerville, MA 02144",
+      "fields": {
+        "address": "22 Wexley Terrace, Apt 1, Somerville, MA 02144"
+      }
+    },
+    {
+      "fact_id": "patient.phone",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Home phone 617-555-0173",
+      "fields": {
+        "home": "617-555-0173"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "patient",
+      "page": 1,
+      "quote": "CODE STATUS: DNR/DNI",
+      "fields": {
+        "value": "DNR/DNI"
+      }
+    },
+    {
+      "fact_id": "advance.molst",
+      "entity": "advance_directive",
+      "page": 1,
+      "quote": "MOLST signed 09/15/2026: DNR/DNI; transfer to hospital acceptable. Original on the refrigerator door.",
+      "fields": {
+        "signed": "2026-09-15",
+        "orders": "DNR/DNI; transfer to hospital acceptable"
+      }
+    },
+    {
+      "fact_id": "advance.health_care_proxy",
+      "entity": "advance_directive",
+      "page": 1,
+      "quote": "Health care proxy agent: Thomas Bishop (son), 617-555-0181.",
+      "fields": {
+        "agent": "Thomas Bishop"
+      }
+    },
+    {
+      "fact_id": "contact.eleanor_bishop",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Eleanor Bishop Wife (lives with Harold)",
+      "fields": {
+        "name": "Eleanor Bishop",
+        "phone_home": "617-555-0173",
+        "phone_mobile": "617-555-0180"
+      }
+    },
+    {
+      "fact_id": "contact.thomas_bishop",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Thomas Bishop Son; health care proxy agent",
+      "fields": {
+        "name": "Thomas Bishop",
+        "phone_mobile": "617-555-0181"
+      }
+    },
+    {
+      "fact_id": "provider.cardiology_achterberg",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Samuel Achterberg, MD, Mystic Valley Heart Associates (Synthetic)",
+      "fields": {
+        "name": "Samuel Achterberg, MD",
+        "phone": "617-555-0174"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_halvorsen",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Oren Halvorsen, MD, Lowell Street Family Medicine (Synthetic)",
+      "fields": {
+        "name": "Oren Halvorsen, MD",
+        "phone": "617-555-0176"
+      }
+    },
+    {
+      "fact_id": "provider.hospital_mystic_harbor",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Mystic Harbor Hospital (Synthetic), 300 Harborview Parkway, Medford, MA 02155",
+      "fields": {
+        "name": "Mystic Harbor Hospital (Synthetic)",
+        "phone": "617-555-0179"
+      }
+    },
+    {
+      "fact_id": "safety.bleeding_apixaban",
+      "entity": "safety",
+      "page": 1,
+      "quote": "report nosebleeds that do not stop, blood in urine or stool",
+      "fields": {}
+    },
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 1,
+      "quote": "after hours 781-555-0161",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)"
+      }
+    },
+    {
+      "fact_id": "condition.hfref",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Chronic systolic (congestive) heart failure (ejection fraction 35%) (I50.22)",
+      "fields": {
+        "name": "Chronic systolic (congestive) heart failure (ejection fraction 35%)",
+        "icd10": "I50.22"
+      }
+    },
+    {
+      "fact_id": "condition.afib",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Permanent atrial fibrillation (I48.21)",
+      "fields": {
+        "name": "Permanent atrial fibrillation",
+        "icd10": "I48.21"
+      }
+    },
+    {
+      "fact_id": "condition.ckd3a",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Chronic kidney disease, stage 3a (N18.31)",
+      "fields": {
+        "name": "Chronic kidney disease, stage 3a",
+        "icd10": "N18.31"
+      }
+    },
+    {
+      "fact_id": "allergy.codeine",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Codeine - severe nausea and vomiting - moderate",
+      "fields": {
+        "allergen": "Codeine"
+      }
+    },
+    {
+      "fact_id": "med.apixaban",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Apixaban 2.5 mg tablet - Take 1 tablet (2.5 mg) by mouth twice daily at 8 AM and 8 PM.",
+      "fields": {
+        "name": "Apixaban 2.5 mg tablet",
+        "dose": "2.5 mg (1 tablet)",
+        "frequency": "twice daily",
+        "times": [
+          "08:00",
+          "20:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.metoprolol_succinate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metoprolol succinate ER 25 mg tablet - Take 1 tablet (25 mg) by mouth once daily at 8 AM. Do not crush or chew.",
+      "fields": {
+        "name": "Metoprolol succinate ER 25 mg tablet",
+        "dose": "25 mg (1 tablet)",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.furosemide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Furosemide 40 mg tablet - Take 1 tablet (40 mg) by mouth once daily at 8 AM.",
+      "fields": {
+        "name": "Furosemide 40 mg tablet",
+        "dose": "40 mg (1 tablet)",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.spironolactone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Spironolactone 25 mg tablet - Take 1/2 tablet (12.5 mg) by mouth once daily at 8 AM.",
+      "fields": {
+        "name": "Spironolactone 25 mg tablet",
+        "dose": "12.5 mg (1/2 tablet)",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Acetaminophen 500 mg tablet - Take 1 tablet (500 mg) by mouth every 6 hours as needed for pain. Do not take more than 3,000 mg in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "frequency": "every 6 hours as needed for pain",
+        "times": [],
+        "prn": true
+      }
+    }
+  ],
+  "page_text": [
+    "Juniper Lane Home Care (Synthetic)\nClient Emergency Information | Post on the refrigerator\n1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Tel 781-555-0160\nEMERGENCY INFORMATION Updated 11/25/2026\nClient ID JLHC-SYN-1184\nFor EMS / 911 responders and substitute caregivers\nName Harold J. Bishop\nDate of birth 06/09/1942 (age 84)\nAddress 22 Wexley Terrace, Apt 1, Somerville, MA 02144\nHome phone 617-555-0173\nSex Male\nLanguage English\nCODE STATUS: DNR/DNI - MOLST signed 09/15/2026: DNR/DNI; transfer to hospital acceptable. Original on the refrigerator door.\nMedical Conditions\nChronic systolic (congestive) heart failure (ejection fraction 35%) (I50.22)\nPermanent atrial fibrillation (I48.21)\nChronic kidney disease, stage 3a (N18.31)\nAllergies\nCodeine - severe nausea and vomiting - moderate\nCurrent Medicines (pill packs on the kitchen counter)\nApixaban 2.5 mg tablet - Take 1 tablet (2.5 mg) by mouth twice daily at 8 AM and 8 PM.\nMetoprolol succinate ER 25 mg tablet - Take 1 tablet (25 mg) by mouth once daily at 8 AM. Do not crush or chew.\nFurosemide 40 mg tablet - Take 1 tablet (40 mg) by mouth once daily at 8 AM.\nSpironolactone 25 mg tablet - Take 1/2 tablet (12.5 mg) by mouth once daily at 8 AM.\nAcetaminophen 500 mg tablet - Take 1 tablet (500 mg) by mouth every 6 hours as needed for pain. Do not take more than 3,000\nmg in 24 hours.\nBlood thinner: report nosebleeds that do not stop, blood in urine or stool, black stools or a fall with a head bump; call 911 for a head injury.\nEmergency Contacts\n# Name Relationship Phone\n1 Eleanor Bishop Wife (lives with Harold) home 617-555-0173 | mobile 617-555-0180\n2 Thomas Bishop Son; health care proxy agent mobile 617-555-0181\n3 Monique Bellamy, RN Agency care manager 781-555-0162 | after hours 781-555-0161\nHealth care proxy agent: Thomas Bishop (son), 617-555-0181.\nPhysicians and Hospital\nRole Name Phone\nCardiology Samuel Achterberg, MD, Mystic Valley Heart Associates (Synthetic) 617-555-0174\nPrimary care Oren Halvorsen, MD, Lowell Street Family Medicine (Synthetic) 617-555-0176\nPreferred hospital Mystic Harbor Hospital (Synthetic), 300 Harborview Parkway, Medford, MA 02155 617-555-0179\nEmergency Information - Harold J. Bishop - updated 11/25/2026 Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

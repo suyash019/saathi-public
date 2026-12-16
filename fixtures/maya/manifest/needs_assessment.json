@@ -1,0 +1,500 @@
+{
+  "document_id": "needs_assessment",
+  "filename": "11_initial_needs_assessment.pdf",
+  "title": "Initial Needs Assessment",
+  "category": "assessment",
+  "document_date": "2026-11-17",
+  "author": "Monique Bellamy, RN, Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 5,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client Maya R. Ellison Date of birth 03/14/1948 (78)",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78
+      }
+    },
+    {
+      "fact_id": "patient.living_situation",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Before surgery she lived alone and was fully independent.",
+      "fields": {
+        "lived_alone_before_surgery": true,
+        "daughter_departs": "2026-11-29",
+        "home_type": "Two-story Cape-style single-family home that she owns"
+      }
+    },
+    {
+      "fact_id": "safety.home_layout",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Maya lives on the first floor (bedroom, full bathroom, kitchen, living room); she does not use the basement or second-floor stairs during recovery.",
+      "fields": {}
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Type 2 diabetes mellitus without complications E11.9 Chronic, controlled",
+      "fields": {
+        "name": "Type 2 diabetes mellitus without complications",
+        "icd10": "E11.9",
+        "status": "Chronic, controlled"
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Essential (primary) hypertension I10 Chronic, controlled",
+      "fields": {
+        "name": "Essential (primary) hypertension",
+        "icd10": "I10",
+        "status": "Chronic, controlled"
+      }
+    },
+    {
+      "fact_id": "condition.oa",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Primary osteoarthritis of the left knee and both hands M17.12, M19.041, M19.042 Chronic",
+      "fields": {
+        "name": "Primary osteoarthritis of the left knee and both hands",
+        "icd10": [
+          "M17.12",
+          "M19.041",
+          "M19.042"
+        ],
+        "status": "Chronic"
+      }
+    },
+    {
+      "fact_id": "condition.tka_aftercare",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Aftercare following right total knee arthroplasty Z47.1, Z96.651 Active - home rehabilitation",
+      "fields": {
+        "name": "Aftercare following right total knee arthroplasty",
+        "icd10": [
+          "Z47.1",
+          "Z96.651"
+        ],
+        "status": "Active - home rehabilitation"
+      }
+    },
+    {
+      "fact_id": "condition.postop_anemia",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Acute postoperative blood loss anemia, mild D62 Resolving",
+      "fields": {
+        "name": "Acute postoperative blood loss anemia, mild",
+        "icd10": "D62",
+        "status": "Resolving"
+      }
+    },
+    {
+      "fact_id": "condition.vitd_insufficiency",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Vitamin D insufficiency (history) E55.9 Treated with daily supplement",
+      "fields": {
+        "name": "Vitamin D insufficiency (history)",
+        "icd10": "E55.9",
+        "status": "Treated with daily supplement"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "severity": "Severe",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "severity": "Moderate",
+        "reaction": "Hives and vomiting (2009)"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "severity": "Moderate",
+        "reaction": "Hives (generalized itchy rash) in the 1970s"
+      }
+    },
+    {
+      "fact_id": "func.cognition",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.",
+      "fields": {
+        "status": "Cognitively intact",
+        "mini_cog": "5 of 5",
+        "mini_cog_date": "2026-11-13"
+      }
+    },
+    {
+      "fact_id": "func.communication",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Speaks English; clear speech; uses a smartphone and a tablet for video calls.",
+      "fields": {}
+    },
+    {
+      "fact_id": "func.hearing",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.",
+      "fields": {
+        "hearing_aids": false
+      }
+    },
+    {
+      "fact_id": "func.vision",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic retinopathy on last dilated exam (12/09/2025).",
+      "fields": {
+        "glasses": "progressive"
+      }
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 2,
+      "quote": "Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her own using armrests.",
+      "fields": {
+        "device": "Front-wheeled rolling walker",
+        "transfers": "Independent with armrests and walker",
+        "stairs": "3 front steps with handrail, standby assist",
+        "weight_bearing": "as tolerated, right leg"
+      }
+    },
+    {
+      "fact_id": "history.falls",
+      "entity": "history",
+      "page": 2,
+      "quote": "No falls in the past 12 months (reported 11/17/2026)",
+      "fields": {
+        "falls_past_12_months": 0,
+        "reported": "2026-11-17"
+      }
+    },
+    {
+      "fact_id": "func.morse_total",
+      "entity": "functional_status",
+      "page": 2,
+      "quote": "Morse Fall Scale 50 - high fall risk.",
+      "fields": {
+        "total": 50,
+        "risk_level": "High fall risk"
+      }
+    },
+    {
+      "fact_id": "safety.fall_risk",
+      "entity": "safety",
+      "page": 2,
+      "quote": "High fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights on, pendant worn, standby for walking and stairs.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.home_steps",
+      "entity": "safety",
+      "page": 2,
+      "quote": "Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail and is not used.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.bathroom_equipment",
+      "entity": "safety",
+      "page": 2,
+      "quote": "First-floor bathroom: grab bars in the shower and beside the toilet (installed 11/06/2026), raised toilet seat with arms, shower chair with back, handheld shower and non-slip mat.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.rugs_cords",
+      "entity": "safety",
+      "page": 2,
+      "quote": "Throw rugs removed 11/14/2026 and lamp and phone cords secured along walls.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.lighting",
+      "entity": "safety",
+      "page": 2,
+      "quote": "Night lights in the bedroom, hallway and bathroom; lamp and cordless phone within reach of the bed.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.smoke_co",
+      "entity": "safety",
+      "page": 2,
+      "quote": "Smoke and carbon monoxide alarms on both floors tested 11/14/2026; fire extinguisher under the kitchen sink.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.home_recommendations",
+      "entity": "safety",
+      "page": 2,
+      "quote": "Recommended: add a second handrail on the left side of the front steps (Leah arranging), add a motion-sensor night light in the kitchen, and move everyday kitchen items to counter height.",
+      "fields": {
+        "status": "Open as of 2026-11-17"
+      }
+    },
+    {
+      "fact_id": "diet.consistent_carb",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.",
+      "fields": {
+        "meal_carb_g": "45-60",
+        "snack_carb_g": "15-20",
+        "snacks_per_day": 2
+      }
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Sodium: no more than 2,000 mg per day.",
+      "fields": {
+        "limit_mg_per_day": 2000
+      }
+    },
+    {
+      "fact_id": "diet.peanut_free",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.",
+      "fields": {
+        "restriction": "peanut-free"
+      }
+    },
+    {
+      "fact_id": "diet.shellfish_free",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.",
+      "fields": {
+        "restriction": "shellfish-free"
+      }
+    },
+    {
+      "fact_id": "func.swallowing",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "No chewing or swallowing problems; swallows tablets whole with water.",
+      "fields": {}
+    },
+    {
+      "fact_id": "func.continence",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Continent of bladder and bowel; gets up about once a night to urinate using her walker.",
+      "fields": {}
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.",
+      "fields": {
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "target": "90-150 mg/dL before meals",
+        "frequency": "Twice daily"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 3,
+      "quote": "Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.",
+      "fields": {
+        "times": [
+          "07:20"
+        ],
+        "frequency": "Once daily"
+      }
+    },
+    {
+      "fact_id": "pt.plan",
+      "entity": "therapy",
+      "page": 3,
+      "quote": "Home PT 3 times a week (Monday, Wednesday, Friday) at 10:30 through Friday 12/18/2026.",
+      "fields": {
+        "frequency": "3 visits a week (Monday, Wednesday and Friday) for 5 weeks",
+        "visit_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "visit_time": "10:30",
+        "last_visit": "2026-12-18"
+      }
+    },
+    {
+      "fact_id": "func.katz_total",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Katz ADL score 4 of 6 (needs help with bathing and dressing).",
+      "fields": {
+        "total": 4,
+        "max": 6
+      }
+    },
+    {
+      "fact_id": "func.lawton_total",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Lawton IADL score 3 of 8 (before surgery 8 of 8).",
+      "fields": {
+        "total": 3,
+        "max": 8,
+        "baseline": "8 of 8"
+      }
+    },
+    {
+      "fact_id": "routine.wake",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Wakes at 07:00.",
+      "fields": {
+        "time": "07:00"
+      }
+    },
+    {
+      "fact_id": "routine.afternoon_rest",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel).",
+      "fields": {
+        "start": "14:30",
+        "end": "16:00"
+      }
+    },
+    {
+      "fact_id": "routine.bedtime",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Reads in bed and turns the light out at about 21:30.",
+      "fields": {
+        "time": "21:30"
+      }
+    },
+    {
+      "fact_id": "pref.bathing",
+      "entity": "preference",
+      "page": 4,
+      "quote": "Prefers morning showers on Tuesday and Friday, warm not hot, with her own lavender soap.",
+      "fields": {
+        "days": [
+          "Tuesday",
+          "Friday"
+        ],
+        "time_of_day": "morning"
+      }
+    },
+    {
+      "fact_id": "pref.clothing",
+      "entity": "preference",
+      "page": 4,
+      "quote": "Chooses her own clothes each evening for the next day; likes elastic-waist slacks, cardigans and her non-skid slip-on sneakers.",
+      "fields": {}
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 4,
+      "quote": "Leah M. Park Daughter; health care proxy agent 919-555-0143",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care proxy agent",
+        "phone_mobile": "919-555-0143"
+      }
+    },
+    {
+      "fact_id": "contact.ruth_okafor",
+      "entity": "contact",
+      "page": 4,
+      "quote": "Ruth Okafor Neighbor (next door at 51 Quillfeather Lane) 781-555-0127",
+      "fields": {
+        "name": "Ruth Okafor",
+        "relationship": "Neighbor (next door at 51 Quillfeather Lane)",
+        "phone_mobile": "781-555-0127"
+      }
+    },
+    {
+      "fact_id": "advance.health_care_proxy",
+      "entity": "advance_directive",
+      "page": 4,
+      "quote": "Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).",
+      "fields": {
+        "agent": "Leah M. Park (daughter)",
+        "alternate_agent": "Daniel Park (son-in-law)",
+        "agent_phone": "919-555-0143"
+      }
+    },
+    {
+      "fact_id": "goal.dressing",
+      "entity": "care_goal",
+      "page": 4,
+      "quote": "Dress her lower body on her own using the reacher and sock aid by 12/21/2026",
+      "fields": {
+        "target_date": "2026-12-21"
+      }
+    },
+    {
+      "fact_id": "goal.bathing",
+      "entity": "care_goal",
+      "page": 4,
+      "quote": "Shower on the shower chair with supervision only (no hands-on help) by 12/28/2026",
+      "fields": {
+        "target_date": "2026-12-28"
+      }
+    },
+    {
+      "fact_id": "func.skin",
+      "entity": "functional_status",
+      "page": 5,
+      "quote": "Right knee incision about 6 inches long, staples removed 11/23/2026, Steri-Strips in place, no drainage; fading bruising on right thigh and calf; skin otherwise intact.",
+      "fields": {
+        "incision": "right knee, about 6 inches",
+        "staples_removed": "2026-11-23",
+        "drainage": "none"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nClient Services - RN Care Management\njuniperlane.office@example.org\nPrivate-duty home care | License SYN-HCA-0193 (synthetic)\nINITIAL IN-HOME NEEDS ASSESSMENT Assessment date 11/17/2026\nVisit type Initial, in home\nRN care manager assessment for private-duty home care services\nClient ID JLHC-SYN-1127\nAssessor Monique Bellamy, RN\nA. CLIENT AND VISIT INFORMATION\nClient Maya R. Ellison Date of birth 03/14/1948 (78)\nPrimary language English Code status Full Code\nHome health agency Thistlewood Home Health (Synthetic) Primary care Grace Lindqvist, MD\nAddress 47 Quillfeather Lane, Arlington, MA 02476\nPresent at visit Maya R. Ellison (client); Leah M. Park (daughter)\nB. REASON FOR ASSESSMENT AND BACKGROUND\nMaya is a 78-year-old retired school librarian seen in her home on postoperative day 7 after an uncomplicated right total knee\narthroplasty on 11/10/2026 at Wrenfield Regional Medical Center (Synthetic). She was discharged on 11/12/2026 with\nThistlewood Home Health (Synthetic) providing skilled nursing and physical therapy under the Medicare home health benefit.\nBefore surgery she lived alone and was fully independent. Her daughter, Leah M. Park, has stayed with her since discharge and\nreturns home to North Carolina on 11/29/2026. Maya and Leah are requesting private-duty personal care now and a live-in\ncaregiver from 11/30/2026.\nHome Two-story Cape-style single-family home that she owns. Maya lives on the first floor (bedroom, full bathroom,\nkitchen, living room); she does not use the basement or second-floor stairs during recovery.\nHousehold Lives alone; daughter staying temporarily (through 11/29/2026). Pets: none.\nActive diagnoses\nDiagnosis ICD-10 Status\nType 2 diabetes mellitus without complications E11.9 Chronic, controlled\nEssential (primary) hypertension I10 Chronic, controlled\nPrimary osteoarthritis of the left knee and both hands M17.12, M19.041, M19.042 Chronic\nAftercare following right total knee arthroplasty Z47.1, Z96.651 Active - home rehabilitation\nAcute postoperative blood loss anemia, mild D62 Resolving\nVitamin D insufficiency (history) E55.9 Treated with daily supplement\nALLERGIES\nPeanuts - anaphylaxis (hives, lip and throat swelling) - severe\nShellfish - hives and vomiting - moderate\nPenicillin - hives - moderate\nEpinephrine 0.3 mg auto-injector twin pack kept in the red pouch on the kitchen counter next to the refrigerator.\nC. COGNITION, COMMUNICATION AND SENSES\nMental status: [X] Alert [X] Oriented to person, place and time [ ] Confused [ ] Forgetful [ ] Anxious [ ] Depressed mood\nDecision-making: [X] Makes own decisions [ ] Needs support with decisions [ ] Surrogate decision-maker acting\nCognition Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.\nCommunication Speaks English; clear speech; uses a smartphone and a tablet for video calls.\nHearing Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.\nVision Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic retinopathy on\nlast dilated exam (12/09/2025).\nJLHC Form NA-200 Initial In-Home Needs Assessment (Rev. 03/2026) Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nPreferences Explain before helping and ask before touching; face her and speak at normal volume; do not rush her.\nD. MOBILITY, FALL HISTORY AND FALL RISK\nAssistive device: [ ] None [ ] Cane [X] Front-wheeled rolling walker [ ] Wheelchair\nMobility Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby\nassist on the 3 front steps; transfers on her own using armrests.\nWeight bearing Weight bearing as tolerated on the right leg; use the rolling walker for all walking until the physical therapist\nclears a cane.\nFalls No falls in the past 12 months (reported 11/17/2026)\nMorse Fall Scale\nItem Response (points) Score Finding\n1. History of falling (past 3 months) [X] No (0) [ ] Yes (25) 0 No falls\n2. Secondary diagnosis [ ] No (0) [X] Yes (15) 15 More than one medical diagnosis\n3. Ambulatory aid [ ] None/bed rest/nurse assist (0) 15 Rolling walker\n[X] Crutches/cane/walker (15) [ ] Furniture (30)\n4. IV or saline lock [X] No (0) [ ] Yes (20) 0 None\n5. Gait [ ] Normal/bed rest/wheelchair (0) [ ] Weak (10) 20 Pushes up from chair arms; relies\n[X] Impaired (20) on walker for balance\n6. Mental status [X] Oriented to own ability (0) 0 Knows her limits and asks for help\n[ ] Overestimates/forgets limitations (15)\nTOTAL MORSE FALL SCALE SCORE 50 High fall risk\nMorse Fall Scale 50 - high fall risk. Risk levels: 0-24 low risk; 25-44 moderate risk; 45 or higher high risk (agency policy).\nItem structure after Morse JM, Morse RM, Tylko SJ. Canadian Journal on Aging 1989;8(4):366-377 (recreated in agency layout).\nFall precautions. High fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights on, pendant worn,\nstandby for walking and stairs.\nRolling walker within reach at all times, including at the bedside at night\nKeep walkways clear of cords, clutter and rugs\nNon-skid closed-back footwear; no socks alone on floors\nNight lights on in bedroom, hallway and bathroom\nMedical alert pendant worn at all times\nStandby supervision for walking, showers and the front steps\nSit to dress; use grab bars and the raised toilet seat\nIf she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager\nE. HOME SAFETY CHECK\nArea Finding\nEntrances and steps Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail and\nis not used.\nBathroom First-floor bathroom: grab bars in the shower and beside the toilet (installed 11/06/2026), raised toilet seat with\narms, shower chair with back, handheld shower and non-slip mat.\nRugs and cords Throw rugs removed 11/14/2026 and lamp and phone cords secured along walls.\nLighting Night lights in the bedroom, hallway and bathroom; lamp and cordless phone within reach of the bed.\nSmoke and CO alarms Smoke and carbon monoxide alarms on both floors tested 11/14/2026; fire extinguisher under the kitchen sink.\nOpen recommendations: Recommended: add a second handrail on the left side of the front steps (Leah arranging), add a\nmotion-sensor night light in the kitchen, and move everyday kitchen items to counter height.\nJLHC Form NA-200 Initial In-Home Needs Assessment (Rev. 03/2026) Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nF. SKIN\nSkin integrity: [X] Surgical incision (right knee) [ ] Pressure injury [ ] Other wound [ ] Rash\nRight knee surgical incision with staples. Incision care and wound assessment are done by the home health nurse; agency\ncaregivers observe and report only. Status after staple removal: see addendum dated 11/25/2026.\nG. NUTRITION, SWALLOWING AND ELIMINATION\nDiet Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.\nSodium Sodium: no more than 2,000 mg per day.\nPeanut allergy Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.\nShellfish allergy Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.\nSwallowing No chewing or swallowing problems; swallows tablets whole with water.\nContinence Continent of bladder and bowel; gets up about once a night to urinate using her walker.\nH. HEALTH MONITORING, MEDICATIONS AND THERAPY\nBlood glucose Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.\nMaya does her own fingerstick with her home meter; the caregiver reminds her, watches the result and writes it\nin the log.\nBlood pressure Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.\nMedications Maya takes her own medicines from the weekly organizer filled by the home health nurse. Caregiver role:\nreminders, observation and recording only.\nPhysical therapy Home PT 3 times a week (Monday, Wednesday, Friday) at 10:30 through Friday 12/18/2026.\nI. ADL / IADL NEEDS SUMMARY\nKatz ADL score 4 of 6 (needs help with bathing and dressing). Lawton IADL score 3 of 8 (before surgery 8 of 8). Item scoring\non the separate Katz/Lawton form dated 11/17/2026.\nActivity Assistance level Observation / caregiver task\nBathing Hands-on help Needs help getting in and out of the shower and washing lower legs and feet;\nshowers seated on a shower chair with a handheld shower\nDressing Hands-on help (lower body) Needs help with lower-body dressing (underwear, pants, socks and shoes) even\nwith reacher and sock aid; dresses her upper body herself\nToileting Independent Uses the toilet independently with the raised toilet seat with arms and her walker\nTransferring Independent Moves in and out of bed and chair without help using the walker and chair armrests\nContinence Independent Continent of bladder and bowel\nFeeding Independent Feeds herself independently\nMeal preparation Total help Needs to have meals prepared and served; helps with seated tasks such as\nchopping and seasoning\nHousekeeping Needs help Can wipe the table and fold small items while seated\nLaundry Total help All laundry must be done by others; washer and dryer are in the basement\nShopping Total help Cannot shop during recovery; caregiver shops from her list\nTransportation Escort needed Not driving during recovery; escort and transportation to appointments\nMedications Set-up by nurse Takes her own medicines from the weekly organizer filled by the home health nurse\nTelephone / finances Independent Uses her own smartphone and home phone without help; pays her own bills online\nJLHC Form NA-200 Initial In-Home Needs Assessment (Rev. 03/2026) Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nJ. DAILY ROUTINE AND PERSONAL PREFERENCES\nTime / topic Routine or preference\n07:00 Wakes at 07:00. Likes the blinds opened and classical music radio on low.\n14:30-16:00 Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel).\n21:30 Reads in bed and turns the light out at about 21:30.\nBathing Prefers morning showers on Tuesday and Friday, warm not hot, with her own lavender soap.\nClothing Chooses her own clothes each evening for the next day; likes elastic-waist slacks, cardigans and her non-skid slip-on\nsneakers.\nK. FAMILY AND CAREGIVER SUPPORT\nName Relationship Phone Support available\nLeah M. Park Daughter; health care proxy agent 919-555-0143 Lives in Durham, NC; staying with Maya until\n11/29/2026; weekly video call Wednesday 19:00\nRuth Okafor Neighbor (next door at 51 Quillfeather Lane) 781-555-0127 Usually home on weekdays; can be at the house\nwithin 5 minutes; keeps a spare house key; visits\nThursdays 10:30-11:30 while the caregiver shops\nHealth care proxy. Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law). Copy\nplaced in the client binder 11/17/2026.\nCaregiver support. Leah lives out of state and leaves on 11/29/2026. Interim hourly aide visits will help with bathing, dressing,\nexercise reminders and light housekeeping while Leah works remotely from Maya's home. After 11/29/2026 Maya needs a\ncaregiver in the home day and night during recovery.\nL. RECOMMENDED SERVICES, HOURS AND PLAN\nServices recommended: Live-in personal care, companionship, homemaking, meal preparation, medication reminders,\nexercise assistance, escort and transportation to appointments.\nService Days / hours Details\nInterim hourly visits Monday-Friday 09:00-13:00 11/18/2026 to 11/27/2026 (no visit Thursday 11/26/2026,\nThanksgiving); 4 hours per visit\nLive-in caregiver Monday 07:00 to Saturday 07:00 Starting 11/30/2026; on duty 07:00-21:00 with a 2-hour break\n14:30-16:30 while Maya rests; sleep period 22:00-06:00; bedside\nchime for night help\nWeekend relief (live-in) Saturday 07:00 to Monday 07:00 Same daily schedule as the live-in caregiver\nCare goals (ADL)\nDress her lower body on her own using the reacher and sock aid by 12/21/2026 (baseline: needs help with lower-body dressing (11/17/2026)).\nShower on the shower chair with supervision only (no hands-on help) by 12/28/2026 (baseline: needs hands-on help for shower transfers\n(11/17/2026)).\nCaregiver training before live-in start\nClient-specific training with the RN care manager: epinephrine auto-injector use, low blood sugar 15-15 rule, knee replacement precautions, guarding with\na walker and on steps.\nSupervision\nRN care manager supervisory visit within 14 days of live-in start and at least every 60 days; phone check-in weekly.\nSIGNATURES\nAssessment findings and the recommended plan were reviewed with the client, who agrees with the plan and signed the service agreement today.\n11/17/2026 11/17/2026\nRN Care Manager Date Client Date\nMonique Bellamy, RN, Care Manager Maya R. Ellison\nJLHC Form NA-200 Initial In-Home Needs Assessment (Rev. 03/2026) Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nADDENDUM - 11/25/2026 (CARE MANAGER UPDATE BEFORE LIVE-IN START)\nSkin Right knee incision about 6 inches long, staples removed 11/23/2026, Steri-Strips in place, no drainage; fading\nbruising on right thigh and calf; skin otherwise intact.\nAmbulation Per home PT: 175 feet with rolling walker, supervision (11/25/2026).\nCaregiver Live-in caregiver Jordan Alvarez, HHA, assigned 11/20/2026; start Monday 11/30/2026 at 07:00.\nTraining Completed 11/25/2026 with Monique Bellamy, RN: epinephrine auto-injector use, low blood sugar 15-15 rule,\nknee replacement precautions, guarding with a walker and on steps.\n11/25/2026\nRN Care Manager Date\nMonique Bellamy, RN, Care Manager\nJLHC Form NA-200 Initial In-Home Needs Assessment (Rev. 03/2026) Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

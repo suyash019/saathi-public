@@ -1,0 +1,248 @@
+{
+  "document_id": "timmy_about_me",
+  "filename": "timmy_miller_all_about_me_2026-11-15.pdf",
+  "title": "All About Me: Timmy",
+  "category": "care_passport",
+  "document_date": "2026-11-15",
+  "author": "Michelle and John Miller (parents)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Timmy Miller",
+      "fields": {
+        "name": "Timmy Miller",
+        "dob": "2017-05-14",
+        "preferred_name": "Timmy",
+        "pronouns": "he/him"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "18 Larchmont Street, Cambridge, MA 02139",
+      "fields": {
+        "address": "18 Larchmont Street, Cambridge, MA 02139"
+      }
+    },
+    {
+      "fact_id": "condition.cerebral_palsy",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Cerebral palsy (spastic diplegia)",
+      "fields": {
+        "name": "Cerebral palsy (spastic diplegia)"
+      }
+    },
+    {
+      "fact_id": "allergy.kiwi",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Allergy: Kiwi fruit: itchy mouth and lips (mild). No known drug allergies.",
+      "fields": {
+        "allergen": "Kiwi fruit",
+        "reaction": "itchy mouth and lips",
+        "severity": "mild"
+      }
+    },
+    {
+      "fact_id": "med.baclofen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Baclofen 5 mg tablet: 1 tablet by mouth at 7:00 AM and 6:00 PM with food.",
+      "fields": {
+        "name": "Baclofen 5 mg tablet",
+        "dose": "1 tablet (5 mg)",
+        "frequency": "twice daily",
+        "times": [
+          "07:00",
+          "18:00"
+        ],
+        "food_instructions": "with food",
+        "prescriber": "Dr. Hana Okoro",
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "food.mango",
+      "entity": "food_preference",
+      "page": 1,
+      "quote": "Mango slices, and dal with rice",
+      "fields": {
+        "kind": "like",
+        "item": "Mango slices, and dal with rice"
+      }
+    },
+    {
+      "fact_id": "pref.communication_yes_no",
+      "entity": "preference",
+      "page": 1,
+      "quote": "Says yes with a thumbs-up and no by turning his head away.",
+      "fields": {
+        "category": "communication",
+        "summary": "Says yes with a thumbs-up and no by turning his head away."
+      }
+    },
+    {
+      "fact_id": "pref.communication_talker",
+      "entity": "preference",
+      "page": 1,
+      "quote": "Uses his talker (a tablet with picture words). Wait about 10 seconds for him to answer and don't finish his sentences.",
+      "fields": {
+        "category": "communication",
+        "summary": "Uses his talker (a tablet with picture words). Wait about 10 seconds for him to answer and don't finish his sentences."
+      }
+    },
+    {
+      "fact_id": "pref.communication_choices",
+      "entity": "preference",
+      "page": 1,
+      "quote": "Offer two choices at a time and hold them up so he can point.",
+      "fields": {
+        "category": "communication",
+        "summary": "Offer two choices at a time and hold them up so he can point."
+      }
+    },
+    {
+      "fact_id": "pref.comfort_headphones",
+      "entity": "preference",
+      "page": 1,
+      "quote": "Blue noise-cancelling headphones and counting songs help him calm down.",
+      "fields": {
+        "category": "comfort",
+        "summary": "Blue noise-cancelling headphones and counting songs help him calm down."
+      }
+    },
+    {
+      "fact_id": "pref.distress_noise",
+      "entity": "preference",
+      "page": 1,
+      "quote": "Hand dryers, the blender and sudden loud noises upset him; he covers his ears and may cry.",
+      "fields": {
+        "category": "distress",
+        "summary": "Hand dryers, the blender and sudden loud noises upset him; he covers his ears and may cry."
+      }
+    },
+    {
+      "fact_id": "pref.distress_tired",
+      "entity": "preference",
+      "page": 1,
+      "quote": "When he is tired he leans to the left and stops using his talker. Offer a rest on the beanbag.",
+      "fields": {
+        "category": "distress",
+        "summary": "When he is tired he leans to the left and stops using his talker. Offer a rest on the beanbag."
+      }
+    },
+    {
+      "fact_id": "safety.bath",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Never leave him alone in the bath, even for a moment.",
+      "fields": {
+        "summary": "Never leave him alone in the bath, even for a moment."
+      }
+    },
+    {
+      "fact_id": "safety.transfers",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Brakes on and seat belt fastened before every transfer.",
+      "fields": {
+        "summary": "Brakes on and seat belt fastened before every transfer."
+      }
+    },
+    {
+      "fact_id": "contact.anjali_rao",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Michelle Miller",
+      "fields": {
+        "name": "Michelle Miller",
+        "relationship": "Mom",
+        "phone": "617-555-0142",
+        "priority": 1
+      }
+    },
+    {
+      "fact_id": "contact.vikram_rao",
+      "entity": "contact",
+      "page": 1,
+      "quote": "John Miller",
+      "fields": {
+        "name": "John Miller",
+        "relationship": "Dad",
+        "phone": "617-555-0148",
+        "priority": 2
+      }
+    },
+    {
+      "fact_id": "contact.kamala_rao",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Susan Miller",
+      "fields": {
+        "name": "Susan Miller",
+        "relationship": "Grandmother",
+        "phone": "617-555-0119",
+        "priority": 3
+      }
+    },
+    {
+      "fact_id": "contact.ruth_mendes",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Ruth Mendes",
+      "fields": {
+        "name": "Ruth Mendes",
+        "relationship": "Neighbor (next door, number 20)",
+        "phone": "617-555-0163",
+        "priority": 4
+      }
+    },
+    {
+      "fact_id": "provider.pediatrician_okoro",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Dr. Hana Okoro",
+      "fields": {
+        "name": "Dr. Hana Okoro",
+        "role": "Pediatrician",
+        "organization": "Riverbend Pediatrics (Synthetic)",
+        "phone": "617-555-0100"
+      }
+    },
+    {
+      "fact_id": "provider.slp_ortiz",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Lena Ortiz, CCC-SLP",
+      "fields": {
+        "name": "Lena Ortiz, CCC-SLP",
+        "role": "Speech therapist (video visits)",
+        "organization": "Bright Words Therapy (Synthetic)",
+        "phone": "617-555-0107"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_maple",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Maple Street Pharmacy (Synthetic)",
+      "fields": {
+        "name": "Maple Street Pharmacy (Synthetic)",
+        "role": "Pharmacy (closes 5:30 PM on weekdays)",
+        "organization": "Maple Street Pharmacy (Synthetic)",
+        "phone": "617-555-0177"
+      }
+    }
+  ],
+  "page_text": [
+    "Miller Family (Synthetic)\nAll about me | Please read before you look after me\n18 Larchmont Street, Cambridge, MA 02139 | Tel 617-555-0142\nALL ABOUT ME: TIMMY Updated 11/15/2026\nAge 9\nWritten by my parents with me. Please read this first.\nName Timmy Miller\nDate of birth 05/14/2017\nHome 18 Larchmont Street, Cambridge, MA 02139\nSchool Larch Hill Elementary (Synthetic), Grade 3\nLanguages English and Telugu at home\nGetting around Power wheelchair; walks a few steps with a walker and an adult\nDiagnosis: Cerebral palsy (spastic diplegia)\nHow I communicate\nSays yes with a thumbs-up and no by turning his head away.\nUses his talker (a tablet with picture words). Wait about 10 seconds for him to answer and don't finish his sentences.\nOffer two choices at a time and hold them up so he can point.\nWhat helps me\nBlue noise-cancelling headphones and counting songs help him calm down.\nFavourite food: Mango slices, and dal with rice.\nWhat upsets me\nHand dryers, the blender and sudden loud noises upset him; he covers his ears and may cry.\nWhen he is tired he leans to the left and stops using his talker. Offer a rest on the beanbag.\nMedicine and allergies\nBaclofen 5 mg tablet: 1 tablet by mouth at 7:00 AM and 6:00 PM with food.\nMom gives the 7:00 AM dose. The 6:00 PM dose goes with dinner.\nAllergy: Kiwi fruit: itchy mouth and lips (mild). No known drug allergies.\nSafety\nNever leave him alone in the bath, even for a moment.\nBrakes on and seat belt fastened before every transfer.\nWho to call\nName Who Phone\nMichelle Miller Mom 617-555-0142\nJohn Miller Dad 617-555-0148\nSusan Miller Grandmother 617-555-0119\nRuth Mendes Neighbor (next door, number 20) 617-555-0163\nName Role Phone\nDr. Hana Okoro Pediatrician 617-555-0100\nLena Ortiz, CCC-SLP Speech therapist (video visits) 617-555-0107\nMaple Street Pharmacy (Synthetic) Pharmacy (closes 5:30 PM on weekdays) 617-555-0177\nAll About Me - Timmy Miller - updated 11/15/2026 by Mom and Dad Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

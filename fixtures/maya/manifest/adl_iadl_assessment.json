@@ -1,0 +1,265 @@
+{
+  "document_id": "adl_iadl_assessment",
+  "filename": "12_adl_iadl_assessment_katz_lawton.pdf",
+  "title": "ADL/IADL Assessment - Katz Index and Lawton IADL Scale",
+  "category": "functional_assessment",
+  "document_date": "2026-11-17",
+  "author": "Monique Bellamy, RN, Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 3,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client Maya R. Ellison Date of birth 03/14/1948 (78)",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78
+      }
+    },
+    {
+      "fact_id": "func.katz_bathing",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Bathing 0 Dependent Needs help getting in and out of the shower and washing lower legs and feet; showers seated on a shower chair with a handheld shower",
+      "fields": {
+        "item": "Bathing",
+        "score": 0,
+        "level": "Dependent",
+        "description": "Needs help getting in and out of the shower and washing lower legs and feet; showers seated on a shower chair with a handheld shower"
+      }
+    },
+    {
+      "fact_id": "func.katz_dressing",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Dressing 0 Dependent Needs help with lower-body dressing (underwear, pants, socks and shoes) even with reacher and sock aid; dresses her upper body herself",
+      "fields": {
+        "item": "Dressing",
+        "score": 0,
+        "level": "Dependent",
+        "description": "Needs help with lower-body dressing (underwear, pants, socks and shoes) even with reacher and sock aid; dresses her upper body herself"
+      }
+    },
+    {
+      "fact_id": "func.katz_toileting",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Toileting 1 Independent Uses the toilet independently with the raised toilet seat with arms and her walker",
+      "fields": {
+        "item": "Toileting",
+        "score": 1,
+        "level": "Independent",
+        "description": "Uses the toilet independently with the raised toilet seat with arms and her walker"
+      }
+    },
+    {
+      "fact_id": "func.katz_transferring",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Transferring 1 Independent Moves in and out of bed and chair without help using the walker and chair armrests",
+      "fields": {
+        "item": "Transferring",
+        "score": 1,
+        "level": "Independent",
+        "description": "Moves in and out of bed and chair without help using the walker and chair armrests"
+      }
+    },
+    {
+      "fact_id": "func.katz_continence",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Continence 1 Independent Continent of bladder and bowel",
+      "fields": {
+        "item": "Continence",
+        "score": 1,
+        "level": "Independent",
+        "description": "Continent of bladder and bowel"
+      }
+    },
+    {
+      "fact_id": "func.katz_feeding",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Feeding 1 Independent Feeds herself independently",
+      "fields": {
+        "item": "Feeding",
+        "score": 1,
+        "level": "Independent",
+        "description": "Feeds herself independently"
+      }
+    },
+    {
+      "fact_id": "func.katz_total",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Katz ADL score 4 of 6 (needs help with bathing and dressing).",
+      "fields": {
+        "total": 4,
+        "max": 6,
+        "interpretation": "Moderate impairment, expected to improve with rehabilitation"
+      }
+    },
+    {
+      "fact_id": "func.lawton_telephone",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Ability to use telephone 1 Operates telephone on own initiative",
+      "fields": {
+        "item": "Ability to use telephone",
+        "score": 1,
+        "level": "Operates telephone on own initiative",
+        "description": "Uses her own smartphone and home phone without help"
+      }
+    },
+    {
+      "fact_id": "func.lawton_shopping",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Shopping 0 Needs to be accompanied on any shopping trip",
+      "fields": {
+        "item": "Shopping",
+        "score": 0,
+        "level": "Needs to be accompanied on any shopping trip",
+        "description": "Cannot shop during recovery; caregiver shops from her list"
+      }
+    },
+    {
+      "fact_id": "func.lawton_food_preparation",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Food preparation 0 Needs to have meals prepared and served",
+      "fields": {
+        "item": "Food preparation",
+        "score": 0,
+        "level": "Needs to have meals prepared and served",
+        "description": "Helps with seated tasks such as chopping and seasoning"
+      }
+    },
+    {
+      "fact_id": "func.lawton_housekeeping",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Housekeeping 1 Needs help with all home maintenance tasks",
+      "fields": {
+        "item": "Housekeeping",
+        "score": 1,
+        "level": "Needs help with all home maintenance tasks",
+        "description": "Can wipe the table and fold small items while seated"
+      }
+    },
+    {
+      "fact_id": "func.lawton_laundry",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Laundry 0 All laundry must be done by others",
+      "fields": {
+        "item": "Laundry",
+        "score": 0,
+        "level": "All laundry must be done by others",
+        "description": "Washer and dryer are in the basement"
+      }
+    },
+    {
+      "fact_id": "func.lawton_transportation",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Mode of transportation 0 Travel limited to taxi or automobile with assistance of another",
+      "fields": {
+        "item": "Mode of transportation",
+        "score": 0,
+        "level": "Travel limited to taxi or automobile with assistance of another",
+        "description": "Not driving during recovery"
+      }
+    },
+    {
+      "fact_id": "func.lawton_medications",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Responsibility for own medications 0 Takes responsibility if medication is prepared in advance in separate dosage",
+      "fields": {
+        "item": "Responsibility for own medications",
+        "score": 0,
+        "level": "Takes responsibility if medication is prepared in advance in separate dosage",
+        "description": "Takes her own medicines from the weekly organizer filled by the home health nurse"
+      }
+    },
+    {
+      "fact_id": "func.lawton_finances",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Ability to handle finances 1 Manages financial matters independently",
+      "fields": {
+        "item": "Ability to handle finances",
+        "score": 1,
+        "level": "Manages financial matters independently",
+        "description": "Pays her own bills online"
+      }
+    },
+    {
+      "fact_id": "func.lawton_total",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Lawton IADL score 3 of 8 (before surgery 8 of 8).",
+      "fields": {
+        "total": 3,
+        "max": 8,
+        "baseline_before_surgery": "8 of 8 (family report)"
+      }
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her own using armrests.",
+      "fields": {
+        "device": "Front-wheeled rolling walker",
+        "transfers": "Independent with armrests and walker",
+        "stairs": "3 front steps with handrail, standby assist",
+        "weight_bearing": "as tolerated, right leg"
+      }
+    },
+    {
+      "fact_id": "func.cognition",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.",
+      "fields": {
+        "status": "Cognitively intact",
+        "mini_cog": "5 of 5",
+        "mini_cog_date": "2026-11-13"
+      }
+    },
+    {
+      "fact_id": "goal.dressing",
+      "entity": "care_goal",
+      "page": 3,
+      "quote": "Dress her lower body on her own using the reacher and sock aid 12/21/2026",
+      "fields": {
+        "goal": "Dress her lower body on her own using the reacher and sock aid",
+        "target_date": "2026-12-21",
+        "baseline": "Needs help with lower-body dressing (2026-11-17)"
+      }
+    },
+    {
+      "fact_id": "goal.bathing",
+      "entity": "care_goal",
+      "page": 3,
+      "quote": "Shower on the shower chair with supervision only (no hands-on help) 12/28/2026",
+      "fields": {
+        "goal": "Shower on the shower chair with supervision only (no hands-on help)",
+        "target_date": "2026-12-28",
+        "baseline": "Needs hands-on help for shower transfers (2026-11-17)"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nClient Services - RN Care Management\njuniperlane.office@example.org\nPrivate-duty home care | License SYN-HCA-0193 (synthetic)\nFUNCTIONAL ASSESSMENT Assessment date 11/17/2026\nClient ID JLHC-SYN-1127\nActivities of Daily Living (Katz Index) and Instrumental Activities of Daily\nSetting Client home\nLiving (Lawton-Brody Scale)\nAssessor Monique Bellamy, RN\nClient Maya R. Ellison Date of birth 03/14/1948 (78)\nAssessment Initial (start of service) Primary diagnosis Aftercare, right TKA (11/10/2026)\nInformation from Client interview and direct observation; daughter Leah M. Park for the level of function before surgery\nPART 1. KATZ INDEX OF INDEPENDENCE IN ACTIVITIES OF DAILY LIVING (ADL)\nCheck the one description that applies to each activity. Independence (1 point) means the activity is done with NO supervision, direction or personal\nassistance. Dependence (0 points) means supervision, direction, personal assistance or total care is needed.\nActivity Independence (1 point) Dependence (0 points) Points\nBATHING [ ] Bathes self completely, or needs help with only [X] Needs help bathing more than one part of the 0\none part of the body such as the back, genital body, or help getting in or out of the tub or\narea or a disabled limb. shower; or requires total bathing.\nDRESSING [ ] Gets clothes from closets and drawers and puts [X] Needs help with dressing self or needs to be 0\non clothes and outer garments, including completely dressed.\nfasteners; may need help tying shoes.\nTOILETING [X] Goes to the toilet, gets on and off, arranges [ ] Needs help transferring to the toilet or cleaning 1\nclothes and cleans genital area without help. self, or uses a bedpan or commode.\nTRANSFERRING [X] Moves in and out of bed or chair unassisted; [ ] Needs help moving from bed to chair or requires 1\nmechanical transfer aids are acceptable. a complete transfer.\nCONTINENCE [X] Exercises complete self-control over urination [ ] Is partially or totally incontinent of bowel or 1\nand defecation. bladder.\nFEEDING [X] Gets food from plate into mouth without help; [ ] Needs partial or total help with feeding or 1\nfood may be prepared by another person. requires parenteral feeding.\nTOTAL POINTS (0-6) 4\nScoring: 6 = full function; 4 = moderate impairment; 2 or less = severe functional impairment.\nKatz score summary and observations\nActivity Points Rating Observation\nBathing 0 Dependent Needs help getting in and out of the shower and washing lower legs and feet; showers\nseated on a shower chair with a handheld shower\nDressing 0 Dependent Needs help with lower-body dressing (underwear, pants, socks and shoes) even with\nreacher and sock aid; dresses her upper body herself\nToileting 1 Independent Uses the toilet independently with the raised toilet seat with arms and her walker\nTransferring 1 Independent Moves in and out of bed and chair without help using the walker and chair armrests\nContinence 1 Independent Continent of bladder and bowel\nFeeding 1 Independent Feeds herself independently\nResult: Katz ADL score 4 of 6 (needs help with bathing and dressing). Interpretation: moderate impairment, expected to improve\nwith rehabilitation.\nSource: Katz S, et al. Gerontologist 1970;10(1):20-30; Hartford Institute for Geriatric Nursing, Try This, Issue 2. Recreated in agency layout with paraphrased criteria.\nJLHC Form FA-210 Functional Assessment ADL/IADL (Rev. 03/2026) Page 1 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nPART 2. LAWTON-BRODY INSTRUMENTAL ACTIVITIES OF DAILY LIVING (IADL) SCALE\nCheck the one description in each domain that best matches the client's current highest level of functioning. Each domain scores 1 or 0; the summary\nscore ranges from 0 (low function, dependent) to 8 (high function, independent).\nDomain / response Points\nA. ABILITY TO USE TELEPHONE Score: 1\n[X] 1. Operates telephone on own initiative; looks up and dials numbers 1\n[ ] 2. Dials a few well-known numbers 1\n[ ] 3. Answers telephone but does not dial 1\n[ ] 4. Does not use telephone at all 0\nB. SHOPPING Score: 0\n[ ] 1. Takes care of all shopping needs independently 1\n[ ] 2. Shops independently for small purchases 0\n[X] 3. Needs to be accompanied on any shopping trip 0\n[ ] 4. Completely unable to shop 0\nC. FOOD PREPARATION Score: 0\n[ ] 1. Plans, prepares and serves adequate meals independently 1\n[ ] 2. Prepares adequate meals if supplied with ingredients 0\n[ ] 3. Heats and serves prepared meals, or prepares meals but does not maintain an adequate diet 0\n[X] 4. Needs to have meals prepared and served 0\nD. HOUSEKEEPING Score: 1\n[ ] 1. Maintains house alone or with occasional help (for example heavy-work domestic help) 1\n[ ] 2. Performs light daily tasks such as dishwashing and bed making 1\n[ ] 3. Performs light daily tasks but cannot maintain an acceptable level of cleanliness 1\n[X] 4. Needs help with all home maintenance tasks 1\n[ ] 5. Does not participate in any housekeeping tasks 0\nE. LAUNDRY Score: 0\n[ ] 1. Does personal laundry completely 1\n[ ] 2. Launders small items such as socks and stockings 1\n[X] 3. All laundry must be done by others 0\nF. MODE OF TRANSPORTATION Score: 0\n[ ] 1. Travels independently on public transportation or drives own car 1\n[ ] 2. Arranges own travel via taxi but does not otherwise use public transportation 1\n[ ] 3. Travels on public transportation when accompanied by another 1\n[X] 4. Travel limited to taxi or automobile with assistance of another 0\n[ ] 5. Does not travel at all 0\nG. RESPONSIBILITY FOR OWN MEDICATIONS Score: 0\n[ ] 1. Is responsible for taking medication in correct dosages at correct time 1\n[X] 2. Takes responsibility if medication is prepared in advance in separate dosage 0\n[ ] 3. Is not capable of dispensing own medication 0\nH. ABILITY TO HANDLE FINANCES Score: 1\n[X] 1. Manages financial matters independently (budgets, writes checks, pays bills, goes to the bank); collects and keeps track of 1\nincome\n[ ] 2. Manages day-to-day purchases but needs help with banking and major purchases 1\n[ ] 3. Incapable of handling money 0\nJLHC Form FA-210 Functional Assessment ADL/IADL (Rev. 03/2026) Page 2 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nLawton score summary\nDomain Score Response selected\nAbility to use telephone 1 Operates telephone on own initiative\nShopping 0 Needs to be accompanied on any shopping trip\nFood preparation 0 Needs to have meals prepared and served\nHousekeeping 1 Needs help with all home maintenance tasks\nLaundry 0 All laundry must be done by others\nMode of transportation 0 Travel limited to taxi or automobile with assistance of another\nResponsibility for own medications 0 Takes responsibility if medication is prepared in advance in separate dosage\nAbility to handle finances 1 Manages financial matters independently\nTOTAL SCORE (0-8) 3 Before surgery: 8 of 8 (family report)\nAssessor observations:\nAbility to use telephone: Uses her own smartphone and home phone without help.\nShopping: Cannot shop during recovery; caregiver shops from her list.\nFood preparation: Helps with seated tasks such as chopping and seasoning.\nHousekeeping: Can wipe the table and fold small items while seated.\nLaundry: Washer and dryer are in the basement.\nMode of transportation: Not driving during recovery.\nResponsibility for own medications: Takes her own medicines from the weekly organizer filled by the home health nurse.\nAbility to handle finances: Pays her own bills online.\nResult: Lawton IADL score 3 of 8 (before surgery 8 of 8).\nSource: Lawton MP, Brody EM. Gerontologist 1969;9(3):179-186; Hartford Institute for Geriatric Nursing, Try This, Issue 23. Recreated in agency layout with paraphrased\nresponse wording.\nPART 3. RELATED FINDINGS AND ADL GOALS\nMobility Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby\nassist on the 3 front steps; transfers on her own using armrests.\nCognition Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.\nEquipment Rolling walker, shower chair, handheld shower, grab bars, raised toilet seat with arms, reacher, sock aid,\nlong-handled sponge and shoehorn, cold packs, medical alert pendant, bedside chime.\nADL goal Target date Baseline Review\nDress her lower body on her own using the reacher and sock aid 12/21/2026 Needs help with Care manager visit\nlower-body dressing 12/10/2026, then\n(11/17/2026) 12/21/2026\nShower on the shower chair with supervision only (no hands-on help) 12/28/2026 Needs hands-on help for Care manager visit\nshower transfers 12/10/2026, then\n(11/17/2026) 12/28/2026\nReassess both scales at the care manager visit on 12/10/2026 and when the client's condition changes.\nASSESSOR\n11/17/2026\nRN Care Manager Date\nMonique Bellamy, RN, Care Manager\nJLHC Form FA-210 Functional Assessment ADL/IADL (Rev. 03/2026) Page 3 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

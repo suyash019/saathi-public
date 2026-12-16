@@ -1,0 +1,201 @@
+{
+  "document_id": "consent_release",
+  "filename": "19_consent_and_release_forms.pdf",
+  "title": "Consent and Release Forms",
+  "category": "consent",
+  "document_date": "2026-11-17",
+  "author": "Monique Bellamy, RN (Juniper Lane Home Care (Synthetic))",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 4,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client name Maya R. Ellison Date of birth 03/14/1948",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Address 47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476"
+      }
+    },
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 1,
+      "quote": "1185 Harrowgate Avenue, Suite 3  |  Lexington, MA 02421  |  Tel 781-555-0160  |  Fax 781-555-0163",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)",
+        "address": "1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+        "phone": "781-555-0160",
+        "fax": "781-555-0163",
+        "email": "juniperlane.office@example.org"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 2,
+      "quote": "Leah M. Park Daughter; health care proxy agent 919-555-0143 leah.park@example.com",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care proxy agent",
+        "phone": "919-555-0143",
+        "email": "leah.park@example.com",
+        "authorized_to_receive_health_information": true
+      }
+    },
+    {
+      "fact_id": "contact.daniel_park",
+      "entity": "contact",
+      "page": 2,
+      "quote": "Daniel Park Son-in-law; alternate proxy agent 919-555-0144 daniel.park@example.com",
+      "fields": {
+        "name": "Daniel Park",
+        "relationship": "Son-in-law; alternate proxy agent",
+        "phone": "919-555-0144",
+        "email": "daniel.park@example.com",
+        "authorized_to_receive_health_information": true
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Grace Lindqvist, MD Primary care physician 781-555-0120 Fax 781-555-0121",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "role": "Primary care physician",
+        "organization": "Pleasant Ridge Primary Care (Synthetic)",
+        "phone": "781-555-0120",
+        "fax": "781-555-0121"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Marcus T. Feldhaus, MD Orthopedic surgeon 781-555-0110 Fax 781-555-0112",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD",
+        "role": "Orthopedic surgeon",
+        "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+        "phone": "781-555-0110",
+        "fax": "781-555-0112"
+      }
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Thistlewood Home Health (Synthetic) Home health agency (nursing and PT) 781-555-0130 Fax 781-555-0134",
+      "fields": {
+        "name": "Thistlewood Home Health (Synthetic)",
+        "role": "Home health agency (skilled nursing and physical therapy)",
+        "phone": "781-555-0130",
+        "fax": "781-555-0134",
+        "address": "400 Meadowmere Road, Suite 5, Woburn, MA 01801"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 3,
+      "quote": "Cobblestone Community Pharmacy (Synthetic), 142 Larkhill Avenue, Arlington, MA 02474, 781-555-0150",
+      "fields": {
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "address": "142 Larkhill Avenue, Arlington, MA 02474",
+        "phone": "781-555-0150",
+        "refill_line": "781-555-0152",
+        "pickup_authorized_for": "Juniper Lane caregivers"
+      }
+    },
+    {
+      "fact_id": "care.medication_reminders",
+      "entity": "care_task",
+      "page": 3,
+      "quote": "Reminder schedule: Medication reminders at 07:30 (glipizide), 08:00 (metformin, aspirin, acetaminophen, lisinopril, vitamin D3), 14:00 (acetaminophen), 18:00 (metformin, aspirin) and 20:00 (acetaminophen, simvastatin, senna-docusate).",
+      "fields": {
+        "times": [
+          "07:30",
+          "08:00",
+          "14:00",
+          "18:00",
+          "20:00"
+        ],
+        "self_administered": true,
+        "meds_by_time": {
+          "07:30": [
+            "glipizide"
+          ],
+          "08:00": [
+            "metformin",
+            "aspirin",
+            "acetaminophen",
+            "lisinopril",
+            "vitamin D3"
+          ],
+          "14:00": [
+            "acetaminophen"
+          ],
+          "18:00": [
+            "metformin",
+            "aspirin"
+          ],
+          "20:00": [
+            "acetaminophen",
+            "simvastatin",
+            "senna-docusate"
+          ]
+        }
+      }
+    },
+    {
+      "fact_id": "task.pharmacy_refills",
+      "entity": "household_task",
+      "page": 3,
+      "quote": "Routine: Request refills on the pharmacy refill line (781-555-0152) when 7 days of medicine remain and pick up on Thursday with the groceries.",
+      "fields": {
+        "refill_line": "781-555-0152",
+        "pickup_day": "Thursday",
+        "request_when": "7 days of medicine remain",
+        "pickup_authorization_signed": "2026-11-17"
+      }
+    },
+    {
+      "fact_id": "care.appointment_escort",
+      "entity": "care_task",
+      "page": 4,
+      "quote": "Caregivers drive and accompany me to appointments with my glucose and blood pressure log, my medicine list and my epinephrine pouch.",
+      "fields": {
+        "task": "Appointment escort and transportation",
+        "bring": [
+          "glucose and blood pressure log",
+          "medicine list",
+          "epinephrine pouch"
+        ],
+        "vehicle": "caregiver's own vehicle"
+      }
+    }
+  ],
+  "page_text": [
+    "Juniper Lane Home Care (Synthetic)\nPrivate-duty home care - Client Forms\n1185 Harrowgate Avenue, Suite 3 | Lexington, MA 02421 | Tel 781-555-0160 | Fax 781-555-0163 | juniperlane.office@example.org\nCONSENT TO RECEIVE HOME CARE SERVICES\nForm CF-1A | Date 11/17/2026 | Client ID JLHC-SYN-1127\nClient name Maya R. Ellison Date of birth 03/14/1948\nAddress 47 Quillfeather Lane, Arlington, MA 02476 Client ID JLHC-SYN-1127\n1. I consent to receive non-medical home care services from Juniper Lane Home Care (Synthetic) (the \"Agency\") as described\nin my Client Service Agreement dated 11/17/2026 and my Care Plan: live-in personal care, companionship, homemaking, meal\npreparation, medication reminders, exercise assistance, escort and transportation to appointments.\n2. I understand that Agency caregivers are not nurses. They do not perform skilled nursing tasks, fill pill organizers, change\ndoses or give injections (except my own epinephrine auto-injector in an emergency, per Agency policy). My skilled nursing and\nphysical therapy are provided by my home health agency.\n3. I may refuse any task or service at any time, and I may withdraw this consent by telling the Agency. Refusing a service does\nnot end my other services.\n4. In an emergency the caregiver will call 911 first and follow my medical orders (MOLST), then call the Agency on-call line\n(781-555-0161) and my emergency contact.\n5. I agree to tell the Agency about changes in my health, medicines, appointments or household that affect my care.\nAcknowledgments\nI received the Client Rights and Responsibilities and the grievance procedure [X] Yes\nI received the Agency's Notice of Privacy Practices [X] Yes\nCopies of advance directives given to the Agency for the client binder: [X] Health care proxy [X] MOLST\nMy signature below means that I have read this form, or it was read to me, and that my questions were answered.\n11/17/2026 11/17/2026\nSignature of client Date Witness (Agency representative) Date\nMaya R. Ellison (Client) Monique Bellamy, RN, Care Manager\nJLHC Client Forms Packet CF-1 (Rev. 06/2026) Page 1 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Juniper Lane Home Care (Synthetic)\nPrivate-duty home care - Client Forms\n1185 Harrowgate Avenue, Suite 3 | Lexington, MA 02421 | Tel 781-555-0160 | Fax 781-555-0163 | juniperlane.office@example.org\nAUTHORIZATION TO USE AND DISCLOSE HEALTH INFORMATION\nForm CF-1B | Date 11/17/2026 | Client ID JLHC-SYN-1127\nClient name Maya R. Ellison Date of birth 03/14/1948\nAddress 47 Quillfeather Lane, Arlington, MA 02476 Client ID JLHC-SYN-1127\nI authorize Juniper Lane Home Care (Synthetic) to share my health information with the people and organizations listed below,\nand I authorize them to share my health information with the Agency, for the purpose stated in this form.\nA. People and organizations\nName Relationship / role Phone Email / fax\nLeah M. Park Daughter; health care proxy agent 919-555-0143 leah.park@example.com\nDaniel Park Son-in-law; alternate proxy agent 919-555-0144 daniel.park@example.com\nGrace Lindqvist, MD Primary care physician 781-555-0120 Fax 781-555-0121\nPleasant Ridge Primary Care (Synthetic)\nMarcus T. Feldhaus, MD Orthopedic surgeon 781-555-0110 Fax 781-555-0112\nWrenfield Orthopedics & Joint Center (Synthetic)\nThistlewood Home Health (Synthetic) Home health agency (nursing and PT) 781-555-0130 Fax 781-555-0134\n400 Meadowmere Road, Suite 5, Woburn, MA\n01801\nCobblestone Community Pharmacy Pharmacy 781-555-0150 Fax 781-555-0151\n(Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474\nB. Information that may be shared\n[X] Care Plan, daily care logs and visit notes [X] Medication list and reminder records [X] Glucose and blood pressure logs\n[X] Falls, incidents and changes in condition [X] Appointment schedules [X] Billing records (billing contact only)\nNot authorized by this form: psychotherapy notes, HIV test results, substance use treatment records or genetic testing (each requires a separate,\nspecific authorization).\nC. Purpose\nCoordination of my care, and keeping my family informed of any change in my care, at my request.\nD. Expiration\nThis authorization expires when my services with the Agency end, unless I revoke it sooner.\nE. My rights\n• I may revoke this authorization at any time by writing to the Agency. Revoking it does not affect information already shared in reliance on it.\n• The Agency will not condition my services on whether I sign this authorization.\n• Information shared under this authorization may be re-disclosed by the person who receives it and may no longer be protected by federal privacy\nrules.\n• I may see or get a copy of the information to be shared, and I am entitled to a copy of this form.\n11/17/2026\nSignature of client Date Personal representative (if client cannot sign) Date\nMaya R. Ellison (Client) Printed name / authority: ________________________\nJLHC Client Forms Packet CF-1 (Rev. 06/2026) Page 2 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Juniper Lane Home Care (Synthetic)\nPrivate-duty home care - Client Forms\n1185 Harrowgate Avenue, Suite 3 | Lexington, MA 02421 | Tel 781-555-0160 | Fax 781-555-0163 | juniperlane.office@example.org\nMEDICATION REMINDER CONSENT (SELF-ADMINISTRATION)\nForm CF-1C | Date 11/17/2026 | Client ID JLHC-SYN-1127\nClient name Maya R. Ellison Date of birth 03/14/1948\nAddress 47 Quillfeather Lane, Arlington, MA 02476 Client ID JLHC-SYN-1127\nI take my own medicines from my weekly pill organizer, which is filled by my home health nurse. I ask Agency caregivers to\nremind me at the scheduled times, watch me take my medicines and record each reminder.\nReminder schedule: Medication reminders at 07:30 (glipizide), 08:00 (metformin, aspirin, acetaminophen, lisinopril, vitamin\nD3), 14:00 (acetaminophen), 18:00 (metformin, aspirin) and 20:00 (acetaminophen, simvastatin, senna-docusate).\n• For my as-needed oxycodone, the caregiver records the time and my pain score and checks the 6-hour interval and the\n3-per-day limit.\n• Aspirin stops after the evening dose on 12/15/2026.\n• Missed or refused doses are reported to the care manager the same day.\n• Caregivers do not fill my organizer, change doses or do my fingersticks, and do not give injections except my epinephrine\nauto-injector in an emergency.\nI am able to take my own medicines and ask for reminders only: [X] Yes [ ] No\n11/17/2026 11/17/2026\nSignature of client Date Witness (Agency representative) Date\nMaya R. Ellison (Client) Monique Bellamy, RN, Care Manager\nPHARMACY PICKUP AUTHORIZATION\nI authorize caregivers employed by Juniper Lane Home Care (Synthetic) to request refills and to pick up my prescriptions and\nover-the-counter supplies on my behalf at:\nCobblestone Community Pharmacy (Synthetic), 142 Larkhill Avenue, Arlington, MA 02474, 781-555-0150\nRefill line 781-555-0152 | Pharmacy patient ID CCP-SYN-55810 | Monday-Friday 09:00-19:00; Saturday 09:00-14:00; Sunday closed\nRoutine: Request refills on the pharmacy refill line (781-555-0152) when 7 days of medicine remain and pick up on Thursday\nwith the groceries.\n• The caregiver shows photo ID at pickup and checks each bag against my medication list, leaving new bottles for the nurse's Tuesday organizer fill.\n• Oxycodone cannot be refilled; a new prescription must come from the surgeon's office.\n11/17/2026 11/17/2026\nSignature of client Date Witness (Agency representative) Date\nMaya R. Ellison (Client) Monique Bellamy, RN, Care Manager\nJLHC Client Forms Packet CF-1 (Rev. 06/2026) Page 3 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Juniper Lane Home Care (Synthetic)\nPrivate-duty home care - Client Forms\n1185 Harrowgate Avenue, Suite 3 | Lexington, MA 02421 | Tel 781-555-0160 | Fax 781-555-0163 | juniperlane.office@example.org\nTRANSPORTATION AND ESCORT CONSENT\nForm CF-1D | Date 11/17/2026 | Client ID JLHC-SYN-1127\nClient name Maya R. Ellison Date of birth 03/14/1948\nAddress 47 Quillfeather Lane, Arlington, MA 02476 Client ID JLHC-SYN-1127\nI consent to Agency caregivers driving me in the caregiver's own vehicle and accompanying me to medical appointments, the\nlaboratory and the pharmacy. Mileage is billed at $0.70 per mile as stated in my Client Service Agreement.\nCaregivers drive and accompany me to appointments with my glucose and blood pressure log, my medicine list and my\nepinephrine pouch.\n• Caregivers who drive clients hold a valid driver's license and automobile insurance on file with the Agency.\n• I use my walker for all walking, and the caregiver stands by on steps and curbs.\n• No walking outdoors on snow or ice; a contracted snow service clears the driveway and front steps, and the caregiver spreads ice melt on the steps\nbefore any outing.\n11/17/2026 11/17/2026\nSignature of client Date Witness (Agency representative) Date\nMaya R. Ellison (Client) Monique Bellamy, RN, Care Manager\nPHOTOGRAPH AND COMMUNICATION CONSENT\nPhotographs for my care record only (for example, home safety or skin changes): [X] Yes [ ] No\nPhotographs for Agency newsletters, websites or social media: [ ] Yes [X] No\nThe Agency may contact me and my billing contact by: [X] Phone [X] Email [ ] Text message [X] Mail\nClient 781-555-0119 (home), 781-555-0118 (mobile), maya.ellison@example.com\nBilling contact Leah M. Park, 919-555-0143, leah.park@example.com\nEmail and voicemail messages are limited to scheduling, billing and general care updates; detailed health information is shared by phone or in person. I\nwant my daughter kept informed of any change in my care.\n11/17/2026 11/17/2026\nSignature of client Date Witness (Agency representative) Date\nMaya R. Ellison (Client) Monique Bellamy, RN, Care Manager\nJLHC Client Forms Packet CF-1 (Rev. 06/2026) Page 4 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

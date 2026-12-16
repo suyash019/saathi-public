@@ -1,0 +1,61 @@
+{
+  "document_id": "rao_family_update",
+  "filename": "miller_update_from_mom_2026-12-02.pdf",
+  "title": "Update from Mom for Thursday",
+  "category": "family_update",
+  "document_date": "2026-12-02",
+  "author": "Michelle Miller",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "note.slept_badly",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "He slept badly last night (awake around 3 AM), so he may be tired and quieter.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Mom",
+        "item": "He slept badly last night (awake around 3 AM), so he may be tired and quieter."
+      }
+    },
+    {
+      "fact_id": "note.loose_tooth",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "Loose tooth at the bottom front. Cut fruit small and skip crunchy food.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Mom",
+        "item": "Loose tooth at the bottom front. Cut fruit small and skip crunchy food."
+      }
+    },
+    {
+      "fact_id": "note.headphones",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "He has been asking for the blue headphones more this week.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Mom",
+        "item": "He has been asking for the blue headphones more this week."
+      }
+    },
+    {
+      "fact_id": "note.mom_reachable",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "I'm on shift 2:30-7:00 PM. Text me rather than call. If it's urgent, call John.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Mom",
+        "item": "I'm on shift 2:30-7:00 PM. Text me rather than call. If it's urgent, call John."
+      }
+    }
+  ],
+  "page_text": [
+    "Miller Family (Synthetic)\nMessage for Grandma\n18 Larchmont Street, Cambridge, MA 02139 | Tel 617-555-0142\nUPDATE FOR THURSDAY Written 12/02/2026\nFor Thursday 12/03/2026\nWritten Wednesday night\nHi Mom, a few things for tomorrow:\nHe slept badly last night (awake around 3 AM), so he may be tired and quieter.\nLoose tooth at the bottom front. Cut fruit small and skip crunchy food.\nHe has been asking for the blue headphones more this week.\nI'm on shift 2:30-7:00 PM. Text me rather than call. If it's urgent, call John.\nThank you! Love, Michelle\nUpdate from Mom - written 12/02/2026 for Thursday 12/03/2026 Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

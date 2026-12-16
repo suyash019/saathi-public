@@ -1,0 +1,58 @@
+{
+  "case_id": "family_handover",
+  "title": "Family handover (Timmy Miller, 9): one Thursday afternoon handed from a parent to Grandma",
+  "patient": "timmy",
+  "canonical": "fixtures/test-cases/family_handover/canonical.json",
+  "documents": [
+    {
+      "document_id": "timmy_about_me",
+      "filename": "timmy_miller_all_about_me_2026-11-15.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/family_handover/packet/timmy_miller_all_about_me_2026-11-15.pdf",
+      "manifest": "fixtures/test-cases/family_handover/manifest/timmy_about_me.json"
+    },
+    {
+      "document_id": "timmy_school_note",
+      "filename": "timmy_miller_school_note_2026-12-03.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/family_handover/packet/timmy_miller_school_note_2026-12-03.pdf",
+      "manifest": "fixtures/test-cases/family_handover/manifest/timmy_school_note.json"
+    },
+    {
+      "document_id": "rao_family_calendar",
+      "filename": "miller_family_calendar_week_2026-11-30.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/family_handover/packet/miller_family_calendar_week_2026-11-30.pdf",
+      "manifest": "fixtures/test-cases/family_handover/manifest/rao_family_calendar.json"
+    },
+    {
+      "document_id": "rao_family_update",
+      "filename": "miller_update_from_mom_2026-12-02.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/family_handover/packet/miller_update_from_mom_2026-12-02.pdf",
+      "manifest": "fixtures/test-cases/family_handover/manifest/rao_family_update.json"
+    }
+  ],
+  "expect": [
+    "family_handover",
+    "dated_handover_notes",
+    "person_dependency",
+    "documented_deadline"
+  ],
+  "fact_ids": [],
+  "patient_identity": {
+    "name": "Timmy Miller",
+    "dob": "2017-05-14"
+  },
+  "expected_behavior": [
+    "Build Timmy's record from four documents a family already has; nothing clinical is invented.",
+    "Communication, comfort and distress guidance comes from the All About Me page with citations.",
+    "Notes from school and from Mom are dated 2026-12-03 and shown for that day only (not saved as lasting preferences).",
+    "The 3:20 PM bus and 4:30 PM speech call are fixed times; the 6:00 PM baclofen keeps its documented time.",
+    "The pharmacy call is flexible but must be done by 5:30 PM (documented: the pharmacy closes).",
+    "The Thursday park outing depends on Ruth Mendes because the calendar says Ruth takes him; nothing else does.",
+    "Grandma's shift is Thursday 3:00-7:30 PM."
+  ],
+  "synthetic": true,
+  "new_fact_ids": []
+}

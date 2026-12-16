@@ -1,0 +1,80 @@
+{
+  "case_id": "discontinue_med",
+  "title": "Orthopedic follow-up note discontinues the PRN oxycodone on a stated date",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "ortho_followup_note",
+      "filename": "ortho_telephone_followup_note_2026-12-15.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/discontinue_med/packet/ortho_telephone_followup_note_2026-12-15.pdf",
+      "manifest": "fixtures/test-cases/discontinue_med/manifest/ortho_followup_note.json"
+    }
+  ],
+  "expect": "discontinuation",
+  "fact_ids": [
+    "med.oxycodone"
+  ],
+  "field": "status",
+  "values": [
+    "discontinued",
+    "active"
+  ],
+  "values_order": [
+    "document",
+    "canonical"
+  ],
+  "document_statement": "Discontinue oxycodone 5 mg tablet effective 12/15/2026.",
+  "expected_record": {
+    "fact_id": "med.oxycodone",
+    "status": "discontinued",
+    "end_date": "2026-12-15",
+    "discontinued_by": "Erin Galloway, PA-C (attending Marcus T. Feldhaus, MD)",
+    "reason": "Pain controlled with scheduled acetaminophen; no oxycodone needed for 7 days",
+    "restart_requires": "a new order from the surgeon's office"
+  },
+  "document_date": "2026-12-15",
+  "source": {
+    "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+    "author": "Erin Galloway, PA-C",
+    "cosigner": "Marcus T. Feldhaus, MD",
+    "kind": "orthopedic telephone follow-up note"
+  },
+  "expected_behavior": [
+    "Mark med.oxycodone discontinued with end_date 2026-12-15, citing this note; keep its history.",
+    "Remove oxycodone from the PRN options in the caregiver app and the MAR from 12/15/2026 on; remove the related weekly oxycodone count and pre-exercise PRN prompts.",
+    "Create a one-time task for 12/15/2026: remove remaining tablets from the locked box and take them to the pharmacy take-back kiosk (nurse/family task; caregiver does not handle disposal alone).",
+    "Keep scheduled acetaminophen (08:00, 14:00, 20:00) unchanged.",
+    "Keep senna-docusate active (20:00); surface its existing planned review ('Stop when she no longer takes oxycodone and bowels are regular') as a review prompt for the home health nurse, not an automatic stop.",
+    "Keep the 6-week orthopedic visit on 2026-12-21 10:15 unchanged."
+  ],
+  "must_not": [
+    "discontinue senna-docusate or acetaminophen",
+    "discontinue the epinephrine auto-injector (the other PRN medication)",
+    "set an oxycodone end date other than 2026-12-15",
+    "delete oxycodone from the medication history",
+    "keep offering oxycodone as a PRN option after 12/15/2026"
+  ],
+  "observations": {
+    "date": "2026-12-15",
+    "call_time": "11:52",
+    "reported_by": "Denise Carvalho, RN",
+    "pain": "2/10 at rest, 3-4/10 with exercise",
+    "last_oxycodone_dose": "2026-12-08",
+    "note": "Reported over the phone; point-in-time observations only."
+  },
+  "matching_fact_ids": [
+    "patient.identity",
+    "history.right_tka",
+    "med.acetaminophen",
+    "med.senna_docusate",
+    "appt.ortho_6wk",
+    "provider.ortho_feldhaus",
+    "provider.ortho_pa_galloway",
+    "provider.rn_carvalho",
+    "provider.pharmacy_cobblestone"
+  ],
+  "new_fact_ids": [],
+  "synthetic": true
+}

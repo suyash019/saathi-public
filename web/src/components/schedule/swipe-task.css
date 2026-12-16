@@ -1,0 +1,46 @@
+.swipe-task { position: relative; overflow: clip; overflow-clip-margin: 4px; }
+.swipe-task.can-swipe { touch-action: pan-y pinch-zoom; user-select: none; -webkit-user-select: none; }
+.swipe-content { display: flex; align-items: center; gap: 6px; transition: transform .18s ease-out; }
+.swipe-content .pd-event { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.swipe-task + .swipe-task .cc-task { border-top: 1px solid var(--color-line); }
+.swipe-check {
+  flex: none; width: 44px; height: 44px; display: grid; place-items: center;
+  border-radius: 50%; position: relative; color: var(--color-primary);
+}
+.swipe-content.cc-task > button.swipe-check { border: 0; }
+.swipe-check::before {
+  content: ""; position: absolute; inset: 8px; border-radius: inherit;
+  border: 1.5px solid #808983;
+}
+.swipe-check svg { position: relative; }
+.swipe-task:not(.is-done) .swipe-check:not([role="checkbox"]) { color: #993950; }
+.swipe-task:not(.is-done) .swipe-check:enabled:hover::before { border-color: var(--color-forest); background: var(--color-mint); }
+.swipe-check:disabled { opacity: .6; }
+.swipe-task.is-done :is(.pd-description strong, .cc-copy strong) {
+  color: var(--color-muted); text-decoration: line-through; text-decoration-thickness: 1.5px;
+}
+.swipe-task.is-done .pd-tile { filter: grayscale(1); }
+.swipe-task.is-done .swipe-check { color: white; }
+.swipe-task.is-done .swipe-check::before { background: var(--color-forest); border-color: transparent; }
+.swipe-hint {
+  position: absolute; inset-block: 4px; overflow: hidden; display: grid; place-content: center;
+  justify-items: center; border-radius: 12px; background: var(--color-mint);
+  color: var(--color-forest); font-size: 12px; font-weight: 650;
+}
+.swipe-hint.ready { background: var(--color-forest); color: white; }
+@media (max-width: 480px) {
+  .swipe-content .pd-entry > svg { display: none; }
+  .swipe-content .pd-entry { padding-inline: 0; }
+}
+@media (max-width: 370px) {
+  .swipe-content .pd-tile { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swipe-content { transition: none; }
+}
+
+/* Keep the warning with the subtitle so it never competes with the title for width. */
+.swipe-missed { color: var(--color-danger); font-weight: 600; }
+.swipe-missed svg { display: inline-block; vertical-align: -2px; margin-right: .3rem; }
+
+.swipe-check:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }

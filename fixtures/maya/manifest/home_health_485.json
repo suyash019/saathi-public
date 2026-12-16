@@ -1,0 +1,613 @@
+{
+  "document_id": "home_health_485",
+  "filename": "02_cms485_home_health_plan_of_care.pdf",
+  "title": "Home Health Certification and Plan of Care (CMS-485)",
+  "category": "home_health_plan_of_care",
+  "document_date": "2026-11-13",
+  "author": "Denise Carvalho, RN (certifying physician: Marcus T. Feldhaus, MD)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": {
+    "name": "Form CMS-485 Home Health Certification and Plan of Care (OMB No. 0938-0357)",
+    "source_url": "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Downloads/R23A_pim.pdf"
+  },
+  "facts": [
+    {
+      "fact_id": "patient.payer",
+      "entity": "patient",
+      "page": 1,
+      "quote": "SYN-MBI-00-0482 (synthetic)",
+      "fields": {
+        "primary": "Original Medicare Part A and Part B",
+        "medicare_number": "SYN-MBI-00-0482 (synthetic)",
+        "home_health_coverage": "Medicare Part A home health benefit (skilled nursing and physical therapy)"
+      }
+    },
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "ELLISON, MAYA R.",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "sex": "Female",
+        "home_health_record_no": "THH-SYN-20417"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476"
+      }
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Thistlewood Home Health (Synthetic)",
+      "fields": {
+        "name": "Thistlewood Home Health (Synthetic)",
+        "address": "400 Meadowmere Road, Suite 5, Woburn, MA 01801",
+        "phone": "781-555-0130",
+        "fax": "781-555-0134",
+        "provider_number": "SYN-HHA-0042 (synthetic)"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metformin 500 mg tab: 500 mg (1 tab) PO twice daily with breakfast and supper",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "new_this_episode": false
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Glipizide 5 mg tab: 2.5 mg (1/2 tab) PO once daily 30 min before breakfast",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "dose": "2.5 mg (1/2 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily, 30 minutes before breakfast",
+        "new_this_episode": false
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Lisinopril 10 mg tab: 10 mg (1 tab) PO once daily in the morning",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "dose": "10 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "new_this_episode": false
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Simvastatin 20 mg tab: 20 mg (1 tab) PO once daily in the evening",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "dose": "20 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the evening",
+        "new_this_episode": false
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Vitamin D3 25 mcg (1,000 units) tab: 1,000 units (1 tab) PO once daily with breakfast",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "dose": "1,000 units (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily with breakfast",
+        "new_this_episode": false
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Aspirin 81 mg DR tab: 81 mg (1 tab) PO twice daily with breakfast and supper; last dose PM 12/15/2026 (N)",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "dose": "81 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "new_this_episode": true,
+        "end_date": "2026-12-15"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Acetaminophen 500 mg tab: 1,000 mg (2 tabs) PO three times daily (8 AM, 2 PM, 8 PM); max 3,000 mg/24 h (N)",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "1,000 mg (2 tablets)",
+        "route": "by mouth",
+        "frequency": "three times daily (scheduled)",
+        "new_this_episode": true,
+        "max_daily_dose": "3,000 mg acetaminophen in 24 hours from all sources"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Oxycodone IR 5 mg tab: 5 mg (1 tab) PO every 6 h PRN severe pain; max 3 tabs/24 h (N)",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "dose": "5 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "every 6 hours as needed for severe pain",
+        "new_this_episode": true,
+        "prn": true,
+        "prn_indication": "Severe knee pain (7 or higher on a 0-10 scale, or pain that keeps her from doing her exercises) not relieved by scheduled acetaminophen",
+        "max_daily_dose": "15 mg (3 tablets) in 24 hours"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Sennosides 8.6 mg/docusate 50 mg tab: 2 tabs PO at bedtime; hold for loose stools (N)",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "dose": "2 tablets",
+        "route": "by mouth",
+        "frequency": "once daily at bedtime (evening medicines)",
+        "new_this_episode": true
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Epinephrine 0.3 mg auto-injector: 0.3 mg IM outer thigh PRN anaphylaxis, call 911; may repeat x1 in 5 min",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "dose": "0.3 mg (1 auto-injector)",
+        "route": "intramuscular, into the outer thigh (through clothing if needed)",
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector",
+        "new_this_episode": false,
+        "prn": true,
+        "prn_indication": "Signs of anaphylaxis after a possible peanut or shellfish exposure: trouble breathing or wheezing, throat tightness or hoarse voice, swelling of lips or tongue, widespread hives with vomiting, or fainting",
+        "max_daily_dose": "2 doses (0.6 mg); more than two doses only under direct medical supervision"
+      }
+    },
+    {
+      "fact_id": "condition.tka_aftercare",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Z47.1 Aftercare following right total knee arthroplasty",
+      "fields": {
+        "name": "Aftercare following right total knee arthroplasty",
+        "icd10": [
+          "Z47.1",
+          "Z96.651"
+        ],
+        "date": "2026-11-10"
+      }
+    },
+    {
+      "fact_id": "history.right_tka",
+      "entity": "history",
+      "page": 1,
+      "quote": "Right total knee arthroplasty (cemented)",
+      "fields": {
+        "procedure": "Right total knee arthroplasty (cemented)",
+        "date": "2026-11-10"
+      }
+    },
+    {
+      "fact_id": "condition.postop_anemia",
+      "entity": "condition",
+      "page": 1,
+      "quote": "D62 Acute postoperative blood loss anemia, mild",
+      "fields": {
+        "name": "Acute postoperative blood loss anemia, mild",
+        "icd10": "D62",
+        "onset": "2026-11-11"
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 1,
+      "quote": "E11.9 Type 2 diabetes mellitus without complications",
+      "fields": {
+        "name": "Type 2 diabetes mellitus without complications",
+        "icd10": "E11.9",
+        "onset": "2016"
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 1,
+      "quote": "I10 Essential (primary) hypertension",
+      "fields": {
+        "name": "Essential (primary) hypertension",
+        "icd10": "I10",
+        "onset": "2012"
+      }
+    },
+    {
+      "fact_id": "condition.oa",
+      "entity": "condition",
+      "page": 1,
+      "quote": "M17.12 Primary osteoarthritis of the left knee and both hands",
+      "fields": {
+        "name": "Primary osteoarthritis of the left knee and both hands",
+        "icd10": [
+          "M17.12",
+          "M19.041",
+          "M19.042"
+        ],
+        "onset": "2018"
+      }
+    },
+    {
+      "fact_id": "func.dme",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Front-wheeled rolling walker; shower chair with back; handheld shower head",
+      "fields": {
+        "items": [
+          "Front-wheeled rolling walker",
+          "Shower chair with back",
+          "Handheld shower head",
+          "Grab bars in the shower and beside the toilet",
+          "Raised toilet seat with arms",
+          "Reacher",
+          "Sock aid",
+          "Long-handled sponge",
+          "Long-handled shoehorn",
+          "Two reusable cold packs",
+          "Home glucose meter",
+          "Automatic upper-arm blood pressure cuff"
+        ]
+      }
+    },
+    {
+      "fact_id": "safety.fall_risk",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Fall precautions: walker within reach at all times; clear walkways; non-skid shoes;",
+      "fields": {
+        "measures": [
+          "Walker within reach at all times",
+          "Clear walkways",
+          "Non-skid shoes",
+          "Night lights"
+        ]
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts (anaphylaxis)",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Anaphylaxis",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish (hives, vomiting)",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin (hives)",
+      "fields": {
+        "allergen": "Penicillin",
+        "reaction": "Hives",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "func.cognition",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Cognitively intact; Mini-Cog 5 of 5",
+      "fields": {
+        "status": "Oriented, cognitively intact",
+        "mini_cog": "5 of 5",
+        "date": "2026-11-13"
+      }
+    },
+    {
+      "fact_id": "history.home_health_episode",
+      "entity": "history",
+      "page": 1,
+      "quote": "Homebound after right total knee arthroplasty: needs a walker and the help of another person to leave home, and leaving home takes considerable and taxing effort",
+      "fields": {
+        "start_of_care": "2026-11-13",
+        "certification_period": "2026-11-13 to 2027-01-11",
+        "orders": "SN 1W9 (weekly skilled nursing visits); PT evaluation 2026-11-13 then PT 3W5 (Monday, Wednesday, Friday through 2026-12-18)",
+        "homebound_status": "Homebound after right total knee arthroplasty: needs a walker and the help of another person to leave home, and leaving home takes considerable and taxing effort",
+        "rehab_potential": "Good for stated goals",
+        "certifying_physician": "Marcus T. Feldhaus, MD"
+      }
+    },
+    {
+      "fact_id": "pt.plan",
+      "entity": "physical_therapy",
+      "page": 1,
+      "quote": "PT 3W5 (Monday, Wednesday, Friday through 12/18/2026)",
+      "fields": {
+        "frequency_code": "PT 3W5",
+        "evaluation_date": "2026-11-13",
+        "visit_days": [
+          "Monday",
+          "Wednesday",
+          "Friday"
+        ],
+        "last_visit": "2026-12-18"
+      }
+    },
+    {
+      "fact_id": "pt.weight_bearing",
+      "entity": "physical_therapy",
+      "page": 1,
+      "quote": "Weight bearing as tolerated (WBAT), right leg",
+      "fields": {
+        "status": "Weight bearing as tolerated (WBAT), right leg",
+        "device": "Rolling walker until PT clears a cane"
+      }
+    },
+    {
+      "fact_id": "pt.precautions",
+      "entity": "physical_therapy",
+      "page": 1,
+      "quote": "Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.",
+      "fields": {
+        "items": [
+          "Do not put a pillow or towel roll under the knee when resting or sleeping; keep the knee straight (the roll is used only during short arc quads, then removed)",
+          "No kneeling on the right knee",
+          "Do not twist or pivot on the right leg; take small steps to turn",
+          "Sit in firm chairs with armrests; avoid low soft couches",
+          "No tub baths, hot tubs or swimming until the surgeon clears the incision"
+        ]
+      }
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Mobility: ambulates with a front-wheeled rolling walker, weight bearing as tolerated on the right leg.",
+      "fields": {
+        "device": "Front-wheeled rolling walker",
+        "weight_bearing": "As tolerated, right leg"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "fingerstick blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper), target 90-150 mg/dL before meals",
+      "fields": {
+        "frequency": "Twice daily",
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "target": "90-150 mg/dL before meals",
+        "notify_physician": "above 300 mg/dL once or above 250 mg/dL on two checks in a row",
+        "low_glucose": "below 70 mg/dL: 15-15 rule and report to SN the same day; 911 if below 54 with confusion"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "home blood pressure once daily at 07:20, seated, left arm, before morning medicines",
+      "fields": {
+        "frequency": "Once daily",
+        "times": [
+          "07:20"
+        ],
+        "notify": "systolic 160 or higher or below 100, or diastolic 100 or higher"
+      }
+    },
+    {
+      "fact_id": "monitor.pain",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "pain score 0-10 each visit, goal 3 or less at rest and 5 or less with exercise",
+      "fields": {
+        "scale": "0-10",
+        "target": "3 or less at rest and 5 or less with exercise",
+        "notify": "7/10 or higher not relieved 1 hour after oxycodone"
+      }
+    },
+    {
+      "fact_id": "monitor.incision",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "temperature 101.0 F or higher or any incision redness, warmth, swelling, drainage or opening",
+      "fields": {
+        "frequency": "Each visit",
+        "fever_threshold": "101.0 F"
+      }
+    },
+    {
+      "fact_id": "safety.hypoglycemia",
+      "entity": "safety",
+      "page": 1,
+      "quote": "hypoglycemia signs and the 15-15 rule (glipizide)",
+      "fields": {
+        "related_med": "Glipizide"
+      }
+    },
+    {
+      "fact_id": "safety.bleeding_aspirin",
+      "entity": "safety",
+      "page": 1,
+      "quote": "bleeding precautions on aspirin 81 mg twice daily through 12/15/2026 - no NSAIDs",
+      "fields": {
+        "aspirin_through": "2026-12-15",
+        "avoid": "NSAIDs"
+      }
+    },
+    {
+      "fact_id": "diet.consistent_carb",
+      "entity": "diet",
+      "page": 1,
+      "quote": "Diet: consistent-carbohydrate diet (diabetic)",
+      "fields": {
+        "name": "Consistent-carbohydrate diet"
+      }
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "entity": "diet",
+      "page": 1,
+      "quote": "sodium no more than 2,000 mg per day",
+      "fields": {
+        "limit_mg_per_day": 2000
+      }
+    },
+    {
+      "fact_id": "diet.peanut_free",
+      "entity": "diet",
+      "page": 1,
+      "quote": "strictly peanut-free (including peanut oil)",
+      "fields": {
+        "name": "Peanut-free diet"
+      }
+    },
+    {
+      "fact_id": "diet.shellfish_free",
+      "entity": "diet",
+      "page": 1,
+      "quote": "strictly shellfish-free (no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops)",
+      "fields": {
+        "name": "Shellfish-free diet",
+        "excludes": [
+          "shrimp",
+          "crab",
+          "lobster",
+          "crawfish",
+          "clams",
+          "mussels",
+          "oysters",
+          "scallops"
+        ]
+      }
+    },
+    {
+      "fact_id": "goal.knee_rom",
+      "entity": "goal",
+      "page": 1,
+      "quote": "Right knee bends to at least 110 degrees and straightens fully (0 degrees) by 12/18/2026",
+      "fields": {
+        "goal": "Right knee bends to at least 110 degrees and straightens fully (0 degrees)",
+        "target_date": "2026-12-18"
+      }
+    },
+    {
+      "fact_id": "goal.ambulation",
+      "entity": "goal",
+      "page": 1,
+      "quote": "Walk 300 feet with the rolling walker without standby help and begin cane training by 12/18/2026",
+      "fields": {
+        "goal": "Walk 300 feet with the rolling walker without standby help and begin cane training",
+        "target_date": "2026-12-18"
+      }
+    },
+    {
+      "fact_id": "goal.stairs",
+      "entity": "goal",
+      "page": 1,
+      "quote": "Go up and down the 3 front steps with the handrail with supervision only by 12/11/2026",
+      "fields": {
+        "goal": "Go up and down the 3 front steps with the handrail with supervision only",
+        "target_date": "2026-12-11"
+      }
+    },
+    {
+      "fact_id": "goal.no_falls",
+      "entity": "goal",
+      "page": 1,
+      "quote": "No falls by 01/11/2027",
+      "fields": {
+        "goal": "No falls",
+        "target_date": "2027-01-11"
+      }
+    },
+    {
+      "fact_id": "goal.incision",
+      "entity": "goal",
+      "page": 1,
+      "quote": "Incision fully healed with no signs of infection by 12/21/2026",
+      "fields": {
+        "goal": "Incision fully healed with no signs of infection",
+        "target_date": "2026-12-21"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Marcus T. Feldhaus, MD",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD",
+        "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+        "address": "5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+        "phone": "781-555-0110",
+        "role": "Certifying physician"
+      }
+    },
+    {
+      "fact_id": "provider.rn_carvalho",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Denise Carvalho, RN, case manager",
+      "fields": {
+        "name": "Denise Carvalho, RN",
+        "organization": "Thistlewood Home Health (Synthetic)",
+        "role": "Home health nurse case manager"
+      }
+    }
+  ],
+  "page_text": [
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nDepartment of Health and Human Services Form Approved\nCenters for Medicare & Medicaid Services OMB No. 0938-0357\nHOME HEALTH CERTIFICATION AND PLAN OF CARE\n1. Patient's HI Claim No. 2. Start Of Care Date 3. Certification Period 4. Medical Record No. 5. Provider No.\nSYN-MBI-00-0482 (synthetic) 11/13/2026 From:11/13/2026 To:01/11/2027 THH-SYN-20417 SYN-HHA-0042 (synthetic)\n6. Patient's Name and Address 7. Provider's Name, Address and Telephone Number\nELLISON, MAYA R. Thistlewood Home Health (Synthetic)\n47 Quillfeather Lane, Arlington, MA 02476 400 Meadowmere Road, Suite 5\nTel 781-555-0119 Woburn, MA 01801\nTel 781-555-0130 Fax 781-555-0134\n8. Date of Birth 03/14/1948 9. Sex M X F 10. Medications: Dose/Frequency/Route (N)ew (C)hanged\n11. ICD-9-CM Principal Diagnosis Date Metformin 500 mg tab: 500 mg (1 tab) PO twice daily with breakfast and supper\nGlipizide 5 mg tab: 2.5 mg (1/2 tab) PO once daily 30 min before breakfast\nZ47.1 Aftercare following right total knee arthroplasty 11/10/2026\nLisinopril 10 mg tab: 10 mg (1 tab) PO once daily in the morning\n12. ICD-9-CM Surgical Procedure Date\nSimvastatin 20 mg tab: 20 mg (1 tab) PO once daily in the evening\nRight total knee arthroplasty (cemented) 11/10/2026 Vitamin D3 25 mcg (1,000 units) tab: 1,000 units (1 tab) PO once daily with breakfast\n13. ICD-9-CM Other Pertinent Diagnoses Date Aspirin 81 mg DR tab: 81 mg (1 tab) PO twice daily with breakfast and supper; last dose PM 12/15/2026 (N)\nAcetaminophen 500 mg tab: 1,000 mg (2 tabs) PO three times daily (8 AM, 2 PM, 8 PM); max 3,000 mg/24 h (N)\nZ96.651 Presence of right artificial knee joint 11/10/2026\nD62 Acute postoperative blood loss anemia, mild 11/11/2026 Oxycodone IR 5 mg tab: 5 mg (1 tab) PO every 6 h PRN severe pain; max 3 tabs/24 h (N)\nE11.9 Type 2 diabetes mellitus without complications 2016 Sennosides 8.6 mg/docusate 50 mg tab: 2 tabs PO at bedtime; hold for loose stools (N)\nI10 Essential (primary) hypertension 2012 Epinephrine 0.3 mg auto-injector: 0.3 mg IM outer thigh PRN anaphylaxis, call 911; may repeat x1 in 5 min\nM17.12 Primary osteoarthritis of the left knee and both hands 2018\nM19.041, M19.042 (hands, right and left) 2018\n14. DME and Supplies Front-wheeled rolling walker; shower chair with back; handheld shower head; grab 15. Safety Measures: Fall precautions: walker within reach at all times; clear walkways; non-skid shoes; night\nbars; raised toilet seat with arms; reacher; sock aid; long-handled sponge; long-handled shoehorn; cold packs; lights. Knee precautions. Bleeding precautions (aspirin). Hypoglycemia precautions. Epinephrine auto-injector at home\nglucose meter and supplies; BP cuff (food anaphylaxis). Emergency plan: 911.\n16. Nutritional Req. Consistent-carb (diabetic); 2,000 mg sodium; peanut-free; shellfish-free 17. Allergies: Peanuts (anaphylaxis); Shellfish (hives, vomiting); Penicillin (hives)\n18.A. Functional Limitations 18.B. Activities Permitted\n1 Amputation 5 Paralysis 9 Legally Blind 1 Complete Bedrest 6 Partial Weight Bearing A Wheelchair\n2 Bowel/Bladder (Incontinence) 6 Endurance A Dyspnea With 2 Bedrest BRP 7 Independent At Home B X Walker\nMinimal Exertion\n3 Contracture 7 X Ambulation B X Other (Specify) 3 X Up As Tolerated 8 Crutches C No Restrictions\n4 Hearing 8 Speech 4 Transfer Bed/Chair 9 Cane D X Other (Specify)\nB - Other: stairs; right knee range of motion 5 X Exercises Prescribed D - Other: WBAT right leg; no kneeling\n19. Mental Status: 1 X Oriented 3 Forgetful 5 Disoriented 7 Agitated Cognitively intact; Mini-Cog 5 of 5\n2 Comatose 4 Depressed 6 Lethargic 8 Other\n20. Prognosis: 1 Poor 2 Guarded 3 Fair 4 X Good 5 Excellent\n21. Orders for Discipline and Treatments (Specify Amount/Frequency/Duration)\nSN 1W9: skilled nursing visit once a week for 9 weeks for vital signs, incision check, medication review and teaching, weekly pill-organizer fill (SN prepares glipizide half tablets), oxycodone count and review of the\nglucose and blood pressure log.\nPT: evaluation 11/13/2026, then PT 3W5 (Monday, Wednesday, Friday through 12/18/2026) for therapeutic exercise and home exercise program, gait training with rolling walker, stair training (3 front steps with\nhandrail) and right knee range of motion.\nWeight bearing as tolerated (WBAT), right leg; use the rolling walker for all walking until the physical therapist clears a cane.\nKnee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.\nMobility: ambulates with a front-wheeled rolling walker, weight bearing as tolerated on the right leg.\nMonitoring: fingerstick blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper), target 90-150 mg/dL before meals; home blood pressure once daily at 07:20, seated, left arm, before morning\nmedicines; pain score 0-10 each visit, goal 3 or less at rest and 5 or less with exercise; incision check each visit.\nSN to notify physician: blood glucose above 300 mg/dL once or above 250 mg/dL on two checks in a row; glucose below 70 mg/dL treated with the 15-15 rule and reported to SN the same day (911 if below 54 with\nconfusion); systolic BP 160 or higher or below 100, or diastolic 100 or higher; temperature 101.0 F or higher or any incision redness, warmth, swelling, drainage or opening; pain 7/10 or higher not relieved 1 hour after\noxycodone; new calf pain or swelling; any bleeding.\nSN to teach: hypoglycemia signs and the 15-15 rule (glipizide); bleeding precautions on aspirin 81 mg twice daily through 12/15/2026 - no NSAIDs; opioid safety (oxycodone at least 6 hours apart, no more than 3 in\n24 hours, locked box); epinephrine auto-injector use for anaphylaxis, then call 911.\nDiet: consistent-carbohydrate diet (diabetic); sodium no more than 2,000 mg per day; strictly peanut-free (including peanut oil); strictly shellfish-free (no shrimp, crab, lobster, crawfish, clams, mussels, oysters or\nscallops).\nHomebound status: Homebound after right total knee arthroplasty: needs a walker and the help of another person to leave home, and leaving home takes considerable and taxing effort.\n22. Goals/Rehabilitation Potential/Discharge Plans\nGoals: (1) Right knee bends to at least 110 degrees and straightens fully (0 degrees) by 12/18/2026. (2) Walk 300 feet with the rolling walker without standby help and begin cane training by 12/18/2026. (3) Go up\nand down the 3 front steps with the handrail with supervision only by 12/11/2026. (4) No falls by 01/11/2027. (5) Incision fully healed with no signs of infection by 12/21/2026.\nRehab potential: Good for stated goals. Discharge plan: Discharge from home health when goals are met; outpatient PT to be decided at the 6-week orthopedic visit on 12/21/2026.\n23. Nurse's Signature and Date of Verbal SOC Where Applicable: 25. Date HHA Received Signed POT\nDenise Carvalho, RN, case manager 11/13/2026 11/13/2026\n24. Physician's Name and Address 26. I certify/recertify that this patient is confined to his/her home and needs\nMarcus T. Feldhaus, MD intermittent skilled nursing care, physical therapy and/or speech therapy or\nWrenfield Orthopedics & Joint Center (Synthetic) continues to need occupational therapy. The patient is under my care, and I have\n5 Wrenfield Way, Suite 210, Burlington, MA 01803 authorized the services on this plan of care and will periodically review the plan.\nTel 781-555-0110 Fax 781-555-0112\n27. Attending Physician's Signature and Date Signed 28. Anyone who misrepresents, falsifies, or conceals essential information\nrequired for payment of Federal funds may be subject to fine, imprisonment,\nor civil penalty under applicable Federal laws.\n11/13/2026\nForm CMS-485 (C-3) (02-94) (Formerly HCFA-485) (Print Aligned)",
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nPrivacy Act Statement\nSections 1812, 1814, 1815, 1816, 1861, and 1862 of the Social Security Act authorize collection of this\ninformation. The primary use of this information is to process and pay Medicare benefits to or on behalf of\neligible individuals. Disclosure of this information may be made to : Peer Review Organizations and Quality\nReview Organizations in connection with their review of claims, or in connection with studies or other review\nactivities, conducted pursuant to Part B of Title XI of the Social Security Act; State Licensing Boards for review\nof unethical practices or nonprofessional conduct; A congressional office from the record of an individual in\nresponse to an inquiry from the congressional office at the request of that individual.\nWhere the individual's identification number is his/her Social Security Number (SSN), collection of this\ninformation is authorized by Executive Order 9397. Furnishing the information on this form, including the SSN,\nis voluntary, but failure to do so may result in disapproval of the request for payment of Medicare benefits.\nPaper Work Burden Statement\nAccording to the Paperwork Reduction Act of 1995, no persons are required to respond to a collection of\ninformation unless it displays a valid OMB control number. The valid OMB control number for this informa-\ntion collection is 0938-0357. The time required to complete this information collection is estimated to aver-\nage 15 minutes per response, including the time to review instructions, search existing data resources,\ngather the data needed, and complete and review the information collection. If you have any comments\nconcerning the accuracy of the time estimate(s) or suggestions for improving this form, please write to:\nCMS, Mailstop N2-14-26, 7500 Security Boulevard, Baltimore, Maryland 21244-1850."
+  ]
+}

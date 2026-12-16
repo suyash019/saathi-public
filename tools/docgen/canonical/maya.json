@@ -1,0 +1,4350 @@
+{
+  "meta": {
+    "synthetic": true,
+    "generated_for": "caregiver app demo",
+    "as_of": "2026-11-27",
+    "banner": "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "timezone": "America/New_York",
+    "schema_version": "1.0",
+    "text_conventions": "ASCII only. Times in arrays are 24-hour HH:MM local time. Ranges use a hyphen (45-60). Every fact object carries a unique fact_id '<entity>.<slug>'.",
+    "entity_prefixes": {
+      "patient": "patient demographics and identifiers",
+      "caregiver": "live-in caregiver and relief caregiver",
+      "agency": "private-duty home care agency and its service terms",
+      "condition": "active diagnoses",
+      "history": "past medical/surgical history and episode events",
+      "allergy": "allergies",
+      "diet": "clinician-directed dietary restrictions and targets",
+      "food": "food likes, dislikes and food-related habits",
+      "med": "medications",
+      "monitor": "monitoring instructions (glucose, BP, pain, incision, bowel, weight)",
+      "pt": "physical therapy plan, precautions and home exercises",
+      "func": "functional status items (Katz, Lawton, Morse, mobility, senses)",
+      "appt": "appointments and visits",
+      "contact": "family, neighbor and emergency contacts",
+      "provider": "clinicians, facilities, pharmacy and agency staff",
+      "goal": "care goals",
+      "safety": "safety precautions and home environment",
+      "routine": "daily routines",
+      "pref": "personal preferences",
+      "task": "household tasks",
+      "care": "recurring care requirements for the caregiver schedule",
+      "advance": "advance directives"
+    },
+    "key_dates": {
+      "surgery_right_tka": "2026-11-10",
+      "hospital_discharge": "2026-11-12",
+      "home_health_start_of_care": "2026-11-13",
+      "home_health_certification_period": "2026-11-13 to 2027-01-11",
+      "agency_intake_call": "2026-11-16",
+      "agency_in_home_assessment": "2026-11-17",
+      "interim_hourly_aide_visits": "2026-11-18 to 2026-11-27",
+      "new_health_care_proxy_signed": "2026-11-11",
+      "two_week_postop_visit_staples_removed": "2026-11-23",
+      "daughter_departs": "2026-11-29",
+      "caregiver_orientation_visit": "2026-11-28",
+      "live_in_caregiver_start": "2026-11-30 07:00",
+      "aspirin_last_dose": "2026-12-15 (evening dose)",
+      "last_home_pt_visit": "2026-12-18",
+      "six_week_ortho_visit": "2026-12-21"
+    },
+    "references_file": "tools/docgen/canonical/REFERENCES.md"
+  },
+  "patient": {
+    "fact_id": "patient.identity",
+    "full_name": "Maya R. Ellison",
+    "legal_name": "Maya Rosalind Ellison",
+    "first_name": "Maya",
+    "middle_initial": "R",
+    "last_name": "Ellison",
+    "preferred_name": "Maya",
+    "dob": "1948-03-14",
+    "dob_display": "03/14/1948",
+    "age": 78,
+    "sex": "Female",
+    "pronouns": "she/her",
+    "language": "English",
+    "interpreter_needed": false,
+    "marital_status": "Widowed",
+    "occupation": "Retired school librarian",
+    "religion": "Unitarian Universalist",
+    "mrn": "SYN-000482",
+    "mrn_issuer": "Wrenfield Regional Medical Center (Synthetic)",
+    "other_identifiers": {
+      "home_health_record_no": "THH-SYN-20417",
+      "agency_client_id": "JLHC-SYN-1127",
+      "pharmacy_patient_id": "CCP-SYN-55810"
+    },
+    "address": {
+      "fact_id": "patient.address",
+      "street": "47 Quillfeather Lane",
+      "city": "Arlington",
+      "state": "MA",
+      "zip": "02476",
+      "county": "Middlesex",
+      "single_line": "47 Quillfeather Lane, Arlington, MA 02476",
+      "home_type": "Two-story Cape-style single-family home that she owns",
+      "cross_street_for_ems": "Between Larkhill Avenue and Tannery Brook Road"
+    },
+    "phone": {
+      "fact_id": "patient.phone",
+      "home": "781-555-0119",
+      "mobile": "781-555-0118",
+      "email": "maya.ellison@example.com"
+    },
+    "living_situation": {
+      "fact_id": "patient.living_situation",
+      "summary": "Lives independently in her own single-family home in Arlington, MA. Before surgery she lived alone and was fully independent. Daughter Leah stayed with her from discharge on 2026-11-12 through 2026-11-29. A live-in caregiver, Jordan Alvarez of Juniper Lane Home Care (Synthetic), starts Monday 2026-11-30 at 07:00.",
+      "lived_alone_before_surgery": true,
+      "household_members_from_2026_11_30": [
+        "Jordan Alvarez (live-in caregiver, Monday 07:00 to Saturday 07:00)",
+        "Weekend relief caregiver (Saturday 07:00 to Monday 07:00)"
+      ],
+      "pets": "None",
+      "sleeping_arrangement": "Maya sleeps in the first-floor bedroom; caregiver uses the second-floor bedroom and bathroom"
+    },
+    "height_weight": {
+      "fact_id": "patient.height_weight",
+      "height": "5 ft 4 in (163 cm)",
+      "height_in": 64,
+      "weight": "168 lb (76.2 kg)",
+      "weight_lb": 168,
+      "weight_kg": 76.2,
+      "weight_date": "2026-11-13",
+      "bmi": 28.8
+    },
+    "payer": {
+      "fact_id": "patient.payer",
+      "primary": "Original Medicare Part A and Part B",
+      "medicare_number": "SYN-MBI-00-0482 (synthetic)",
+      "supplement": "Medigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482",
+      "part_d": "Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821, RxBIN 000000 (synthetic), RxPCN SYNRX, RxGroup SYN482",
+      "home_health_coverage": "Medicare Part A home health benefit (skilled nursing and physical therapy)",
+      "private_duty_care": "Private pay by Maya R. Ellison (not covered by Medicare); daughter Leah M. Park is the authorized billing contact"
+    },
+    "code_status": {
+      "fact_id": "patient.code_status",
+      "value": "Full Code",
+      "detail": "Attempt CPR; intubation and ventilation acceptable; transfer to hospital (MOLST signed 2026-10-27)"
+    },
+    "primary_care_provider_fact_id": "provider.pcp_lindqvist",
+    "preferred_hospital_fact_id": "provider.hospital_wrenfield",
+    "preferred_pharmacy_fact_id": "provider.pharmacy_cobblestone"
+  },
+  "caregiver": {
+    "fact_id": "caregiver.profile",
+    "name": "Jordan Alvarez",
+    "pronouns": "she/her",
+    "email": "jordan.alvarez@example.com",
+    "phone": "781-555-0164",
+    "role": "live-in caregiver",
+    "employer_fact_id": "agency.juniper_lane",
+    "credentials": "Home Health Aide (HHA) certificate; CPR and First Aid certified (current through 2027-08)",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "assigned_date": "2026-11-20",
+    "orientation_visit": "Saturday 2026-11-28, 14:00-15:30 at Maya's home with Leah Park and care manager Monique Bellamy, RN",
+    "client_specific_training": "Completed 2026-11-25 with Monique Bellamy, RN: epinephrine auto-injector use, low blood sugar 15-15 rule, knee replacement precautions, guarding with a walker and on steps",
+    "start_date": "2026-11-30",
+    "start_time": "07:00",
+    "reports_to_fact_id": "provider.care_manager_bellamy",
+    "scope": "Non-medical personal care, homemaking and companionship. Reminds, observes and records; Maya self-administers her medicines from the weekly organizer filled by the home health nurse. Jordan does not fill pill organizers, change doses or perform fingersticks; she may use the epinephrine auto-injector in an emergency per agency policy.",
+    "duty_hours": {
+      "fact_id": "caregiver.duty_hours",
+      "days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "start": "07:00",
+      "end": "21:00",
+      "summary": "On duty 07:00-21:00 Monday through Friday; lives in from Monday 07:00 until Saturday 07:00 (overnight Monday through Friday nights)",
+      "paid_hours_per_day": 12,
+      "note": "14-hour duty span minus the 2-hour unpaid daily break"
+    },
+    "breaks": {
+      "fact_id": "caregiver.break",
+      "daily_break_start": "14:30",
+      "daily_break_end": "16:30",
+      "summary": "Daily 2-hour break 14:30-16:30 while Maya rests (14:30-16:00)",
+      "coverage": "Before leaving, Jordan sets Maya up in the recliner with leg elevated, water, cordless phone, walker within reach and medical alert pendant on. Jordan keeps her mobile phone on and stays within 15 minutes of the house. On appointment days the break moves to start after returning home.",
+      "meals": "Jordan eats meals in the home and remains available during meals (paid time)"
+    },
+    "sleep": {
+      "fact_id": "caregiver.sleep",
+      "start": "22:00",
+      "end": "06:00",
+      "hours": 8,
+      "summary": "Sleep period 22:00-06:00 in the private second-floor bedroom",
+      "night_calls": "Maya can call Jordan at night with the bedside wireless chime (for emergencies or if she needs help to the bathroom). Any interruption is written in the night section of the daily care log and reported to the agency; interrupted sleep time is paid."
+    },
+    "days_off": {
+      "fact_id": "caregiver.days_off",
+      "days": [
+        "Saturday",
+        "Sunday"
+      ],
+      "summary": "Off from Saturday 07:00 to Monday 07:00 (48 consecutive hours each week)",
+      "relief_caregiver_fact_id": "caregiver.weekend_relief"
+    },
+    "weekend_relief": {
+      "fact_id": "caregiver.weekend_relief",
+      "name": "Celia Marchetti",
+      "credentials": "HHA",
+      "phone": "781-555-0165",
+      "email": "celia.marchetti@example.com",
+      "schedule": "Live-in weekend relief, Saturday 07:00 to Monday 07:00, starting Saturday 2026-12-05; follows the same daily schedule (on duty 07:00-21:00, break 14:30-16:30, sleep 22:00-06:00)",
+      "bridge_shift": "One-time overnight shift Sunday 2026-11-29 18:00 to Monday 2026-11-30 07:00 after Leah leaves; hands off to Jordan at 07:00"
+    }
+  },
+  "agency": {
+    "fact_id": "agency.juniper_lane",
+    "name": "Juniper Lane Home Care (Synthetic)",
+    "type": "Private-duty (non-medical) home care agency",
+    "address": "1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+    "phone": "781-555-0160",
+    "after_hours_on_call": "781-555-0161",
+    "fax": "781-555-0163",
+    "email": "juniperlane.office@example.org",
+    "license": "Home care agency license SYN-HCA-0193 (synthetic)",
+    "office_hours": "Monday-Friday 08:30-17:00; on-call line 24 hours a day, 7 days a week",
+    "care_manager_fact_id": "provider.care_manager_bellamy",
+    "client_id": "JLHC-SYN-1127",
+    "interim_service": {
+      "fact_id": "agency.interim_hourly_service",
+      "summary": "Interim hourly personal care visits Monday-Friday 09:00-13:00 from 2026-11-18 to 2026-11-27 (no visit Thursday 2026-11-26, Thanksgiving)",
+      "start": "2026-11-18",
+      "end": "2026-11-27",
+      "schedule": "Monday-Friday 09:00-13:00",
+      "aide_name": "Patrice Dumont, HHA",
+      "aide_phone": "781-555-0166",
+      "purpose": "Help with bathing, dressing, exercise reminders and light housekeeping while Leah worked remotely from Maya's home"
+    },
+    "service_terms": {
+      "fact_id": "agency.service_terms",
+      "agreement_date": "2026-11-17",
+      "signed_by": "Maya R. Ellison (client) and Monique Bellamy, RN (for Juniper Lane Home Care)",
+      "services": "Live-in personal care, companionship, homemaking, meal preparation, medication reminders, exercise assistance, escort and transportation to appointments",
+      "schedule": "Live-in caregiver Monday 07:00 to Saturday 07:00 plus weekend relief live-in Saturday 07:00 to Monday 07:00, starting 2026-11-30; interim hourly visits 2026-11-18 to 2026-11-27",
+      "live_in_start": "2026-11-30",
+      "rate_live_in": "$425.00 per 24-hour live-in day",
+      "rate_hourly": "$38.00 per hour (4-hour minimum) for hourly visits",
+      "holiday_rate": "1.5 times the regular rate on Thanksgiving Day, Christmas Day and New Year's Day",
+      "mileage": "$0.70 per mile when the caregiver drives Maya in the caregiver's own vehicle",
+      "billing": "Invoice emailed every Monday for the prior week; payment due within 15 days; automatic payment from client checking account",
+      "payer": "Private pay (client)",
+      "change_notice": "48 hours' notice to change or cancel scheduled service",
+      "termination_notice": "14 days' written notice by either party",
+      "supervision": "RN care manager supervisory visit within 14 days of live-in start and at least every 60 days; phone check-in weekly"
+    }
+  },
+  "conditions": [
+    {
+      "fact_id": "condition.t2dm",
+      "name": "Type 2 diabetes mellitus without complications",
+      "icd10": "E11.9",
+      "onset": "2016",
+      "status": "Chronic, controlled",
+      "management": "Metformin and glipizide; consistent-carbohydrate diet; fingerstick glucose twice daily",
+      "last_a1c": {
+        "value": "7.2%",
+        "date": "2026-10-27"
+      },
+      "notes": "No known retinopathy (dilated eye exam 2025-12-09), nephropathy or neuropathy (monofilament exam normal 2026-10-27)"
+    },
+    {
+      "fact_id": "condition.htn",
+      "name": "Essential (primary) hypertension",
+      "icd10": "I10",
+      "onset": "2012",
+      "status": "Chronic, controlled",
+      "management": "Lisinopril; sodium-restricted diet (2,000 mg/day); daily home blood pressure"
+    },
+    {
+      "fact_id": "condition.oa",
+      "name": "Primary osteoarthritis of the left knee and both hands",
+      "icd10": [
+        "M17.12",
+        "M19.041",
+        "M19.042"
+      ],
+      "onset": "2018",
+      "status": "Chronic",
+      "management": "Scheduled acetaminophen; activity pacing; kitchen tools with built-up handles",
+      "notes": "Right knee osteoarthritis (M17.11) treated by right total knee arthroplasty on 2026-11-10"
+    },
+    {
+      "fact_id": "condition.tka_aftercare",
+      "name": "Aftercare following right total knee arthroplasty",
+      "icd10": [
+        "Z47.1",
+        "Z96.651"
+      ],
+      "onset": "2026-11-10",
+      "status": "Active - home rehabilitation",
+      "management": "Home health PT 3 times a week and skilled nursing weekly; aspirin VTE prophylaxis through 2026-12-15; home exercise program"
+    },
+    {
+      "fact_id": "condition.postop_anemia",
+      "name": "Acute postoperative blood loss anemia, mild",
+      "icd10": "D62",
+      "onset": "2026-11-11",
+      "status": "Resolving",
+      "management": "No transfusion needed; recheck CBC with fasting labs on 2026-12-03",
+      "values": {
+        "preop_hemoglobin": "12.8 g/dL (2026-10-27)",
+        "postop_hemoglobin": "10.9 g/dL (2026-11-11)"
+      }
+    },
+    {
+      "fact_id": "condition.vitd_insufficiency",
+      "name": "Vitamin D insufficiency (history)",
+      "icd10": "E55.9",
+      "onset": "2020",
+      "status": "Treated with daily supplement",
+      "management": "Vitamin D3 1,000 units daily"
+    }
+  ],
+  "medical_history": [
+    {
+      "fact_id": "history.right_tka",
+      "date": "2026-11-10",
+      "type": "surgery",
+      "procedure": "Right total knee arthroplasty (cemented)",
+      "indication": "End-stage primary osteoarthritis of the right knee",
+      "surgeon_fact_id": "provider.ortho_feldhaus",
+      "facility_fact_id": "provider.hospital_wrenfield",
+      "anesthesia": "Spinal anesthesia with right adductor canal block",
+      "complications": "None",
+      "antibiotic_prophylaxis": "Cefazolin, tolerated without reaction despite penicillin allergy history"
+    },
+    {
+      "fact_id": "history.hospital_course",
+      "type": "hospitalization",
+      "admit_date": "2026-11-10",
+      "discharge_date": "2026-11-12",
+      "length_of_stay_days": 2,
+      "disposition": "Home with home health skilled nursing and physical therapy (Thistlewood Home Health (Synthetic))",
+      "summary": "Uncomplicated course. PT started on the day of surgery; by discharge she walked 100 feet with a rolling walker with contact-guard assistance and climbed 3 steps with a rail. Metformin and glipizide were held in the hospital and glucose was managed with correction-scale insulin (range 142-214 mg/dL); both were resumed at discharge. Aspirin 81 mg twice daily was started on postoperative day 1 for blood clot prevention. Postoperative hemoglobin 10.9 g/dL, no transfusion. Inpatient OT taught lower-body dressing with a reacher and sock aid."
+    },
+    {
+      "fact_id": "history.labs_postop",
+      "date": "2026-11-11",
+      "type": "labs",
+      "results": [
+        {
+          "test": "Hemoglobin",
+          "value": "10.9 g/dL"
+        },
+        {
+          "test": "Creatinine",
+          "value": "0.9 mg/dL"
+        },
+        {
+          "test": "eGFR",
+          "value": "64 mL/min/1.73 m2"
+        },
+        {
+          "test": "Potassium",
+          "value": "4.3 mmol/L"
+        },
+        {
+          "test": "Glucose",
+          "value": "168 mg/dL"
+        }
+      ]
+    },
+    {
+      "fact_id": "history.preop_visit",
+      "date": "2026-10-27",
+      "type": "office visit",
+      "provider_fact_id": "provider.pcp_lindqvist",
+      "summary": "Preoperative evaluation; medically cleared for surgery; MOLST completed",
+      "results": [
+        {
+          "test": "Hemoglobin A1c",
+          "value": "7.2%"
+        },
+        {
+          "test": "Hemoglobin",
+          "value": "12.8 g/dL"
+        },
+        {
+          "test": "eGFR",
+          "value": "66 mL/min/1.73 m2"
+        }
+      ]
+    },
+    {
+      "fact_id": "history.home_health_episode",
+      "type": "home health episode",
+      "agency_fact_id": "provider.home_health_thistlewood",
+      "start_of_care": "2026-11-13",
+      "certification_period": "2026-11-13 to 2027-01-11",
+      "certifying_physician_fact_id": "provider.ortho_feldhaus",
+      "orders": "SN 1W9 (weekly skilled nursing visits); PT evaluation 2026-11-13 then PT 3W5 (Monday, Wednesday, Friday through 2026-12-18)",
+      "homebound_status": "Homebound after right total knee arthroplasty: needs a walker and the help of another person to leave home, and leaving home takes considerable and taxing effort",
+      "rehab_potential": "Good for stated goals",
+      "discharge_plan": "Discharge from home health when goals are met; outpatient PT to be decided at the 6-week orthopedic visit on 2026-12-21"
+    },
+    {
+      "fact_id": "history.postop_2wk_visit",
+      "date": "2026-11-23",
+      "type": "office visit",
+      "provider_fact_id": "provider.ortho_pa_galloway",
+      "summary": "Two-week postoperative visit: incision healing well with no redness or drainage; staples removed and Steri-Strips applied; right knee range of motion 4-90 degrees; continue aspirin through 2026-12-15 and home PT"
+    },
+    {
+      "fact_id": "history.other_surgeries",
+      "type": "surgical history",
+      "items": [
+        "Laparoscopic cholecystectomy (2004)",
+        "Tonsillectomy (childhood)"
+      ]
+    },
+    {
+      "fact_id": "history.immunizations",
+      "type": "immunizations",
+      "items": [
+        "Influenza vaccine 2026-10-02",
+        "COVID-19 vaccine 2026-10-02",
+        "Pneumococcal conjugate vaccine (PCV20) 2023-04-18",
+        "Recombinant zoster vaccine, 2 doses (2022)",
+        "Tdap 2019-06-11"
+      ]
+    },
+    {
+      "fact_id": "history.falls",
+      "type": "falls history",
+      "summary": "No falls in the past 12 months (reported 2026-11-17)"
+    },
+    {
+      "fact_id": "history.social",
+      "type": "social history",
+      "marital": "Widowed; husband Robert Ellison died in 2022",
+      "occupation": "Retired school librarian",
+      "tobacco": "Never smoker",
+      "alcohol": "Before surgery, a glass of wine with dinner about twice a week; none while taking oxycodone",
+      "driving": "Not driving during recovery; surgeon to clear at the 6-week visit"
+    }
+  ],
+  "allergies": [
+    {
+      "fact_id": "allergy.peanut",
+      "allergen": "Peanuts",
+      "type": "food",
+      "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+      "severity": "Severe",
+      "verification": "Confirmed by allergist (skin testing, 1994)",
+      "summary_line": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "action_plan": "Strict avoidance, including peanut oil. For signs of anaphylaxis give epinephrine 0.3 mg auto-injector into the outer thigh and call 911.",
+      "emergency_med_fact_id": "med.epinephrine"
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "allergen": "Shellfish",
+      "type": "food",
+      "reaction": "Hives and vomiting (2009)",
+      "severity": "Moderate",
+      "scope": "Shrimp, crab, lobster and other crustaceans; she also avoids clams, mussels, oysters and scallops on her allergist's advice",
+      "summary_line": "Shellfish - hives and vomiting - moderate",
+      "action_plan": "Strict avoidance. Epinephrine auto-injector and 911 for any signs of anaphylaxis.",
+      "emergency_med_fact_id": "med.epinephrine"
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "allergen": "Penicillin",
+      "type": "medication",
+      "reaction": "Hives (generalized itchy rash) in the 1970s",
+      "severity": "Moderate",
+      "summary_line": "Penicillin - hives - moderate",
+      "notes": "Received cefazolin for surgery on 2026-11-10 without reaction"
+    }
+  ],
+  "dietary_restrictions": [
+    {
+      "fact_id": "diet.consistent_carb",
+      "name": "Consistent-carbohydrate diet",
+      "ordered_by_fact_id": "provider.pcp_lindqvist",
+      "planned_by_fact_id": "provider.dietitian_molloy",
+      "meal_carb_g_min": 45,
+      "meal_carb_g_max": 60,
+      "snack_carb_g_min": 15,
+      "snack_carb_g_max": 20,
+      "meals_per_day": 3,
+      "snacks_per_day": 2,
+      "meal_times": {
+        "breakfast": "08:00",
+        "lunch": "12:30",
+        "supper": "18:00"
+      },
+      "snack_times": {
+        "afternoon": "16:30",
+        "evening": "20:00"
+      },
+      "summary_line": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.",
+      "details": "Spread carbohydrate evenly through the day and keep meal times consistent. Do not skip meals, especially breakfast after the glipizide dose. Choose whole grains, beans, vegetables and whole fruit; limit sweets and sweetened drinks."
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "name": "Sodium-restricted diet",
+      "ordered_by_fact_id": "provider.pcp_lindqvist",
+      "limit_mg_per_day": 2000,
+      "summary_line": "Sodium: no more than 2,000 mg per day.",
+      "details": "No salt shaker at the table and only a pinch in cooking. Read labels: choose foods with less than 600 mg sodium per serving for a main dish and less than 300 mg for a side. Limit deli meats, canned soups, frozen dinners, pickles, soy sauce and restaurant food."
+    },
+    {
+      "fact_id": "diet.no_potassium_salt_substitutes",
+      "name": "No potassium-containing salt substitutes",
+      "related_med_fact_id": "med.lisinopril",
+      "summary_line": "Do not use salt substitutes or lite salt that contain potassium chloride (lisinopril can raise potassium).",
+      "details": "Use salt-free herb and spice blends whose ingredient list does not include potassium chloride."
+    },
+    {
+      "fact_id": "diet.no_grapefruit_juice",
+      "name": "No grapefruit juice",
+      "related_med_fact_id": "med.simvastatin",
+      "summary_line": "Avoid grapefruit juice (interacts with simvastatin)."
+    },
+    {
+      "fact_id": "diet.peanut_free",
+      "name": "Peanut-free diet",
+      "related_allergy_fact_id": "allergy.peanut",
+      "summary_line": "Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.",
+      "details": "Also avoid mixed nuts, trail mix, granola and baked goods unless the label is checked, and satay or Thai-style peanut sauces. Do not buy foods labeled 'may contain peanuts' or 'made in a facility that processes peanuts'. Read the label every time, even for familiar products. No peanut products are kept in the house."
+    },
+    {
+      "fact_id": "diet.shellfish_free",
+      "name": "Shellfish-free diet",
+      "related_allergy_fact_id": "allergy.shellfish",
+      "summary_line": "Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.",
+      "details": "Avoid seafood stocks, chowders, paella and dishes cooked with shellfish. Crustacean shellfish must be named on U.S. food labels, but clams, mussels, oysters and scallops do not have to be, so check ingredient lists."
+    },
+    {
+      "fact_id": "diet.allergen_cross_contact",
+      "name": "Allergen cross-contact precautions",
+      "summary_line": "Prevent cross-contact: wash hands with soap and water and use clean utensils, boards and pans before preparing Maya's food.",
+      "details": "Hand sanitizer gel does not remove food proteins. Wash cutting boards, pans and utensils in hot soapy water after any contact with peanuts or shellfish. Never fry Maya's food in oil used for shellfish. Caregivers and visitors do not bring or eat peanut or shellfish foods in the home. Before ordering takeout, ask about peanut ingredients, shared fryers and shellfish."
+    },
+    {
+      "fact_id": "diet.fluids",
+      "name": "Fluid guidance",
+      "target_cups_min": 6,
+      "target_cups_max": 8,
+      "target_oz_min": 48,
+      "target_oz_max": 64,
+      "summary_line": "Fluids: 6-8 cups (48-64 oz) a day unless the nurse or doctor says otherwise; mostly water.",
+      "details": "Offer a glass of water with each meal, with medicines and with each exercise session. No fluid restriction. Save juice for treating low blood sugar. One cup of regular coffee at breakfast; decaf or herbal tea after that."
+    },
+    {
+      "fact_id": "diet.protein",
+      "name": "Protein for healing",
+      "target_g_per_day": "75-90",
+      "summary_line": "Protein: about 75-90 grams a day - include a protein food at every meal and snack.",
+      "details": "Good choices: eggs, plain Greek yogurt, cheese, chicken, turkey, fish, beans, lentils and tofu."
+    },
+    {
+      "fact_id": "diet.fiber",
+      "name": "Fiber for regular bowels",
+      "target_g_per_day": "21-25",
+      "summary_line": "Fiber: at least 21-25 grams a day, with fluids, to prevent constipation from oxycodone.",
+      "details": "Whole grains, beans and lentils, vegetables, and fruit with the skin on."
+    },
+    {
+      "fact_id": "diet.alcohol",
+      "name": "No alcohol while on oxycodone",
+      "summary_line": "No alcohol while taking oxycodone; ask Dr. Lindqvist before resuming wine."
+    },
+    {
+      "fact_id": "diet.texture",
+      "name": "Regular texture, thin liquids",
+      "summary_line": "Regular texture with thin liquids; no chewing or swallowing problems."
+    },
+    {
+      "fact_id": "diet.sample_menu",
+      "name": "Sample one-day menu (dietitian)",
+      "approximate": true,
+      "meals": [
+        {
+          "meal": "Breakfast 08:00",
+          "items": "1 cup cooked oatmeal with 1/2 cup blueberries and cinnamon; 1 slice whole-grain toast with 1 tsp butter; 1 scrambled egg; coffee with 2 oz 2% milk",
+          "carb_g": 53,
+          "sodium_mg": 255
+        },
+        {
+          "meal": "Lunch 12:30",
+          "items": "1 1/2 cups homemade low-sodium lentil and vegetable soup; 1 small whole-wheat roll; side salad with olive oil and vinegar",
+          "carb_g": 48,
+          "sodium_mg": 500
+        },
+        {
+          "meal": "Afternoon snack 16:30",
+          "items": "1 small apple with 1 oz sharp cheddar",
+          "carb_g": 15,
+          "sodium_mg": 180
+        },
+        {
+          "meal": "Supper 18:00",
+          "items": "3 oz roast chicken with rosemary; 2/3 cup brown rice; 1 cup green beans with olive oil and garlic; 1/2 cup sauteed zucchini; 1 small square dark chocolate",
+          "carb_g": 47,
+          "sodium_mg": 200
+        },
+        {
+          "meal": "Evening snack 20:00",
+          "items": "3/4 cup plain Greek yogurt with 1/2 cup blueberries; chamomile tea",
+          "carb_g": 17,
+          "sodium_mg": 60
+        }
+      ],
+      "day_totals": "About 180 g carbohydrate, about 1,200 mg sodium, about 88 g protein, about 30 g fiber"
+    }
+  ],
+  "food_preferences": [
+    {
+      "fact_id": "food.oatmeal",
+      "preference": "like",
+      "item": "Oatmeal with blueberries and cinnamon",
+      "notes": "Her usual breakfast"
+    },
+    {
+      "fact_id": "food.eggs",
+      "preference": "like",
+      "item": "Soft scrambled eggs",
+      "notes": "Breakfast, with whole-grain toast"
+    },
+    {
+      "fact_id": "food.greek_yogurt",
+      "preference": "like",
+      "item": "Plain Greek yogurt with berries",
+      "notes": "Evening snack"
+    },
+    {
+      "fact_id": "food.roast_chicken",
+      "preference": "like",
+      "item": "Roast chicken with rosemary",
+      "notes": "Uses rosemary from her windowsill herb pot"
+    },
+    {
+      "fact_id": "food.lentil_soup",
+      "preference": "like",
+      "item": "Homemade lentil and vegetable soup",
+      "notes": "Her own recipe, made without added salt"
+    },
+    {
+      "fact_id": "food.garden_vegetables",
+      "preference": "like",
+      "item": "Green beans, zucchini and tomatoes",
+      "notes": "Prefers fresh or frozen"
+    },
+    {
+      "fact_id": "food.apple_cheddar",
+      "preference": "like",
+      "item": "Apple slices with sharp cheddar",
+      "notes": "Afternoon snack"
+    },
+    {
+      "fact_id": "food.chamomile_tea",
+      "preference": "like",
+      "item": "Chamomile tea",
+      "notes": "In the evening"
+    },
+    {
+      "fact_id": "food.coffee",
+      "preference": "like",
+      "item": "One cup of regular coffee with 2% milk at breakfast",
+      "notes": "Decaf after that"
+    },
+    {
+      "fact_id": "food.dark_chocolate",
+      "preference": "like",
+      "item": "One small square of dark chocolate after supper",
+      "notes": "Counted in supper carbohydrate"
+    },
+    {
+      "fact_id": "food.dislike_liver",
+      "preference": "dislike",
+      "item": "Liver"
+    },
+    {
+      "fact_id": "food.dislike_okra",
+      "preference": "dislike",
+      "item": "Okra"
+    },
+    {
+      "fact_id": "food.dislike_spicy",
+      "preference": "dislike",
+      "item": "Very spicy food"
+    },
+    {
+      "fact_id": "food.dislike_lamb",
+      "preference": "dislike",
+      "item": "Lamb"
+    },
+    {
+      "fact_id": "food.dislike_canned_vegetables",
+      "preference": "dislike",
+      "item": "Canned vegetables",
+      "notes": "Finds them mushy and salty"
+    },
+    {
+      "fact_id": "food.dislike_diet_soda",
+      "preference": "dislike",
+      "item": "Diet soda"
+    },
+    {
+      "fact_id": "food.cooking_participation",
+      "preference": "habit",
+      "item": "Helps cook while seated",
+      "notes": "Likes to wash and chop vegetables and season food sitting at the kitchen table; family recipe box is in the drawer left of the stove"
+    }
+  ],
+  "medications": [
+    {
+      "fact_id": "med.metformin",
+      "name": "Metformin 500 mg tablet",
+      "generic_name": "metformin hydrochloride",
+      "brand_name": null,
+      "strength": "500 mg",
+      "dose": "500 mg (1 tablet)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "twice daily with breakfast and supper",
+      "times": [
+        "08:00",
+        "18:00"
+      ],
+      "meal_anchor": "with breakfast and with supper",
+      "purpose": "Type 2 diabetes (blood sugar control)",
+      "prescriber_fact_id": "provider.pcp_lindqvist",
+      "start_date": "2016-05-10",
+      "end_date": null,
+      "rx_number": "RX 7104882",
+      "last_fill_date": "2026-11-02",
+      "quantity_dispensed": "180 tablets",
+      "days_supply": 90,
+      "refills_remaining": 2,
+      "next_refill_request_by": "2027-01-24",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "Take with food (with breakfast and with supper).",
+      "special_instructions": "On the fasting lab day, Thursday 2026-12-03, do not take before the blood draw; bring it and take it with breakfast right after the draw (Dr. Lindqvist's instructions). Call the PCP if she cannot eat or drink, is vomiting, or is scheduled for a scan with contrast dye.",
+      "auxiliary_labels": [
+        "TAKE WITH FOOD"
+      ],
+      "status_at_discharge": "resumed (held in hospital)",
+      "sig": "Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper."
+    },
+    {
+      "fact_id": "med.glipizide",
+      "name": "Glipizide 5 mg tablet",
+      "generic_name": "glipizide",
+      "brand_name": null,
+      "strength": "5 mg (scored tablet)",
+      "dose": "2.5 mg (1/2 tablet)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "once daily, 30 minutes before breakfast",
+      "times": [
+        "07:30"
+      ],
+      "meal_anchor": "30 minutes before breakfast",
+      "purpose": "Type 2 diabetes (blood sugar control)",
+      "prescriber_fact_id": "provider.pcp_lindqvist",
+      "start_date": "2021-09-14",
+      "end_date": null,
+      "rx_number": "RX 7104883",
+      "last_fill_date": "2026-11-02",
+      "quantity_dispensed": "45 tablets",
+      "days_supply": 90,
+      "refills_remaining": 2,
+      "next_refill_request_by": "2027-01-24",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "Take 30 minutes before breakfast and eat breakfast within 30 minutes. If breakfast will be skipped, skip this dose and call the PCP office.",
+      "special_instructions": "Can cause low blood sugar. Know the signs (shaky, sweaty, confused, fast heartbeat, very hungry) and follow the 15-15 rule if glucose is below 70 mg/dL. On the fasting lab day, Thursday 2026-12-03, do not take before the blood draw; bring it and take it with breakfast right after the draw (Dr. Lindqvist's instructions). Half tablets are prepared by the home health nurse when filling the weekly organizer.",
+      "auxiliary_labels": [
+        "TAKE 30 MINUTES BEFORE A MEAL",
+        "MAY CAUSE LOW BLOOD SUGAR"
+      ],
+      "status_at_discharge": "resumed (held in hospital)",
+      "sig": "Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast."
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "name": "Lisinopril 10 mg tablet",
+      "generic_name": "lisinopril",
+      "brand_name": null,
+      "strength": "10 mg",
+      "dose": "10 mg (1 tablet)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "once daily in the morning",
+      "times": [
+        "08:00"
+      ],
+      "meal_anchor": null,
+      "purpose": "High blood pressure",
+      "prescriber_fact_id": "provider.pcp_lindqvist",
+      "start_date": "2012-06-20",
+      "end_date": null,
+      "rx_number": "RX 7104884",
+      "last_fill_date": "2026-11-02",
+      "quantity_dispensed": "90 tablets",
+      "days_supply": 90,
+      "refills_remaining": 2,
+      "next_refill_request_by": "2027-01-24",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "May be taken with or without food. Do not use salt substitutes that contain potassium.",
+      "special_instructions": "Blood pressure is checked at 07:20 before this dose. Call the nurse or PCP the same day if the top number is below 100 or she is dizzy or lightheaded when standing; have her rise slowly. Call 911 for swelling of the face, lips, tongue or throat or trouble breathing.",
+      "auxiliary_labels": [
+        "DO NOT USE SALT SUBSTITUTES CONTAINING POTASSIUM WITHOUT ASKING YOUR DOCTOR"
+      ],
+      "status_at_discharge": "continued",
+      "sig": "Take 1 tablet (10 mg) by mouth once daily in the morning."
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "name": "Simvastatin 20 mg tablet",
+      "generic_name": "simvastatin",
+      "brand_name": null,
+      "strength": "20 mg",
+      "dose": "20 mg (1 tablet)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "once daily in the evening",
+      "times": [
+        "20:00"
+      ],
+      "meal_anchor": null,
+      "purpose": "Cholesterol - heart attack and stroke prevention (diabetes)",
+      "prescriber_fact_id": "provider.pcp_lindqvist",
+      "start_date": "2017-03-08",
+      "end_date": null,
+      "rx_number": "RX 7104885",
+      "last_fill_date": "2026-11-02",
+      "quantity_dispensed": "90 tablets",
+      "days_supply": 90,
+      "refills_remaining": 2,
+      "next_refill_request_by": "2027-01-24",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "Avoid grapefruit juice.",
+      "special_instructions": "Report unexplained muscle pain, tenderness or weakness, or dark tea-colored urine, to the PCP.",
+      "auxiliary_labels": [
+        "AVOID GRAPEFRUIT JUICE"
+      ],
+      "status_at_discharge": "continued",
+      "sig": "Take 1 tablet (20 mg) by mouth once daily in the evening."
+    },
+    {
+      "fact_id": "med.aspirin",
+      "name": "Aspirin 81 mg delayed-release tablet",
+      "generic_name": "aspirin (enteric-coated)",
+      "brand_name": null,
+      "strength": "81 mg",
+      "dose": "81 mg (1 tablet)",
+      "form": "delayed-release (enteric-coated) tablet",
+      "route": "by mouth",
+      "frequency": "twice daily with breakfast and supper",
+      "times": [
+        "08:00",
+        "18:00"
+      ],
+      "meal_anchor": "with breakfast and with supper",
+      "purpose": "Prevent blood clots after knee replacement (VTE prophylaxis)",
+      "prescriber_fact_id": "provider.ortho_feldhaus",
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-15",
+      "course": "35 days after surgery; last dose is the evening dose on Tuesday 2026-12-15",
+      "rx_number": "RX 7106120",
+      "last_fill_date": "2026-11-12",
+      "quantity_dispensed": "70 tablets",
+      "days_supply": 35,
+      "refills_remaining": 0,
+      "next_refill_request_by": null,
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "Take with food. Swallow whole; do not crush or chew.",
+      "special_instructions": "Stop after the evening dose on 12/15/2026. Do not take ibuprofen, naproxen or other NSAIDs unless the surgeon approves. Watch for bleeding (nosebleeds, bleeding gums, blood in urine, black or bloody stools, unusual bruising) and call the surgeon's office. Do not stop early without talking to the surgeon.",
+      "auxiliary_labels": [
+        "TAKE WITH FOOD",
+        "DO NOT CRUSH OR CHEW"
+      ],
+      "status_at_discharge": "new",
+      "sig": "Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026."
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "name": "Acetaminophen 500 mg tablet",
+      "generic_name": "acetaminophen",
+      "brand_name": null,
+      "strength": "500 mg",
+      "dose": "1,000 mg (2 tablets)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "three times daily (scheduled)",
+      "times": [
+        "08:00",
+        "14:00",
+        "20:00"
+      ],
+      "meal_anchor": null,
+      "purpose": "Knee pain after surgery and osteoarthritis pain (scheduled)",
+      "prescriber_fact_id": "provider.ortho_feldhaus",
+      "start_date": "2026-11-12",
+      "end_date": null,
+      "planned_review": "Continue on schedule until the 6-week orthopedic visit on 2026-12-21, then as directed",
+      "rx_number": "RX 7106121",
+      "last_fill_date": "2026-11-12",
+      "quantity_dispensed": "180 tablets",
+      "days_supply": 30,
+      "refills_remaining": 1,
+      "next_refill_request_by": "2026-12-03",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": "3,000 mg acetaminophen in 24 hours from all sources",
+      "food_instructions": "May be taken with or without food.",
+      "special_instructions": "Do not take any other product that contains acetaminophen (check labels for acetaminophen or APAP, such as cold and flu or 'PM' sleep products). Do not exceed 3,000 mg in 24 hours.",
+      "auxiliary_labels": [
+        "DO NOT TAKE WITH OTHER PRODUCTS CONTAINING ACETAMINOPHEN"
+      ],
+      "status_at_discharge": "new",
+      "sig": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours."
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "name": "Oxycodone 5 mg tablet",
+      "generic_name": "oxycodone hydrochloride (immediate release)",
+      "brand_name": null,
+      "strength": "5 mg",
+      "dose": "5 mg (1 tablet)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "every 6 hours as needed for severe pain",
+      "times": [],
+      "meal_anchor": null,
+      "purpose": "Severe breakthrough knee pain not relieved by acetaminophen",
+      "prescriber_fact_id": "provider.ortho_feldhaus",
+      "start_date": "2026-11-12",
+      "end_date": null,
+      "controlled_substance_schedule": "C-II",
+      "rx_number": "RX 7106122",
+      "last_fill_date": "2026-11-12",
+      "quantity_dispensed": "20 tablets",
+      "days_supply": 7,
+      "refills_remaining": 0,
+      "next_refill_request_by": null,
+      "on_hand": {
+        "count": 8,
+        "as_of": "2026-11-27",
+        "last_nurse_count": "9 tablets on 2026-11-24 (Denise Carvalho, RN)"
+      },
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": true,
+      "prn_indication": "Severe knee pain (7 or higher on a 0-10 scale, or pain that keeps her from doing her exercises) not relieved by scheduled acetaminophen",
+      "prn_min_interval_hours": 6,
+      "prn_max_doses_per_day": 3,
+      "max_daily_dose": "15 mg (3 tablets) in 24 hours",
+      "food_instructions": "May be taken with food if it upsets her stomach.",
+      "special_instructions": "Schedule II: no refills; a new prescription from the surgeon's office is required. Kept in the locked medication box; the nurse counts tablets weekly. May be taken 30-45 minutes before an exercise session if needed. Causes drowsiness and constipation: no alcohol, no sleep aids, no driving. Call 911 if she is very hard to wake or her breathing is slow or shallow. Goal is to need none by the 6-week visit. Dispose of leftover tablets at the pharmacy take-back kiosk.",
+      "auxiliary_labels": [
+        "MAY CAUSE DROWSINESS",
+        "ALCOHOL MAY INTENSIFY THIS EFFECT",
+        "CAUTION: FEDERAL LAW PROHIBITS THE TRANSFER OF THIS DRUG TO ANY PERSON OTHER THAN THE PATIENT FOR WHOM IT WAS PRESCRIBED"
+      ],
+      "status_at_discharge": "new",
+      "sig": "Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours."
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+      "generic_name": "sennosides and docusate sodium",
+      "brand_name": null,
+      "strength": "8.6 mg sennosides / 50 mg docusate sodium",
+      "dose": "2 tablets",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "once daily at bedtime (evening medicines)",
+      "times": [
+        "20:00"
+      ],
+      "meal_anchor": null,
+      "purpose": "Prevent constipation while taking oxycodone (bowel regimen)",
+      "prescriber_fact_id": "provider.ortho_feldhaus",
+      "start_date": "2026-11-12",
+      "end_date": null,
+      "planned_review": "Stop when she no longer takes oxycodone and bowels are regular",
+      "rx_number": "RX 7106123",
+      "last_fill_date": "2026-11-12",
+      "quantity_dispensed": "60 tablets",
+      "days_supply": 30,
+      "refills_remaining": 0,
+      "next_refill_request_by": "2026-12-03",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "Take with a full glass of water.",
+      "special_instructions": "Hold (skip) the dose if stools are loose or watery. Call the home health nurse if there is no bowel movement in 3 days.",
+      "auxiliary_labels": [],
+      "status_at_discharge": "new",
+      "sig": "Take 2 tablets by mouth at bedtime. Hold for loose stools."
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+      "generic_name": "cholecalciferol",
+      "brand_name": null,
+      "strength": "25 mcg (1,000 units)",
+      "dose": "1,000 units (1 tablet)",
+      "form": "tablet",
+      "route": "by mouth",
+      "frequency": "once daily with breakfast",
+      "times": [
+        "08:00"
+      ],
+      "meal_anchor": "with breakfast",
+      "purpose": "Vitamin D supplement (bone health; history of low vitamin D)",
+      "prescriber_fact_id": "provider.pcp_lindqvist",
+      "start_date": "2020-02-11",
+      "end_date": null,
+      "rx_number": null,
+      "otc": true,
+      "last_fill_date": "2026-10-20",
+      "quantity_dispensed": "100 tablets (over-the-counter bottle)",
+      "days_supply": 100,
+      "refills_remaining": null,
+      "next_refill_request_by": "2027-01-21",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": false,
+      "prn_indication": null,
+      "prn_min_interval_hours": null,
+      "prn_max_doses_per_day": null,
+      "max_daily_dose": null,
+      "food_instructions": "Take with a meal.",
+      "special_instructions": "Over-the-counter supplement recommended by Dr. Lindqvist; purchased at Cobblestone Community Pharmacy (Synthetic).",
+      "auxiliary_labels": [],
+      "status_at_discharge": "continued",
+      "sig": "Take 1 tablet (1,000 units) by mouth once daily with breakfast."
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "name": "Epinephrine 0.3 mg auto-injector",
+      "generic_name": "epinephrine injection, USP auto-injector",
+      "brand_name": null,
+      "strength": "0.3 mg/0.3 mL",
+      "dose": "0.3 mg (1 auto-injector)",
+      "form": "auto-injector",
+      "route": "intramuscular, into the outer thigh (through clothing if needed)",
+      "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector",
+      "times": [],
+      "meal_anchor": null,
+      "purpose": "Emergency treatment of a severe allergic reaction (anaphylaxis) to peanuts or shellfish",
+      "prescriber_fact_id": "provider.pcp_lindqvist",
+      "start_date": "2019-05-02",
+      "end_date": null,
+      "rx_number": "RX 7098817",
+      "last_fill_date": "2026-08-14",
+      "device_expiration": "2027-08",
+      "quantity_dispensed": "2 auto-injectors (1 twin pack)",
+      "days_supply": 365,
+      "refills_remaining": 1,
+      "next_refill_request_by": "2027-07-15",
+      "pharmacy_fact_id": "provider.pharmacy_cobblestone",
+      "prn": true,
+      "prn_indication": "Signs of anaphylaxis after a possible peanut or shellfish exposure: trouble breathing or wheezing, throat tightness or hoarse voice, swelling of lips or tongue, widespread hives with vomiting, or fainting",
+      "prn_min_interval_hours": null,
+      "prn_repeat_rule": "If symptoms do not improve or get worse, a second dose with a new auto-injector may be given starting 5 minutes after the first",
+      "prn_max_doses_per_day": 2,
+      "max_daily_dose": "2 doses (0.6 mg); more than two doses only under direct medical supervision",
+      "food_instructions": null,
+      "special_instructions": "Call 911 right after using it. Have her lie down with legs raised (or sit up if breathing is hard). Storage: red zippered pouch on the kitchen counter next to the refrigerator, at room temperature; never refrigerate. The pouch goes with Maya to every appointment and outing. Device expires 2027-08.",
+      "auxiliary_labels": [
+        "FOR EMERGENCY USE",
+        "STORE AT ROOM TEMPERATURE"
+      ],
+      "status_at_discharge": "continued",
+      "sig": "Inject 0.3 mg into the outer thigh for a severe allergic reaction (anaphylaxis), then call 911. May repeat once in 5 minutes with the second auto-injector if symptoms do not improve."
+    }
+  ],
+  "monitoring": [
+    {
+      "fact_id": "monitor.blood_glucose",
+      "type": "Fingerstick blood glucose",
+      "ordered_by_fact_id": "provider.pcp_lindqvist",
+      "performed_by": "Maya does her own fingerstick with her home meter; the caregiver reminds her, watches the result and writes it in the log",
+      "frequency": "Twice daily",
+      "times": [
+        "07:15",
+        "17:45"
+      ],
+      "timing": "Before breakfast (fasting, before glipizide) and before supper",
+      "extra_checks": "Any time she has symptoms of low blood sugar, and before leaving for the fasting lab on 2026-12-03",
+      "target": "90-150 mg/dL before meals",
+      "summary_line": "Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.",
+      "report_thresholds": [
+        {
+          "condition": "Below 70 mg/dL",
+          "action": "Treat with the 15-15 rule: 4 oz juice or 4 glucose tablets, recheck in 15 minutes, repeat if still below 70; when above 70, give a snack if the next meal is more than 1 hour away. Call the home health nurse the same day."
+        },
+        {
+          "condition": "Below 54 mg/dL, or she is confused, very drowsy or cannot swallow safely",
+          "action": "Call 911. Give nothing by mouth if she cannot swallow safely."
+        },
+        {
+          "condition": "Above 300 mg/dL once, or above 250 mg/dL on two checks in a row",
+          "action": "Call the PCP office the same day (after hours: on-call line 781-555-0122)."
+        }
+      ],
+      "log": "Glucose and blood pressure log on the clipboard in the kitchen; bring it to every appointment",
+      "equipment": "Home glucose meter, test strips and lancets in the kitchen drawer left of the sink; sharps container under the sink",
+      "recent_readings": [
+        {
+          "date": "2026-11-23",
+          "time": "07:15",
+          "value_mg_dl": 126
+        },
+        {
+          "date": "2026-11-23",
+          "time": "17:45",
+          "value_mg_dl": 148
+        },
+        {
+          "date": "2026-11-24",
+          "time": "07:15",
+          "value_mg_dl": 118
+        },
+        {
+          "date": "2026-11-24",
+          "time": "17:45",
+          "value_mg_dl": 162
+        },
+        {
+          "date": "2026-11-25",
+          "time": "07:15",
+          "value_mg_dl": 131
+        },
+        {
+          "date": "2026-11-25",
+          "time": "17:45",
+          "value_mg_dl": 139
+        },
+        {
+          "date": "2026-11-26",
+          "time": "07:15",
+          "value_mg_dl": 124
+        },
+        {
+          "date": "2026-11-26",
+          "time": "17:45",
+          "value_mg_dl": 176
+        },
+        {
+          "date": "2026-11-27",
+          "time": "07:15",
+          "value_mg_dl": 121
+        }
+      ]
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "type": "Home blood pressure",
+      "ordered_by_fact_id": "provider.pcp_lindqvist",
+      "frequency": "Once daily",
+      "times": [
+        "07:20"
+      ],
+      "method": "Automatic upper-arm cuff on the left arm; seated with back supported and feet flat, after 5 minutes of quiet rest, before morning medicines and coffee",
+      "target": "Average below 130/80 mmHg",
+      "summary_line": "Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.",
+      "report_thresholds": [
+        {
+          "condition": "Top number 160 or higher, or bottom number 100 or higher, on a recheck after 5 minutes",
+          "action": "Call the home health nurse or PCP office the same day."
+        },
+        {
+          "condition": "Top number below 100, or dizziness or lightheadedness when standing",
+          "action": "Have her sit or lie down, recheck, and call the nurse or PCP the same day."
+        },
+        {
+          "condition": "Top number 180 or higher or bottom number 110 or higher with chest pain, shortness of breath, severe headache, weakness, confusion or trouble speaking",
+          "action": "Call 911."
+        }
+      ],
+      "recent_readings": [
+        {
+          "date": "2026-11-23",
+          "time": "07:20",
+          "bp": "134/78",
+          "pulse": 72
+        },
+        {
+          "date": "2026-11-24",
+          "time": "07:20",
+          "bp": "138/80",
+          "pulse": 74
+        },
+        {
+          "date": "2026-11-25",
+          "time": "07:20",
+          "bp": "128/76",
+          "pulse": 70
+        },
+        {
+          "date": "2026-11-26",
+          "time": "07:20",
+          "bp": "132/78",
+          "pulse": 72
+        },
+        {
+          "date": "2026-11-27",
+          "time": "07:20",
+          "bp": "130/74",
+          "pulse": 71
+        }
+      ]
+    },
+    {
+      "fact_id": "monitor.pain",
+      "type": "Pain score (0-10)",
+      "frequency": "Before and 30 minutes after each exercise session, at bedtime, and whenever she reports pain",
+      "target": "3 or less at rest and 5 or less with exercise",
+      "summary_line": "Ask pain score 0-10 before and after each exercise session and at bedtime; goal 3 or less at rest, 5 or less with exercise.",
+      "report_thresholds": [
+        {
+          "condition": "Pain 7 or higher not relieved 1 hour after oxycodone, or a sudden new increase in knee pain",
+          "action": "Call the surgeon's office (after hours 781-555-0111)."
+        }
+      ],
+      "recent": [
+        {
+          "date": "2026-11-23",
+          "rest": 3,
+          "with_exercise": 6,
+          "oxycodone_doses": [
+            "16:15"
+          ]
+        },
+        {
+          "date": "2026-11-24",
+          "rest": 3,
+          "with_exercise": 5,
+          "oxycodone_doses": []
+        },
+        {
+          "date": "2026-11-25",
+          "rest": 2,
+          "with_exercise": 5,
+          "oxycodone_doses": [
+            "20:30"
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "rest": 2,
+          "with_exercise": 4,
+          "oxycodone_doses": []
+        },
+        {
+          "date": "2026-11-27",
+          "rest": 2,
+          "with_exercise": 4,
+          "oxycodone_doses": [],
+          "note": "through 13:00"
+        }
+      ]
+    },
+    {
+      "fact_id": "monitor.incision",
+      "type": "Incision and temperature check",
+      "frequency": "Daily during the evening routine (about 20:15) and after each shower",
+      "times": [
+        "20:15"
+      ],
+      "what_to_check": "Right knee incision: increasing redness, warmth, swelling, drainage, opening of the wound or bad odor. Steri-Strips fall off on their own; do not pull them. Take an oral temperature if she feels warm, has chills or feels unwell.",
+      "summary_line": "Check the right knee incision daily at about 20:15 and after showers; call the surgeon for temperature 101.0 F or higher or any incision change.",
+      "report_thresholds": [
+        {
+          "condition": "Temperature 101.0 F (38.3 C) or higher, chills, or increasing redness, warmth, swelling, drainage or opening of the incision",
+          "action": "Call the surgeon's office the same day (after hours 781-555-0111)."
+        }
+      ]
+    },
+    {
+      "fact_id": "monitor.dvt_signs",
+      "type": "Leg check for blood clot signs",
+      "frequency": "Daily during the evening routine",
+      "times": [
+        "20:15"
+      ],
+      "summary_line": "Check both calves daily for new swelling, redness, warmth or pain.",
+      "report_thresholds": [
+        {
+          "condition": "New calf pain, swelling, redness or warmth in either leg",
+          "action": "Call the surgeon's office the same day."
+        },
+        {
+          "condition": "Sudden shortness of breath, chest pain or coughing up blood",
+          "action": "Call 911."
+        }
+      ]
+    },
+    {
+      "fact_id": "monitor.bowel",
+      "type": "Bowel movement tracking",
+      "frequency": "Daily - record each bowel movement in the care log",
+      "summary_line": "Record bowel movements daily; call the home health nurse if none in 3 days.",
+      "report_thresholds": [
+        {
+          "condition": "No bowel movement in 3 days",
+          "action": "Call the home health nurse."
+        },
+        {
+          "condition": "Loose or watery stools",
+          "action": "Hold senna-docusate that evening and tell the nurse at the next contact."
+        }
+      ],
+      "recent_bowel_movements": [
+        "2026-11-24",
+        "2026-11-26"
+      ],
+      "last_bowel_movement": "2026-11-26"
+    },
+    {
+      "fact_id": "monitor.weight",
+      "type": "Weekly weight",
+      "frequency": "Weekly on Monday",
+      "times": [
+        "07:25"
+      ],
+      "method": "Bathroom scale, after using the toilet, before breakfast, same light clothing",
+      "baseline": "168 lb on 2026-11-13; 167 lb on 2026-11-23",
+      "summary_line": "Weigh every Monday at 07:25 before breakfast.",
+      "report_thresholds": [
+        {
+          "condition": "Loss of 5 lb or more in a month, or poor appetite (eating less than half of meals) for 2 days",
+          "action": "Tell the home health nurse or care manager."
+        }
+      ]
+    }
+  ],
+  "pt_plan": {
+    "fact_id": "pt.plan",
+    "agency_fact_id": "provider.home_health_thistlewood",
+    "therapist_fact_id": "provider.pt_nwosu",
+    "evaluation_date": "2026-11-13",
+    "frequency": "3 visits a week (Monday, Wednesday and Friday) for 5 weeks",
+    "frequency_code": "PT 3W5",
+    "visit_days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "visit_time": "10:30-11:30",
+    "first_visit": "2026-11-16",
+    "last_visit": "2026-12-18",
+    "remaining_visit_dates": [
+      "2026-11-30",
+      "2026-12-02",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-09",
+      "2026-12-11",
+      "2026-12-14",
+      "2026-12-16",
+      "2026-12-18"
+    ],
+    "summary_line": "Home PT 3 times a week (Monday, Wednesday, Friday) at 10:30 through Friday 2026-12-18.",
+    "after_home_pt": "Need for outpatient PT to be decided at the 6-week orthopedic visit on 2026-12-21",
+    "hep_updated": "2026-11-23",
+    "current_status": {
+      "date": "2026-11-25",
+      "knee_rom": "Right knee 4-92 degrees (lacks 4 degrees of full extension; flexion 92 degrees)",
+      "ambulation": "175 feet with rolling walker, supervision",
+      "stairs": "3 steps with right handrail, step-to pattern, standby assist",
+      "timed_up_and_go_seconds": 19,
+      "pain": "2/10 at rest, 5/10 with exercise"
+    },
+    "weight_bearing": {
+      "fact_id": "pt.weight_bearing",
+      "status": "Weight bearing as tolerated (WBAT), right leg",
+      "summary_line": "Weight bearing as tolerated on the right leg; use the rolling walker for all walking until the physical therapist clears a cane."
+    },
+    "hep_schedule": {
+      "fact_id": "pt.hep_schedule",
+      "sessions_per_day": 2,
+      "morning": "09:30 on Tuesday, Thursday, Saturday and Sunday; on Monday, Wednesday and Friday the 10:30 PT visit replaces the morning session",
+      "afternoon": "16:45 every day",
+      "summary_line": "Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily.",
+      "caregiver_role": "Set up the bed or chair and strap, cue and count repetitions, stand by for safety, record pain before and after, then start icing"
+    },
+    "walker_ambulation": {
+      "fact_id": "pt.walker_ambulation",
+      "summary_line": "Walk with the rolling walker for 5-10 minutes 3 times a day (12:00, 13:15 and 19:00) with standby supervision, and get up to walk at least every 1-2 hours while awake.",
+      "times": [
+        "12:00",
+        "13:15",
+        "19:00"
+      ],
+      "details": "Walker within reach at all times, including at night. Increase distance as tolerated. Stand close on her right side for supervision."
+    },
+    "icing": {
+      "fact_id": "pt.icing",
+      "summary_line": "Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling.",
+      "details": "Thin towel between the cold pack and skin; no more than 20 minutes at a time; check skin after. Two reusable cold packs rotate in the freezer."
+    },
+    "elevation": {
+      "fact_id": "pt.elevation",
+      "summary_line": "Elevate the right leg 3 times a day for 20 minutes with pillows under the calf and heel, never under the knee.",
+      "details": "Ankle above heart level. Usually combined with icing after the morning and afternoon sessions and at the start of the afternoon rest (14:30)."
+    },
+    "precautions": {
+      "fact_id": "pt.precautions",
+      "summary_line": "Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.",
+      "items": [
+        "Do not put a pillow or towel roll under the knee when resting or sleeping; keep the knee straight (the roll is used only during short arc quads, then removed)",
+        "No kneeling on the right knee",
+        "Do not twist or pivot on the right leg; take small steps to turn",
+        "Sit in firm chairs with armrests; avoid low soft couches",
+        "No tub baths, hot tubs or swimming until the surgeon clears the incision",
+        "Wear supportive closed-back non-skid shoes or slippers",
+        "No driving until cleared by the surgeon"
+      ]
+    },
+    "stairs": {
+      "fact_id": "pt.stairs",
+      "summary_line": "Front steps: use the handrail, go up with the left leg first and down with the right leg first, one step at a time, with the caregiver standing one step below her.",
+      "details": "Use the front entry (3 steps, handrail on the right going up). Do not use the side door (2 steps, no rail) or the basement or second-floor stairs."
+    },
+    "goals_fact_ids": [
+      "goal.knee_rom",
+      "goal.ambulation",
+      "goal.stairs"
+    ]
+  },
+  "pt_exercises": [
+    {
+      "fact_id": "pt.ankle_pumps",
+      "name": "Ankle pumps",
+      "category": "circulation",
+      "position": "Lying on back or sitting with legs straight",
+      "instructions": "Slowly point both feet down, then pull toes up toward the nose. Keep the movement smooth.",
+      "sets": 1,
+      "reps": 20,
+      "hold_seconds": null,
+      "duration_minutes": null,
+      "times_per_day": 3,
+      "schedule": "With the morning session, the afternoon session and at bedtime (about 20:45)",
+      "equipment": null,
+      "precautions": null,
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-13",
+      "instruction_line": "Ankle pumps: 1 set of 20, 3 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.quad_sets",
+      "name": "Quad sets",
+      "category": "strengthening",
+      "position": "Lying on back with the right leg straight",
+      "instructions": "Tighten the front thigh muscle and press the back of the right knee down toward the bed. Hold, then relax.",
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "duration_minutes": null,
+      "times_per_day": 2,
+      "schedule": "Morning and afternoon sessions",
+      "equipment": null,
+      "precautions": null,
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-13",
+      "instruction_line": "Quad sets: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.glute_sets",
+      "name": "Glute sets",
+      "category": "strengthening",
+      "position": "Lying on back with legs straight",
+      "instructions": "Squeeze the buttock muscles together. Hold, then relax.",
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "duration_minutes": null,
+      "times_per_day": 2,
+      "schedule": "Morning and afternoon sessions",
+      "equipment": null,
+      "precautions": null,
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-13",
+      "instruction_line": "Glute sets: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.heel_slides",
+      "name": "Heel slides",
+      "category": "range of motion",
+      "position": "Lying on back on the bed",
+      "instructions": "Slide the right heel toward the buttock, bending the knee as far as comfortable. Hold, then slide back to straight. A strap around the foot may help.",
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "duration_minutes": null,
+      "times_per_day": 2,
+      "schedule": "Morning and afternoon sessions",
+      "equipment": "Strap or long towel",
+      "precautions": null,
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-13",
+      "instruction_line": "Heel slides: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.short_arc_quads",
+      "name": "Short arc quads",
+      "category": "strengthening",
+      "position": "Lying on back with a rolled towel (about 6 inches thick) under the right knee",
+      "instructions": "Tighten the thigh and lift the heel until the knee is straight. Hold, then lower slowly. Remove the towel roll as soon as the exercise is done.",
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 5,
+      "duration_minutes": null,
+      "times_per_day": 2,
+      "schedule": "Morning and afternoon sessions",
+      "equipment": "Rolled bath towel",
+      "precautions": "The towel roll is for this exercise only; never leave it under the knee",
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-23",
+      "instruction_line": "Short arc quads: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.straight_leg_raises",
+      "name": "Straight leg raises",
+      "category": "strengthening",
+      "position": "Lying on back with the left knee bent and left foot flat",
+      "instructions": "Tighten the right thigh to lock the knee straight, lift the right leg to the height of the left knee, hold, then lower slowly.",
+      "sets": 2,
+      "reps": 10,
+      "hold_seconds": 3,
+      "duration_minutes": null,
+      "times_per_day": 2,
+      "schedule": "Morning and afternoon sessions",
+      "equipment": null,
+      "precautions": "If the knee bends while lifting, stop and do quad sets instead",
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-23",
+      "instruction_line": "Straight leg raises: 2 sets of 10, hold 3 seconds, 2 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.seated_knee_flexion",
+      "name": "Seated knee bends",
+      "category": "range of motion",
+      "position": "Sitting in a firm chair with armrests",
+      "instructions": "Slide the right foot back under the chair as far as comfortable, hold, then slide it forward again.",
+      "sets": 1,
+      "reps": 10,
+      "hold_seconds": 10,
+      "duration_minutes": null,
+      "times_per_day": 2,
+      "schedule": "Morning and afternoon sessions",
+      "equipment": null,
+      "precautions": null,
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-23",
+      "instruction_line": "Seated knee bends: 1 set of 10, hold 10 seconds, 2 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    },
+    {
+      "fact_id": "pt.heel_prop",
+      "name": "Heel prop (knee straightening stretch)",
+      "category": "stretch",
+      "position": "Sitting in the recliner or lying down with the right heel on a rolled towel or footstool and nothing under the knee",
+      "instructions": "Let the knee relax and straighten. Stay in position for 10 minutes.",
+      "sets": 1,
+      "reps": 1,
+      "hold_seconds": null,
+      "duration_minutes": 10,
+      "times_per_day": 3,
+      "schedule": "After the morning session, at the start of afternoon rest (14:30) and after the afternoon session",
+      "equipment": "Rolled towel or footstool",
+      "precautions": null,
+      "prescribed_by_fact_id": "provider.pt_nwosu",
+      "start_date": "2026-11-13",
+      "instruction_line": "Heel prop: 10 minutes, 3 times a day.",
+      "caregiver_role": "Stand by, count repetitions, remind her to breathe; stop and note it if she has sharp pain",
+      "stop_if": "Sharp or sudden pain, new calf pain, dizziness or shortness of breath"
+    }
+  ],
+  "functional_status": {
+    "assessed_date": "2026-11-17",
+    "assessor_fact_id": "provider.care_manager_bellamy",
+    "katz": {
+      "fact_id": "func.katz_total",
+      "instrument": "Katz Index of Independence in Activities of Daily Living",
+      "citation": "Katz S, et al. Gerontologist 1970;10(1):20-30; Hartford Institute for Geriatric Nursing, Try This, Issue 2",
+      "items": [
+        {
+          "fact_id": "func.katz_bathing",
+          "item": "Bathing",
+          "score": 0,
+          "level": "Dependent",
+          "description": "Needs help getting in and out of the shower and washing lower legs and feet; showers seated on a shower chair with a handheld shower"
+        },
+        {
+          "fact_id": "func.katz_dressing",
+          "item": "Dressing",
+          "score": 0,
+          "level": "Dependent",
+          "description": "Needs help with lower-body dressing (underwear, pants, socks and shoes) even with reacher and sock aid; dresses her upper body herself"
+        },
+        {
+          "fact_id": "func.katz_toileting",
+          "item": "Toileting",
+          "score": 1,
+          "level": "Independent",
+          "description": "Uses the toilet independently with the raised toilet seat with arms and her walker"
+        },
+        {
+          "fact_id": "func.katz_transferring",
+          "item": "Transferring",
+          "score": 1,
+          "level": "Independent",
+          "description": "Moves in and out of bed and chair without help using the walker and chair armrests"
+        },
+        {
+          "fact_id": "func.katz_continence",
+          "item": "Continence",
+          "score": 1,
+          "level": "Independent",
+          "description": "Continent of bladder and bowel"
+        },
+        {
+          "fact_id": "func.katz_feeding",
+          "item": "Feeding",
+          "score": 1,
+          "level": "Independent",
+          "description": "Feeds herself independently"
+        }
+      ],
+      "total": 4,
+      "max": 6,
+      "summary_line": "Katz ADL score 4 of 6 (needs help with bathing and dressing).",
+      "interpretation": "Moderate impairment, expected to improve with rehabilitation"
+    },
+    "lawton": {
+      "fact_id": "func.lawton_total",
+      "instrument": "Lawton-Brody Instrumental Activities of Daily Living Scale",
+      "citation": "Lawton MP, Brody EM. Gerontologist 1969;9(3):179-186; Hartford Institute for Geriatric Nursing, Try This, Issue 23",
+      "items": [
+        {
+          "fact_id": "func.lawton_telephone",
+          "item": "Ability to use telephone",
+          "score": 1,
+          "level": "Operates telephone on own initiative",
+          "description": "Uses her own smartphone and home phone without help"
+        },
+        {
+          "fact_id": "func.lawton_shopping",
+          "item": "Shopping",
+          "score": 0,
+          "level": "Needs to be accompanied on any shopping trip",
+          "description": "Cannot shop during recovery; caregiver shops from her list"
+        },
+        {
+          "fact_id": "func.lawton_food_preparation",
+          "item": "Food preparation",
+          "score": 0,
+          "level": "Needs to have meals prepared and served",
+          "description": "Helps with seated tasks such as chopping and seasoning"
+        },
+        {
+          "fact_id": "func.lawton_housekeeping",
+          "item": "Housekeeping",
+          "score": 1,
+          "level": "Needs help with all home maintenance tasks",
+          "description": "Can wipe the table and fold small items while seated"
+        },
+        {
+          "fact_id": "func.lawton_laundry",
+          "item": "Laundry",
+          "score": 0,
+          "level": "All laundry must be done by others",
+          "description": "Washer and dryer are in the basement"
+        },
+        {
+          "fact_id": "func.lawton_transportation",
+          "item": "Mode of transportation",
+          "score": 0,
+          "level": "Travel limited to taxi or automobile with assistance of another",
+          "description": "Not driving during recovery"
+        },
+        {
+          "fact_id": "func.lawton_medications",
+          "item": "Responsibility for own medications",
+          "score": 0,
+          "level": "Takes responsibility if medication is prepared in advance in separate dosage",
+          "description": "Takes her own medicines from the weekly organizer filled by the home health nurse"
+        },
+        {
+          "fact_id": "func.lawton_finances",
+          "item": "Ability to handle finances",
+          "score": 1,
+          "level": "Manages financial matters independently",
+          "description": "Pays her own bills online"
+        }
+      ],
+      "total": 3,
+      "max": 8,
+      "baseline_before_surgery": "8 of 8 (family report)",
+      "summary_line": "Lawton IADL score 3 of 8 (before surgery 8 of 8)."
+    },
+    "morse": {
+      "fact_id": "func.morse_total",
+      "instrument": "Morse Fall Scale",
+      "citation": "Morse JM, Morse RM, Tylko SJ. Canadian Journal on Aging 1989;8(4):366-377",
+      "date": "2026-11-17",
+      "items": [
+        {
+          "fact_id": "func.morse_history_of_falling",
+          "item": "History of falling (past 3 months)",
+          "score": 0,
+          "level": "No",
+          "description": "No falls"
+        },
+        {
+          "fact_id": "func.morse_secondary_diagnosis",
+          "item": "Secondary diagnosis",
+          "score": 15,
+          "level": "Yes",
+          "description": "More than one medical diagnosis"
+        },
+        {
+          "fact_id": "func.morse_ambulatory_aid",
+          "item": "Ambulatory aid",
+          "score": 15,
+          "level": "Crutches/cane/walker",
+          "description": "Rolling walker"
+        },
+        {
+          "fact_id": "func.morse_iv_access",
+          "item": "IV or saline lock",
+          "score": 0,
+          "level": "No",
+          "description": "None"
+        },
+        {
+          "fact_id": "func.morse_gait",
+          "item": "Gait",
+          "score": 20,
+          "level": "Impaired",
+          "description": "Pushes up from chair arms; relies on walker for balance"
+        },
+        {
+          "fact_id": "func.morse_mental_status",
+          "item": "Mental status",
+          "score": 0,
+          "level": "Oriented to own ability",
+          "description": "Knows her limits and asks for help"
+        }
+      ],
+      "total": 50,
+      "risk_level": "High fall risk",
+      "risk_cutoffs": "0-24 low risk; 25-44 moderate risk; 45 or higher high risk (agency policy)",
+      "summary_line": "Morse Fall Scale 50 - high fall risk."
+    },
+    "mobility": {
+      "fact_id": "func.mobility",
+      "summary_line": "Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her own using armrests.",
+      "device": "Front-wheeled rolling walker",
+      "distance": "175 feet with supervision (2026-11-25)",
+      "transfers": "Independent with armrests and walker",
+      "stairs": "3 front steps with handrail, standby assist",
+      "driving": "Not driving"
+    },
+    "cognition": {
+      "fact_id": "func.cognition",
+      "summary_line": "Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (2026-11-13); makes her own decisions."
+    },
+    "vision": {
+      "fact_id": "func.vision",
+      "summary_line": "Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic retinopathy on last dilated exam (2025-12-09)."
+    },
+    "hearing": {
+      "fact_id": "func.hearing",
+      "summary_line": "Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking."
+    },
+    "continence": {
+      "fact_id": "func.continence",
+      "summary_line": "Continent of bladder and bowel; gets up about once a night to urinate using her walker."
+    },
+    "skin": {
+      "fact_id": "func.skin",
+      "summary_line": "Right knee incision about 6 inches long, staples removed 2026-11-23, Steri-Strips in place, no drainage; fading bruising on right thigh and calf; skin otherwise intact."
+    },
+    "swallowing": {
+      "fact_id": "func.swallowing",
+      "summary_line": "No chewing or swallowing problems; swallows tablets whole with water."
+    },
+    "communication": {
+      "fact_id": "func.communication",
+      "summary_line": "Speaks English; clear speech; uses a smartphone and a tablet for video calls."
+    },
+    "dme": {
+      "fact_id": "func.dme",
+      "items": [
+        "Front-wheeled rolling walker",
+        "Shower chair with back",
+        "Handheld shower head",
+        "Grab bars in the shower and beside the toilet",
+        "Raised toilet seat with arms",
+        "Reacher",
+        "Sock aid",
+        "Long-handled sponge",
+        "Long-handled shoehorn",
+        "Two reusable cold packs",
+        "Medical alert pendant",
+        "Bedside wireless chime",
+        "Locked medication box",
+        "Weekly AM/PM pill organizer",
+        "Home glucose meter",
+        "Automatic upper-arm blood pressure cuff"
+      ],
+      "summary_line": "Equipment: rolling walker, shower chair, handheld shower, grab bars, raised toilet seat with arms, reacher, sock aid, long-handled sponge and shoehorn, cold packs, medical alert pendant, bedside chime."
+    }
+  },
+  "appointments": [
+    {
+      "fact_id": "appt.postop_2wk",
+      "status": "completed",
+      "type": "Orthopedic 2-week postoperative visit",
+      "date": "2026-11-23",
+      "day": "Monday",
+      "time": "13:30",
+      "duration_minutes": 30,
+      "location": "Wrenfield Orthopedics & Joint Center (Synthetic), 5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+      "provider_fact_id": "provider.ortho_pa_galloway",
+      "outcome": "Staples removed, Steri-Strips applied; incision healing well"
+    },
+    {
+      "fact_id": "appt.hh_nurse_weekly",
+      "status": "scheduled",
+      "type": "Home health skilled nursing visit",
+      "recurrence": "Weekly on Tuesdays",
+      "time": "10:30",
+      "time_window": "10:30-11:30",
+      "duration_minutes": 60,
+      "dates": [
+        "2026-12-01",
+        "2026-12-08",
+        "2026-12-15",
+        "2026-12-22",
+        "2026-12-29"
+      ],
+      "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476",
+      "provider_fact_id": "provider.rn_carvalho",
+      "agency_fact_id": "provider.home_health_thistlewood",
+      "purpose": "Vital signs, incision check, medication review, weekly pill-organizer fill, oxycodone count, review of the glucose and blood pressure log, teaching",
+      "prep": "Have the glucose and blood pressure log, all medicine bottles, the pill organizer and the medication box key ready; write down questions",
+      "summary_line": "Home health nurse visit every Tuesday at 10:30 (12/1, 12/8, 12/15, 12/22, 12/29)."
+    },
+    {
+      "fact_id": "appt.pt_home_visits",
+      "status": "scheduled",
+      "type": "Home health physical therapy visit",
+      "recurrence": "Monday, Wednesday and Friday",
+      "time": "10:30",
+      "duration_minutes": 60,
+      "dates": [
+        "2026-11-30",
+        "2026-12-02",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "last_visit": "2026-12-18",
+      "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476",
+      "provider_fact_id": "provider.pt_nwosu",
+      "agency_fact_id": "provider.home_health_thistlewood",
+      "prep": "Morning acetaminophen at 08:00 as scheduled; shorts or loose pants and supportive shoes; walker and cold pack ready; hallway clear",
+      "summary_line": "Home PT Monday, Wednesday and Friday at 10:30 through 12/18/2026."
+    },
+    {
+      "fact_id": "appt.fasting_labs",
+      "status": "scheduled",
+      "type": "Fasting blood draw",
+      "date": "2026-12-03",
+      "day": "Thursday",
+      "time": "07:30",
+      "duration_minutes": 20,
+      "location": "Wrenfield Outpatient Laboratory (Synthetic), Arlington Patient Service Center, 15 Brookmere Street, Suite 120, Arlington, MA 02474",
+      "ordered_by_fact_id": "provider.pcp_lindqvist",
+      "tests": [
+        "Hemoglobin A1c",
+        "Fasting lipid panel",
+        "Basic metabolic panel (kidney function and potassium)",
+        "Complete blood count"
+      ],
+      "fasting_required": true,
+      "fast_start": "2026-12-02 21:30",
+      "allowed_while_fasting": "Plain water",
+      "hold_until_after_draw_fact_ids": [
+        "med.glipizide",
+        "med.metformin"
+      ],
+      "bring": [
+        "Glipizide",
+        "Metformin",
+        "Breakfast",
+        "Medicare card and photo ID"
+      ],
+      "after_draw": "Eat breakfast right away and take glipizide 2.5 mg (1/2 tablet) and metformin 500 mg with it, plus the other usual morning medicines",
+      "pre_draw_glucose_rule": "Check blood sugar before leaving home; if below 70 mg/dL, treat with 4 ounces of juice, skip the fasting test and call the office to reschedule",
+      "prescriber_instructions": "Fasting blood test on Thursday, December 3, 2026 at 7:30 AM. Do not eat or drink anything except plain water after 9:30 PM on Wednesday, December 2. On the morning of the test, do NOT take your glipizide or your metformin before your blood is drawn. Bring both medicines and your breakfast with you. Right after your blood is drawn, eat your breakfast and take your glipizide 2.5 mg (1/2 tablet) and metformin 500 mg with it. Take your other morning medicines with that breakfast as usual. Check your blood sugar before you leave home. If it is below 70, treat it with 4 ounces of juice, do not do the fasting test, and call our office to reschedule.",
+      "prescriber_instructions_source": "Letter from Dr. Grace Lindqvist, Pleasant Ridge Primary Care (Synthetic), dated 2026-11-19",
+      "transport": "Caregiver drives (leave home by 07:05)",
+      "lab_day_timeline": "Wake 06:30; blood sugar check about 06:45 before leaving (in place of the 07:15 check); blood pressure as usual; no glipizide at 07:30; leave 07:05; draw 07:30; breakfast with glipizide, metformin and the other morning medicines right after the draw",
+      "results_review": "Reviewed at the PCP visit on 2026-12-08",
+      "summary_line": "Fasting labs Thursday 12/3/2026 at 7:30 AM: nothing but water after 9:30 PM on 12/2; hold glipizide and metformin until after the draw, then take them with breakfast."
+    },
+    {
+      "fact_id": "appt.pcp_followup",
+      "status": "scheduled",
+      "type": "Primary care follow-up",
+      "date": "2026-12-08",
+      "day": "Tuesday",
+      "time": "13:30",
+      "arrive_by": "13:15",
+      "duration_minutes": 30,
+      "location": "Pleasant Ridge Primary Care (Synthetic), 15 Brookmere Street, Suite 200, Arlington, MA 02474",
+      "provider_fact_id": "provider.pcp_lindqvist",
+      "purpose": "Post-hospital follow-up; review fasting lab results; diabetes and blood pressure check; medication review",
+      "prep": "Bring the glucose and blood pressure log, all medicine bottles including over-the-counter ones, the walker, the 2 PM acetaminophen dose and a list of questions",
+      "transport": "Caregiver drives; caregiver break starts after returning home",
+      "summary_line": "PCP follow-up with Dr. Lindqvist Tuesday 12/8/2026 at 1:30 PM (arrive 1:15 PM)."
+    },
+    {
+      "fact_id": "appt.care_manager_visit",
+      "status": "scheduled",
+      "type": "Agency RN care manager supervisory visit",
+      "date": "2026-12-10",
+      "day": "Thursday",
+      "time": "13:30",
+      "duration_minutes": 45,
+      "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476",
+      "provider_fact_id": "provider.care_manager_bellamy",
+      "purpose": "Two-week supervisory visit; review plan of care, care log and goals; Leah joins by phone",
+      "summary_line": "Care manager visit Thursday 12/10/2026 at 1:30 PM at home."
+    },
+    {
+      "fact_id": "appt.dietitian_followup",
+      "status": "scheduled",
+      "type": "Nutrition follow-up (video visit)",
+      "date": "2026-12-16",
+      "day": "Wednesday",
+      "time": "13:30",
+      "duration_minutes": 30,
+      "location": "Video visit from home (caregiver sets up the tablet at 13:25)",
+      "provider_fact_id": "provider.dietitian_molloy",
+      "prep": "Have 3 days of food notes and the glucose log ready",
+      "summary_line": "Dietitian video visit Wednesday 12/16/2026 at 1:30 PM."
+    },
+    {
+      "fact_id": "appt.eye_exam",
+      "status": "scheduled",
+      "type": "Annual dilated diabetic eye exam",
+      "date": "2026-12-17",
+      "day": "Thursday",
+      "time": "13:00",
+      "duration_minutes": 90,
+      "location": "Clearwater Eye Associates (Synthetic), 88 Tannery Brook Road, Suite 4, Arlington, MA 02474",
+      "provider_fact_id": "provider.eye_farouk",
+      "referred_by_fact_id": "provider.pcp_lindqvist",
+      "prep": "Bring current glasses, sunglasses and the 2 PM acetaminophen dose; pupils will be dilated and vision blurry for 4-6 hours; caregiver drives",
+      "summary_line": "Diabetic eye exam Thursday 12/17/2026 at 1:00 PM (eyes dilated; bring sunglasses)."
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "status": "scheduled",
+      "type": "Orthopedic 6-week postoperative visit",
+      "date": "2026-12-21",
+      "day": "Monday",
+      "time": "10:15",
+      "arrive_by": "09:55",
+      "duration_minutes": 45,
+      "location": "Wrenfield Orthopedics & Joint Center (Synthetic), 5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+      "provider_fact_id": "provider.ortho_feldhaus",
+      "purpose": "6-week check with knee X-rays; range of motion; decisions on outpatient PT, cane, driving and activities",
+      "prep": "Arrive 20 minutes early for X-rays; wear shorts or loose pants; bring the walker, medication list, PT discharge range-of-motion numbers and questions; morning acetaminophen as usual",
+      "transport": "Caregiver drives",
+      "summary_line": "Orthopedic 6-week visit with Dr. Feldhaus Monday 12/21/2026 at 10:15 AM (arrive 9:55 AM for X-rays)."
+    }
+  ],
+  "emergency_contacts": [
+    {
+      "fact_id": "contact.leah_park",
+      "name": "Leah M. Park",
+      "relationship": "Daughter; health care proxy agent",
+      "priority": 1,
+      "phone_mobile": "919-555-0143",
+      "phone_work": "919-555-0145",
+      "email": "leah.park@example.com",
+      "address": "2218 Hollis Ridge Drive, Durham, NC 27705",
+      "timezone": "Eastern",
+      "availability": "Any time for emergencies; weekly video call Wednesday 19:00",
+      "notes": "Lives out of state; stayed with Maya 2026-11-12 to 2026-11-29; authorized to receive health information; billing contact"
+    },
+    {
+      "fact_id": "contact.ruth_okafor",
+      "name": "Ruth Okafor",
+      "relationship": "Neighbor (next door at 51 Quillfeather Lane)",
+      "priority": 2,
+      "phone_mobile": "781-555-0127",
+      "phone_home": "781-555-0128",
+      "email": "ruth.okafor@example.com",
+      "availability": "Usually home on weekdays; can be at the house within 5 minutes",
+      "notes": "Keeps a spare house key; visits Thursdays 10:30-11:30 while the caregiver shops"
+    },
+    {
+      "fact_id": "contact.daniel_park",
+      "name": "Daniel Park",
+      "relationship": "Son-in-law; alternate health care proxy agent",
+      "priority": 3,
+      "phone_mobile": "919-555-0144",
+      "email": "daniel.park@example.com",
+      "address": "2218 Hollis Ridge Drive, Durham, NC 27705"
+    },
+    {
+      "fact_id": "contact.medical_alert",
+      "name": "BrightLine Alert (Synthetic) monitoring center",
+      "relationship": "Medical alert pendant service (24/7)",
+      "priority": 4,
+      "phone": "800-555-0188",
+      "account": "SYN-BLA-30482",
+      "notes": "Pendant worn around the neck at all times, including in the shower. Pressing it connects to the monitoring center, which calls 911 if needed and then Leah and Ruth."
+    }
+  ],
+  "providers": [
+    {
+      "fact_id": "provider.hospital_wrenfield",
+      "type": "Hospital",
+      "name": "Wrenfield Regional Medical Center (Synthetic)",
+      "address": "1 Wrenfield Way, Burlington, MA 01803",
+      "phone": "781-555-0100",
+      "notes": "Surgery and hospital stay 2026-11-10 to 2026-11-12; preferred hospital; MRN SYN-000482"
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "type": "Physician",
+      "name": "Marcus T. Feldhaus, MD",
+      "specialty": "Orthopedic surgery (joint replacement)",
+      "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+      "address": "5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+      "phone": "781-555-0110",
+      "after_hours": "781-555-0111",
+      "fax": "781-555-0112",
+      "npi": "0000000101 (synthetic)",
+      "role": "Surgeon; certifying physician for the home health plan of care; prescriber of aspirin, acetaminophen, oxycodone and senna-docusate"
+    },
+    {
+      "fact_id": "provider.ortho_pa_galloway",
+      "type": "Physician assistant",
+      "name": "Erin Galloway, PA-C",
+      "specialty": "Orthopedic surgery",
+      "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+      "address": "5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+      "phone": "781-555-0110",
+      "npi": "0000000102 (synthetic)",
+      "role": "Wrote the hospital discharge summary; saw Maya at the 2-week postoperative visit"
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "type": "Physician",
+      "name": "Grace Lindqvist, MD",
+      "specialty": "Internal medicine (primary care)",
+      "organization": "Pleasant Ridge Primary Care (Synthetic)",
+      "address": "15 Brookmere Street, Suite 200, Arlington, MA 02474",
+      "phone": "781-555-0120",
+      "after_hours": "781-555-0122",
+      "fax": "781-555-0121",
+      "npi": "0000000103 (synthetic)",
+      "role": "Primary care physician; prescriber of metformin, glipizide, lisinopril, simvastatin, vitamin D3 and epinephrine"
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "type": "Home health agency",
+      "name": "Thistlewood Home Health (Synthetic)",
+      "address": "400 Meadowmere Road, Suite 5, Woburn, MA 01801",
+      "phone": "781-555-0130",
+      "after_hours": "781-555-0131",
+      "fax": "781-555-0134",
+      "provider_number": "SYN-HHA-0042 (synthetic)",
+      "role": "Medicare-certified home health agency providing skilled nursing and physical therapy; 24-hour nurse line 781-555-0131"
+    },
+    {
+      "fact_id": "provider.rn_carvalho",
+      "type": "Registered nurse",
+      "name": "Denise Carvalho, RN",
+      "organization": "Thistlewood Home Health (Synthetic)",
+      "phone": "781-555-0132",
+      "email": "denise.carvalho@example.org",
+      "role": "Home health nurse case manager; weekly Tuesday visits; fills the weekly pill organizer"
+    },
+    {
+      "fact_id": "provider.pt_nwosu",
+      "type": "Physical therapist",
+      "name": "Rachel Nwosu, PT, DPT",
+      "organization": "Thistlewood Home Health (Synthetic)",
+      "phone": "781-555-0133",
+      "email": "rachel.nwosu@example.org",
+      "role": "Home health physical therapist; visits Monday, Wednesday and Friday"
+    },
+    {
+      "fact_id": "provider.dietitian_molloy",
+      "type": "Registered dietitian",
+      "name": "Teresa Molloy, MS, RD, LDN",
+      "organization": "Wrenfield Regional Medical Center Outpatient Nutrition (Synthetic)",
+      "address": "1 Wrenfield Way, Building C, Burlington, MA 01803",
+      "phone": "781-555-0140",
+      "fax": "781-555-0141",
+      "email": "teresa.molloy@example.org",
+      "role": "Medical nutrition therapy (video visit 2026-11-18, referred by Dr. Lindqvist)"
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "type": "Pharmacy",
+      "name": "Cobblestone Community Pharmacy (Synthetic)",
+      "address": "142 Larkhill Avenue, Arlington, MA 02474",
+      "phone": "781-555-0150",
+      "refill_line": "781-555-0152",
+      "fax": "781-555-0151",
+      "hours": "Monday-Friday 09:00-19:00; Saturday 09:00-14:00; Sunday closed",
+      "delivery": "Free delivery Tuesday and Friday afternoons when ordered by noon the day before",
+      "pharmacist": "Alan Mercer, RPh (pharmacist in charge)",
+      "ncpdp": "SYN-0000000 (synthetic)"
+    },
+    {
+      "fact_id": "provider.lab_wrenfield",
+      "type": "Laboratory",
+      "name": "Wrenfield Outpatient Laboratory (Synthetic) - Arlington Patient Service Center",
+      "address": "15 Brookmere Street, Suite 120, Arlington, MA 02474",
+      "phone": "781-555-0124",
+      "hours": "Monday-Friday 07:00-15:30; fasting draws until 10:00"
+    },
+    {
+      "fact_id": "provider.eye_farouk",
+      "type": "Optometrist",
+      "name": "Nadia Farouk, OD",
+      "organization": "Clearwater Eye Associates (Synthetic)",
+      "address": "88 Tannery Brook Road, Suite 4, Arlington, MA 02474",
+      "phone": "781-555-0170",
+      "npi": "0000000104 (synthetic)"
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "type": "Agency RN care manager",
+      "name": "Monique Bellamy, RN",
+      "organization": "Juniper Lane Home Care (Synthetic)",
+      "phone": "781-555-0162",
+      "email": "monique.bellamy@example.org",
+      "role": "Client care manager; supervises the caregivers; first call for non-emergency concerns (after hours: agency on-call 781-555-0161)"
+    }
+  ],
+  "care_goals": [
+    {
+      "fact_id": "goal.knee_rom",
+      "domain": "Physical therapy",
+      "goal": "Right knee bends to at least 110 degrees and straightens fully (0 degrees)",
+      "baseline": "4-92 degrees on 2026-11-25",
+      "target_date": "2026-12-18",
+      "review": "PT discharge visit 2026-12-18; surgeon 2026-12-21",
+      "owner_fact_id": "provider.pt_nwosu"
+    },
+    {
+      "fact_id": "goal.ambulation",
+      "domain": "Physical therapy",
+      "goal": "Walk 300 feet with the rolling walker without standby help and begin cane training",
+      "baseline": "175 feet with supervision on 2026-11-25",
+      "target_date": "2026-12-18",
+      "review": "PT weekly",
+      "owner_fact_id": "provider.pt_nwosu"
+    },
+    {
+      "fact_id": "goal.stairs",
+      "domain": "Physical therapy",
+      "goal": "Go up and down the 3 front steps with the handrail with supervision only",
+      "baseline": "Standby assist on 2026-11-25",
+      "target_date": "2026-12-11",
+      "review": "PT weekly",
+      "owner_fact_id": "provider.pt_nwosu"
+    },
+    {
+      "fact_id": "goal.no_falls",
+      "domain": "Safety",
+      "goal": "No falls",
+      "baseline": "No falls in the past 12 months",
+      "target_date": "2027-01-11",
+      "review": "Weekly at the nurse visit and the care manager check-in",
+      "owner_fact_id": "provider.care_manager_bellamy"
+    },
+    {
+      "fact_id": "goal.glucose",
+      "domain": "Diabetes",
+      "goal": "Before-meal glucose 90-150 mg/dL on at least 80 percent of checks and no readings below 70 mg/dL",
+      "baseline": "7 of 9 checks in range 2026-11-23 to 2026-11-27 (162 on 11/24 and 176 on 11/26, both before supper)",
+      "target_date": "2026-12-08",
+      "review": "PCP visit 2026-12-08",
+      "owner_fact_id": "provider.pcp_lindqvist"
+    },
+    {
+      "fact_id": "goal.blood_pressure",
+      "domain": "Hypertension",
+      "goal": "Average home blood pressure below 130/80 mmHg",
+      "baseline": "Average 132/77 for 2026-11-23 to 2026-11-27",
+      "target_date": "2026-12-08",
+      "review": "PCP visit 2026-12-08",
+      "owner_fact_id": "provider.pcp_lindqvist"
+    },
+    {
+      "fact_id": "goal.pain",
+      "domain": "Pain",
+      "goal": "Pain 3/10 or less at rest and 5/10 or less with exercise, needing no oxycodone by the 6-week visit",
+      "baseline": "2/10 at rest, 4-5/10 with exercise; 2 oxycodone doses 2026-11-23 to 2026-11-27",
+      "target_date": "2026-12-21",
+      "review": "Surgeon 2026-12-21",
+      "owner_fact_id": "provider.ortho_feldhaus"
+    },
+    {
+      "fact_id": "goal.incision",
+      "domain": "Wound",
+      "goal": "Incision fully healed with no signs of infection",
+      "baseline": "Healing, Steri-Strips in place (2026-11-23)",
+      "target_date": "2026-12-21",
+      "review": "Weekly nurse visit; surgeon 2026-12-21",
+      "owner_fact_id": "provider.rn_carvalho"
+    },
+    {
+      "fact_id": "goal.vte_course",
+      "domain": "Medication",
+      "goal": "Take every aspirin dose through the evening of 2026-12-15 with no bleeding problems",
+      "baseline": "No missed doses since discharge",
+      "target_date": "2026-12-15",
+      "review": "Nurse visit 2026-12-15",
+      "owner_fact_id": "provider.rn_carvalho"
+    },
+    {
+      "fact_id": "goal.medication_adherence",
+      "domain": "Medication",
+      "goal": "100 percent of scheduled doses taken on time as recorded in the reminder log",
+      "baseline": "Organizer system in use since 2026-11-13",
+      "target_date": "2026-12-29",
+      "review": "Weekly nurse visit",
+      "owner_fact_id": "provider.rn_carvalho"
+    },
+    {
+      "fact_id": "goal.dressing",
+      "domain": "ADL",
+      "goal": "Dress her lower body on her own using the reacher and sock aid",
+      "baseline": "Needs help with lower-body dressing (2026-11-17)",
+      "target_date": "2026-12-21",
+      "review": "Care manager visit 2026-12-10, then 2026-12-21",
+      "owner_fact_id": "provider.care_manager_bellamy"
+    },
+    {
+      "fact_id": "goal.bathing",
+      "domain": "ADL",
+      "goal": "Shower on the shower chair with supervision only (no hands-on help)",
+      "baseline": "Needs hands-on help for shower transfers (2026-11-17)",
+      "target_date": "2026-12-28",
+      "review": "Care manager visit 2026-12-10, then 2026-12-28",
+      "owner_fact_id": "provider.care_manager_bellamy"
+    },
+    {
+      "fact_id": "goal.nutrition",
+      "domain": "Nutrition",
+      "goal": "Follow the consistent-carbohydrate, 2,000 mg sodium, peanut-free and shellfish-free plan with no allergen exposures and weight within 3 lb of 168 lb",
+      "baseline": "167 lb on 2026-11-23",
+      "target_date": "2026-12-16",
+      "review": "Monday weights; dietitian video visit 2026-12-16",
+      "owner_fact_id": "provider.dietitian_molloy"
+    },
+    {
+      "fact_id": "goal.bowel",
+      "domain": "Elimination",
+      "goal": "Bowel movement at least every 2 days without straining",
+      "baseline": "Bowel movements 2026-11-24 and 2026-11-26",
+      "target_date": "2026-12-29",
+      "review": "Weekly nurse visit",
+      "owner_fact_id": "provider.rn_carvalho"
+    },
+    {
+      "fact_id": "goal.engagement",
+      "domain": "Wellbeing",
+      "goal": "Spend time on a chosen hobby (gardening, reading or cooking) at least 5 days a week and keep the weekly video call with Leah",
+      "baseline": "Reading daily; misses hands-on gardening and cooking",
+      "target_date": "2026-12-28",
+      "review": "Care manager visit 2026-12-10, then monthly",
+      "owner_fact_id": "provider.care_manager_bellamy"
+    }
+  ],
+  "safety_precautions": [
+    {
+      "fact_id": "safety.fall_risk",
+      "title": "High fall risk (Morse 50)",
+      "summary_line": "High fall risk: walker within reach at all times, clear walkways, non-skid shoes, night lights on, pendant worn, standby for walking and stairs.",
+      "measures": [
+        "Rolling walker within reach at all times, including at the bedside at night",
+        "Keep walkways clear of cords, clutter and rugs",
+        "Non-skid closed-back footwear; no socks alone on floors",
+        "Night lights on in bedroom, hallway and bathroom",
+        "Medical alert pendant worn at all times",
+        "Standby supervision for walking, showers and the front steps",
+        "Sit to dress; use grab bars and the raised toilet seat",
+        "If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager"
+      ]
+    },
+    {
+      "fact_id": "safety.bleeding_aspirin",
+      "title": "Bleeding precautions while on aspirin (through 2026-12-15)",
+      "summary_line": "On aspirin through 12/15/2026: no ibuprofen or naproxen; soft toothbrush and electric razor; report nosebleeds, blood in urine or stool, black stools or unusual bruising.",
+      "measures": [
+        "No ibuprofen, naproxen or other NSAIDs unless the surgeon approves",
+        "Soft toothbrush and electric razor",
+        "Report nosebleeds that do not stop in 10 minutes, blood in urine, black or bloody stools, vomiting blood or unusual bruising to the surgeon's office; call 911 for heavy bleeding"
+      ]
+    },
+    {
+      "fact_id": "safety.hypoglycemia",
+      "title": "Low blood sugar (glipizide)",
+      "summary_line": "Low blood sugar signs: shaky, sweaty, confused, fast heartbeat, very hungry, irritable - check glucose and use the 15-15 rule if below 70 mg/dL.",
+      "measures": [
+        "Do not skip or delay meals after glipizide",
+        "Glucose tablets (4 g each) in the kitchen drawer and on the nightstand; 4 oz juice boxes in the refrigerator door",
+        "15-15 rule: 15 grams fast sugar (4 oz juice or 4 glucose tablets), recheck in 15 minutes, repeat if still below 70",
+        "Call 911 if she is unconscious, cannot swallow safely or glucose is below 54 mg/dL with confusion; give nothing by mouth if she cannot swallow"
+      ]
+    },
+    {
+      "fact_id": "safety.incision_infection",
+      "title": "Signs of incision infection",
+      "summary_line": "Call the surgeon the same day for temperature 101.0 F or higher, chills, or increasing redness, warmth, swelling, drainage or opening of the incision.",
+      "measures": [
+        "Keep the incision clean and dry; pat dry after showers",
+        "No lotions or creams on the incision",
+        "Do not soak the knee (no tub, hot tub or pool) until cleared"
+      ]
+    },
+    {
+      "fact_id": "safety.dvt_pe",
+      "title": "Blood clot warning signs",
+      "summary_line": "Call the surgeon the same day for new calf pain, swelling, redness or warmth; call 911 for sudden shortness of breath, chest pain or coughing up blood.",
+      "measures": [
+        "Ankle pumps 3 times a day",
+        "Walk every 1-2 hours while awake",
+        "Take every aspirin dose through 12/15/2026"
+      ]
+    },
+    {
+      "fact_id": "safety.opioid",
+      "title": "Opioid safety (oxycodone)",
+      "summary_line": "Oxycodone: at least 6 hours between doses and no more than 3 in 24 hours; no alcohol or sleep aids; keep it locked; call 911 if she is very hard to wake or breathing is slow.",
+      "measures": [
+        "Record each dose time and pain score in the log",
+        "Locked medication box; nurse counts tablets weekly",
+        "Extra caution with walking after a dose"
+      ]
+    },
+    {
+      "fact_id": "safety.anaphylaxis",
+      "title": "Anaphylaxis emergency plan (peanut and shellfish)",
+      "summary_line": "Anaphylaxis: give the epinephrine auto-injector into the outer thigh, call 911, lie her down with legs raised (sit up if breathing is hard); second dose after 5 minutes if not improving.",
+      "measures": [
+        "Epinephrine twin pack in the red pouch on the kitchen counter next to the refrigerator",
+        "The pouch goes with Maya to every appointment and outing",
+        "Tell 911 and the EMTs about peanut and shellfish allergies and the epinephrine given"
+      ]
+    },
+    {
+      "fact_id": "safety.acetaminophen_limit",
+      "title": "Acetaminophen daily limit",
+      "summary_line": "Acetaminophen limit 3,000 mg in 24 hours from all sources: no other products containing acetaminophen.",
+      "measures": [
+        "Check labels of any cold, flu, sleep or pain product for acetaminophen or APAP before use and ask the nurse"
+      ]
+    },
+    {
+      "fact_id": "safety.emergency_plan",
+      "title": "Emergency plan",
+      "summary_line": "Emergency: call 911, then the agency on-call line (781-555-0161) and Leah (919-555-0143). Full Code. MOLST is on the refrigerator door.",
+      "measures": [
+        "Address for 911: 47 Quillfeather Lane, Arlington, between Larkhill Avenue and Tannery Brook Road",
+        "Give EMTs the emergency information sheet, medication list and MOLST from the refrigerator door",
+        "Preferred hospital: Wrenfield Regional Medical Center (Synthetic)",
+        "Unlock the front door and turn on the porch light for EMS"
+      ]
+    },
+    {
+      "fact_id": "safety.home_layout",
+      "title": "Home layout",
+      "summary_line": "Maya lives on the first floor (bedroom, full bathroom, kitchen, living room); she does not use the basement or second-floor stairs during recovery.",
+      "details": "Clear walker path at least 36 inches wide between bedroom, bathroom, kitchen and living room. Recliner with firm seat and armrests in the living room. Bed height 21 inches. Washer and dryer in the basement (caregiver only)."
+    },
+    {
+      "fact_id": "safety.home_steps",
+      "title": "Entrances and steps",
+      "summary_line": "Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail and is not used.",
+      "details": "Porch light on a timer from 16:30. Ice melt kept by the front door."
+    },
+    {
+      "fact_id": "safety.bathroom_equipment",
+      "title": "Bathroom safety equipment",
+      "summary_line": "First-floor bathroom: grab bars in the shower and beside the toilet (installed 2026-11-06), raised toilet seat with arms, shower chair with back, handheld shower and non-slip mat.",
+      "details": "Pendant is waterproof and stays on in the shower. Water heater set to 120 F."
+    },
+    {
+      "fact_id": "safety.lighting",
+      "title": "Lighting",
+      "summary_line": "Night lights in the bedroom, hallway and bathroom; lamp and cordless phone within reach of the bed.",
+      "details": "Light switches reachable at room entrances; bedside lamp with a touch base."
+    },
+    {
+      "fact_id": "safety.smoke_co",
+      "title": "Smoke and carbon monoxide alarms",
+      "summary_line": "Smoke and carbon monoxide alarms on both floors tested 2026-11-14; fire extinguisher under the kitchen sink.",
+      "details": "Test alarms monthly (first Monday); replace batteries in March and November."
+    },
+    {
+      "fact_id": "safety.rugs_cords",
+      "title": "Rugs and cords",
+      "summary_line": "Throw rugs removed 2026-11-14 and lamp and phone cords secured along walls.",
+      "details": "Keep the floor clear of shoes, bags and laundry baskets."
+    },
+    {
+      "fact_id": "safety.home_recommendations",
+      "title": "Open home safety recommendations",
+      "summary_line": "Recommended: add a second handrail on the left side of the front steps (Leah arranging), add a motion-sensor night light in the kitchen, and move everyday kitchen items to counter height.",
+      "status": "Open as of 2026-11-17"
+    },
+    {
+      "fact_id": "safety.winter",
+      "title": "Winter weather",
+      "summary_line": "No walking outdoors on snow or ice; a contracted snow service clears the driveway and front steps, and the caregiver spreads ice melt on the steps before any outing.",
+      "details": "Snow service: Brookside Snow Removal (Synthetic), 781-555-0175, on Maya's account."
+    },
+    {
+      "fact_id": "safety.infection_control",
+      "title": "Infection control",
+      "summary_line": "Wash hands before meals, food preparation and helping with the incision area; stay home and call the agency if the caregiver is sick.",
+      "details": "Flu and COVID-19 vaccines for Maya given 2026-10-02."
+    }
+  ],
+  "routines": [
+    {
+      "fact_id": "routine.wake",
+      "time": "07:00",
+      "days": "Daily",
+      "summary_line": "Wakes at 07:00.",
+      "details": "Likes the blinds opened and classical music radio on low."
+    },
+    {
+      "fact_id": "routine.morning_hygiene",
+      "time": "07:30",
+      "days": "Daily",
+      "summary_line": "07:30 wash up seated at the bathroom sink, then dress.",
+      "details": "On Tuesday and Friday she dresses after her shower at 08:45."
+    },
+    {
+      "fact_id": "routine.breakfast",
+      "time": "08:00",
+      "days": "Daily",
+      "summary_line": "Breakfast at 08:00 at the kitchen table."
+    },
+    {
+      "fact_id": "routine.lunch",
+      "time": "12:30",
+      "days": "Daily",
+      "summary_line": "Lunch at 12:30."
+    },
+    {
+      "fact_id": "routine.afternoon_rest",
+      "time": "14:30",
+      "end": "16:00",
+      "days": "Daily",
+      "summary_line": "Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel).",
+      "details": "Usually reads, then dozes."
+    },
+    {
+      "fact_id": "routine.afternoon_snack",
+      "time": "16:30",
+      "days": "Daily",
+      "summary_line": "Afternoon snack at 16:30."
+    },
+    {
+      "fact_id": "routine.supper",
+      "time": "18:00",
+      "days": "Daily",
+      "summary_line": "Supper at 18:00.",
+      "details": "Likes to help prepare supper seated at the kitchen table from about 17:30."
+    },
+    {
+      "fact_id": "routine.evening_snack",
+      "time": "20:00",
+      "days": "Daily",
+      "summary_line": "Evening snack at 20:00, often with chamomile tea."
+    },
+    {
+      "fact_id": "routine.evening_wind_down",
+      "time": "20:15",
+      "end": "21:00",
+      "days": "Daily",
+      "summary_line": "20:15-21:00 wash up, change into nightclothes and set up the bedside.",
+      "details": "Bedside: walker, cordless phone, cell phone on charger, pendant, chime button, glasses, water, reading lamp."
+    },
+    {
+      "fact_id": "routine.bedtime",
+      "time": "21:30",
+      "days": "Daily",
+      "summary_line": "Reads in bed and turns the light out at about 21:30."
+    },
+    {
+      "fact_id": "routine.night",
+      "time": "02:00",
+      "days": "Nightly",
+      "summary_line": "Usually gets up once around 02:00-03:00 to use the bathroom with her walker; uses the bedside chime if she needs help."
+    },
+    {
+      "fact_id": "routine.daughter_video_call",
+      "time": "19:00",
+      "end": "19:30",
+      "days": "Wednesday",
+      "summary_line": "Weekly video call with Leah every Wednesday at 19:00 on the tablet.",
+      "details": "Caregiver sets up the tablet in the living room at 18:55."
+    },
+    {
+      "fact_id": "routine.sunday_service",
+      "time": "10:00",
+      "days": "Sunday",
+      "summary_line": "Sunday 10:00 watches her congregation's livestreamed service; prefers quiet during it."
+    },
+    {
+      "fact_id": "routine.plant_time",
+      "time": "13:00",
+      "days": "Daily",
+      "summary_line": "Daily plant time at the kitchen window after lunch (watering on Monday and Thursday)."
+    }
+  ],
+  "preferences": [
+    {
+      "fact_id": "pref.name",
+      "summary_line": "Prefers to be called Maya, not honey or sweetie."
+    },
+    {
+      "fact_id": "pref.clothing",
+      "summary_line": "Chooses her own clothes each evening for the next day; likes elastic-waist slacks, cardigans and her non-skid slip-on sneakers.",
+      "details": "If she is tired, offer two choices rather than choosing for her."
+    },
+    {
+      "fact_id": "pref.bathing",
+      "summary_line": "Prefers morning showers on Tuesday and Friday, warm not hot, with her own lavender soap.",
+      "details": "Washes her face, chest and arms herself; wants help with her back, legs and feet; keep a towel over her shoulders and lap for privacy."
+    },
+    {
+      "fact_id": "pref.communication",
+      "summary_line": "Explain before helping and ask before touching; face her and speak at normal volume; do not rush her.",
+      "details": "She wants to be talked to, not about."
+    },
+    {
+      "fact_id": "pref.decision_making",
+      "summary_line": "Makes her own decisions and wants Leah kept informed of any change in her care."
+    },
+    {
+      "fact_id": "pref.faith",
+      "summary_line": "Unitarian Universalist; watches the Sunday 10:00 livestreamed service."
+    },
+    {
+      "fact_id": "pref.gardening",
+      "summary_line": "Gardening: African violets, a Christmas cactus and kitchen herbs (rosemary, thyme, basil) on the kitchen windowsill; plans her spring vegetable garden with seed catalogs.",
+      "details": "Her raised beds are put to bed for winter."
+    },
+    {
+      "fact_id": "pref.reading",
+      "summary_line": "Reading: mysteries and historical fiction; likes a good reading lamp and her library books on the side table."
+    },
+    {
+      "fact_id": "pref.cooking",
+      "summary_line": "Cooking: loves making family recipes and wants to help with meals while seated."
+    },
+    {
+      "fact_id": "pref.music_tv",
+      "summary_line": "Classical music radio in the morning; evening news after supper; dislikes the TV on as background noise during the day."
+    },
+    {
+      "fact_id": "pref.comfort",
+      "summary_line": "Comforts: chamomile tea, a warm throw on the recliner, photos of her grandchildren, calls with Leah and time with her plants."
+    },
+    {
+      "fact_id": "pref.distress",
+      "summary_line": "Distress triggers: being rushed, being talked about instead of to, clutter on the floor, a cold house, worry about falling at night and pain before exercise.",
+      "details": "When anxious she likes to sit by the kitchen window and talk through the plan for the day."
+    },
+    {
+      "fact_id": "pref.temperature",
+      "summary_line": "Thermostat 70 F during the day and 66 F at night with an extra blanket."
+    },
+    {
+      "fact_id": "pref.visitors",
+      "summary_line": "Welcomes Ruth's visits; prefers other visitors to call ahead."
+    },
+    {
+      "fact_id": "pref.phone",
+      "summary_line": "Keeps her own cell phone with her and charges it at the bedside at night."
+    }
+  ],
+  "household_tasks": [
+    {
+      "fact_id": "task.laundry",
+      "days": [
+        "Monday",
+        "Thursday"
+      ],
+      "time": "09:00",
+      "summary_line": "Laundry Monday (clothes and towels) and Thursday (change and wash bed linens) starting at 09:00.",
+      "details": "Washer and dryer are in the basement - caregiver only. Fragrance-free detergent; cold wash for Maya's clothes."
+    },
+    {
+      "fact_id": "task.housekeeping",
+      "days": [
+        "Daily",
+        "Wednesday",
+        "Friday"
+      ],
+      "summary_line": "Light housekeeping daily (dishes, counters, kitchen trash, make the bed, clear walkways); clean the bathroom Wednesday at 11:30; vacuum and dust the first floor Friday at 13:00.",
+      "details": "Check the refrigerator for expired food on Fridays."
+    },
+    {
+      "fact_id": "task.grocery_shopping",
+      "days": [
+        "Thursday"
+      ],
+      "time": "10:30",
+      "end": "11:30",
+      "summary_line": "Grocery shopping Thursday 10:30-11:30 from Maya's list while Ruth Okafor visits her.",
+      "details": "Make the list with Maya on Wednesday after supper. Check labels for peanuts, shellfish and sodium; no peanut products in the house."
+    },
+    {
+      "fact_id": "task.pharmacy_refills",
+      "days": [
+        "Thursday"
+      ],
+      "summary_line": "Request refills on the pharmacy refill line (781-555-0152) when 7 days of medicine remain and pick up on Thursday with the groceries.",
+      "details": "Refills are ready the next business day; the pharmacy also delivers Tuesday and Friday afternoons if ordered by noon the day before. Oxycodone cannot be refilled - call the surgeon's office. Senna-docusate has no refills left - the pharmacy will request a new prescription. Maya signed a pickup authorization for her caregivers on 2026-11-17; bring photo ID. Check each bag against the medication list and leave new bottles for the nurse's Tuesday organizer fill. Next refill requests: acetaminophen and senna-docusate by noon Thursday 2026-12-03 for Friday 2026-12-04 delivery (both run out 2026-12-11)."
+    },
+    {
+      "fact_id": "task.trash_recycling",
+      "days": [
+        "Wednesday",
+        "Thursday"
+      ],
+      "time": "19:45",
+      "summary_line": "Trash and recycling go to the curb Wednesday at 19:45 for Thursday morning pickup; bring the bins back Thursday by noon."
+    },
+    {
+      "fact_id": "task.plant_watering",
+      "days": [
+        "Monday",
+        "Thursday"
+      ],
+      "time": "13:00",
+      "summary_line": "Water the houseplants and windowsill herbs Monday and Thursday at 13:00 with Maya directing.",
+      "details": "Maya waters the windowsill herbs herself while seated."
+    },
+    {
+      "fact_id": "task.mail",
+      "days": [
+        "Daily"
+      ],
+      "summary_line": "Bring in the mail daily; Maya handles her own bills."
+    },
+    {
+      "fact_id": "task.supplies",
+      "days": [
+        "Friday"
+      ],
+      "summary_line": "Check supplies on Friday: test strips, lancets, glucose tablets, juice boxes, cold packs, toiletries; tell Leah or the nurse what is running low."
+    }
+  ],
+  "recurring_care_requirements": [
+    {
+      "fact_id": "care.morning_assist",
+      "task": "Morning get-up assistance",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "07:00"
+      ],
+      "duration_minutes": 15,
+      "summary_line": "07:00 help Maya out of bed (standby), walker within reach, to the bathroom.",
+      "related_fact_ids": [
+        "routine.wake",
+        "safety.fall_risk"
+      ]
+    },
+    {
+      "fact_id": "care.glucose_checks",
+      "task": "Blood glucose checks",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "07:15",
+        "17:45"
+      ],
+      "duration_minutes": 5,
+      "summary_line": "Remind and record fingerstick glucose at 07:15 and 17:45.",
+      "related_fact_ids": [
+        "monitor.blood_glucose"
+      ]
+    },
+    {
+      "fact_id": "care.bp_check",
+      "task": "Blood pressure check",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "07:20"
+      ],
+      "duration_minutes": 10,
+      "summary_line": "Remind and record blood pressure at 07:20 before morning medicines.",
+      "related_fact_ids": [
+        "monitor.blood_pressure"
+      ]
+    },
+    {
+      "fact_id": "care.weight",
+      "task": "Weekly weight",
+      "days": [
+        "Monday"
+      ],
+      "times": [
+        "07:25"
+      ],
+      "duration_minutes": 5,
+      "summary_line": "Monday 07:25 weight before breakfast.",
+      "related_fact_ids": [
+        "monitor.weight"
+      ]
+    },
+    {
+      "fact_id": "care.medication_reminders",
+      "task": "Medication reminders",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "07:30",
+        "08:00",
+        "14:00",
+        "18:00",
+        "20:00"
+      ],
+      "duration_minutes": 5,
+      "summary_line": "Medication reminders at 07:30 (glipizide), 08:00 (metformin, aspirin, acetaminophen, lisinopril, vitamin D3), 14:00 (acetaminophen), 18:00 (metformin, aspirin) and 20:00 (acetaminophen, simvastatin, senna-docusate).",
+      "details": "Maya takes her own medicines from the weekly organizer filled by the home health nurse; the caregiver reminds, watches and initials the reminder record. For oxycodone the caregiver records time and pain score and checks the 6-hour interval and 3-per-day limit. Aspirin stops after the evening dose on 12/15/2026. Report any missed or refused dose to the care manager the same day.",
+      "related_fact_ids": [
+        "med.glipizide",
+        "med.metformin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.lisinopril",
+        "med.vitamin_d3",
+        "med.simvastatin",
+        "med.senna_docusate",
+        "med.oxycodone"
+      ]
+    },
+    {
+      "fact_id": "care.dressing",
+      "task": "Dressing assistance",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "07:30",
+        "20:15"
+      ],
+      "duration_minutes": 20,
+      "summary_line": "Help with lower-body dressing at 07:30 and undressing at 20:15 using the reacher and sock aid; Maya chooses her clothes.",
+      "related_fact_ids": [
+        "func.katz_dressing",
+        "pref.clothing",
+        "goal.dressing"
+      ]
+    },
+    {
+      "fact_id": "care.bathing",
+      "task": "Shower assistance",
+      "days": [
+        "Tuesday",
+        "Friday"
+      ],
+      "times": [
+        "08:45"
+      ],
+      "duration_minutes": 35,
+      "summary_line": "Shower Tuesday and Friday at 08:45 on the shower chair with handheld shower; hands-on help in and out; pendant stays on; sponge bath at the sink on other days.",
+      "related_fact_ids": [
+        "func.katz_bathing",
+        "pref.bathing",
+        "safety.bathroom_equipment",
+        "goal.bathing"
+      ]
+    },
+    {
+      "fact_id": "care.breakfast_prep",
+      "task": "Breakfast preparation",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "07:40",
+        "08:00"
+      ],
+      "duration_minutes": 20,
+      "summary_line": "Prepare breakfast at 07:40 and serve at 08:00 (45-60 g carbohydrate).",
+      "related_fact_ids": [
+        "diet.consistent_carb",
+        "routine.breakfast"
+      ]
+    },
+    {
+      "fact_id": "care.lunch_prep",
+      "task": "Lunch preparation",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "12:15",
+        "12:30"
+      ],
+      "duration_minutes": 15,
+      "summary_line": "Prepare lunch at 12:15 and serve at 12:30 (45-60 g carbohydrate).",
+      "related_fact_ids": [
+        "diet.consistent_carb",
+        "routine.lunch"
+      ]
+    },
+    {
+      "fact_id": "care.supper_prep",
+      "task": "Supper preparation",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "17:15",
+        "18:00"
+      ],
+      "duration_minutes": 45,
+      "summary_line": "Start supper at 17:15 with Maya helping seated from about 17:30; serve at 18:00 (45-60 g carbohydrate).",
+      "related_fact_ids": [
+        "diet.consistent_carb",
+        "routine.supper",
+        "food.cooking_participation"
+      ]
+    },
+    {
+      "fact_id": "care.snacks",
+      "task": "Snacks",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "16:30",
+        "20:00"
+      ],
+      "duration_minutes": 10,
+      "summary_line": "Snacks at 16:30 and 20:00 (15-20 g carbohydrate each, with a protein food).",
+      "related_fact_ids": [
+        "diet.consistent_carb",
+        "diet.protein"
+      ]
+    },
+    {
+      "fact_id": "care.hydration",
+      "task": "Fluids",
+      "days": [
+        "Daily"
+      ],
+      "times": [],
+      "duration_minutes": null,
+      "summary_line": "Offer water with meals, medicines and exercise sessions; aim for 6-8 cups a day and note the total in the log.",
+      "related_fact_ids": [
+        "diet.fluids"
+      ]
+    },
+    {
+      "fact_id": "care.exercise_assistance",
+      "task": "Home exercise assistance",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "09:30",
+        "16:45"
+      ],
+      "duration_minutes": 30,
+      "summary_line": "Exercise sessions at 09:30 (Tuesday and Thursday; PT visit at 10:30 on Monday, Wednesday and Friday) and 16:45 daily; set up, count, stand by, record pain.",
+      "related_fact_ids": [
+        "pt.hep_schedule",
+        "appt.pt_home_visits"
+      ]
+    },
+    {
+      "fact_id": "care.icing_elevation",
+      "task": "Icing and elevation",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "10:00",
+        "11:30",
+        "14:30",
+        "17:10"
+      ],
+      "duration_minutes": 20,
+      "summary_line": "Ice and elevate the right knee for 20 minutes after each exercise session or PT visit (about 10:00 on Tuesday and Thursday, 11:30 on PT days, 17:10 daily) and elevate at the start of rest at 14:30.",
+      "related_fact_ids": [
+        "pt.icing",
+        "pt.elevation"
+      ]
+    },
+    {
+      "fact_id": "care.mobility_walks",
+      "task": "Practice walks",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "12:00",
+        "13:15",
+        "19:00"
+      ],
+      "duration_minutes": 10,
+      "summary_line": "Walk with Maya and her walker for 5-10 minutes at 12:00, 13:15 and 19:00 (19:35 on Wednesday after the video call).",
+      "related_fact_ids": [
+        "pt.walker_ambulation"
+      ]
+    },
+    {
+      "fact_id": "care.companionship",
+      "task": "Companionship and recreation",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "13:30"
+      ],
+      "duration_minutes": 45,
+      "summary_line": "13:30-14:15 companionship: conversation, cards, reading together, seed catalogs and recipe planning.",
+      "related_fact_ids": [
+        "pref.gardening",
+        "pref.reading",
+        "pref.cooking",
+        "goal.engagement"
+      ]
+    },
+    {
+      "fact_id": "care.video_call_setup",
+      "task": "Video call setup",
+      "days": [
+        "Wednesday"
+      ],
+      "times": [
+        "18:55"
+      ],
+      "duration_minutes": 5,
+      "summary_line": "Wednesday 18:55 set up the tablet for Leah's 19:00 video call.",
+      "related_fact_ids": [
+        "routine.daughter_video_call"
+      ]
+    },
+    {
+      "fact_id": "care.evening_routine",
+      "task": "Evening routine and checks",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "20:15"
+      ],
+      "duration_minutes": 45,
+      "summary_line": "20:15-21:00 evening routine: wash up, nightclothes, incision and calf check, ankle pumps, bedside set-up.",
+      "related_fact_ids": [
+        "routine.evening_wind_down",
+        "monitor.incision",
+        "monitor.dvt_signs"
+      ]
+    },
+    {
+      "fact_id": "care.bowel_tracking",
+      "task": "Bowel tracking",
+      "days": [
+        "Daily"
+      ],
+      "times": [],
+      "duration_minutes": null,
+      "summary_line": "Record bowel movements daily; call the nurse if none in 3 days.",
+      "related_fact_ids": [
+        "monitor.bowel"
+      ]
+    },
+    {
+      "fact_id": "care.appointment_escort",
+      "task": "Appointment escort and transportation",
+      "days": [
+        "As scheduled"
+      ],
+      "times": [],
+      "duration_minutes": null,
+      "summary_line": "Drive and accompany Maya to appointments (12/3 labs, 12/8 PCP, 12/17 eye exam, 12/21 orthopedics) with the log, medicine list and epinephrine pouch.",
+      "related_fact_ids": [
+        "appt.fasting_labs",
+        "appt.pcp_followup",
+        "appt.eye_exam",
+        "appt.ortho_6wk",
+        "safety.anaphylaxis"
+      ]
+    },
+    {
+      "fact_id": "care.organizer_check",
+      "task": "Pill organizer check",
+      "days": [
+        "Tuesday"
+      ],
+      "times": [
+        "11:30"
+      ],
+      "duration_minutes": 5,
+      "summary_line": "After the nurse's Tuesday visit, confirm the organizer is filled for the coming week and the medication box is locked.",
+      "related_fact_ids": [
+        "appt.hh_nurse_weekly"
+      ]
+    },
+    {
+      "fact_id": "care.pendant_check",
+      "task": "Medical alert pendant check",
+      "days": [
+        "Daily",
+        "First Monday of the month"
+      ],
+      "times": [
+        "07:00"
+      ],
+      "duration_minutes": 5,
+      "summary_line": "Make sure the pendant is worn every morning; test it with the monitoring center on the first Monday of each month.",
+      "related_fact_ids": [
+        "contact.medical_alert"
+      ]
+    },
+    {
+      "fact_id": "care.documentation",
+      "task": "Daily care log",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "21:00"
+      ],
+      "duration_minutes": 15,
+      "summary_line": "Complete the daily care log by 21:00 and call the care manager with any concerns.",
+      "related_fact_ids": [
+        "provider.care_manager_bellamy"
+      ]
+    },
+    {
+      "fact_id": "care.caregiver_break",
+      "task": "Caregiver break",
+      "days": [
+        "Daily"
+      ],
+      "times": [
+        "14:30"
+      ],
+      "duration_minutes": 120,
+      "summary_line": "Caregiver break 14:30-16:30 after setting Maya up for rest.",
+      "related_fact_ids": [
+        "caregiver.break",
+        "routine.afternoon_rest"
+      ]
+    },
+    {
+      "fact_id": "care.night_availability",
+      "task": "Night availability",
+      "days": [
+        "Nightly"
+      ],
+      "times": [
+        "22:00"
+      ],
+      "duration_minutes": null,
+      "summary_line": "Sleep period 22:00-06:00; respond to the bedside chime and log any night call.",
+      "related_fact_ids": [
+        "caregiver.sleep",
+        "routine.night"
+      ]
+    }
+  ],
+  "advance_directives": {
+    "code_status_fact_id": "patient.code_status",
+    "health_care_proxy": {
+      "fact_id": "advance.health_care_proxy",
+      "agent": "Leah M. Park (daughter)",
+      "agent_contact_fact_id": "contact.leah_park",
+      "alternate_agent": "Daniel Park (son-in-law)",
+      "alternate_contact_fact_id": "contact.daniel_park",
+      "executed_date": "2026-11-11",
+      "executed_at": "Wrenfield Regional Medical Center (Synthetic), Burlington, Massachusetts, on postoperative day 1, with the inpatient social worker",
+      "witnesses": [
+        "Hannah Brightwater, LICSW",
+        "Owen Castellanos, RN"
+      ],
+      "form": "Massachusetts Health Care Proxy (M.G.L. c. 201D)",
+      "limitations": "None",
+      "replaces": "Earlier health care proxy dated 2009-05-04 that named her late husband, Robert Ellison",
+      "original_location": "Red folder in the top drawer of the living-room desk",
+      "copies": [
+        "Wrenfield Regional Medical Center chart (scanned 2026-11-11)",
+        "Dr. Lindqvist (faxed by Leah 2026-11-16)",
+        "Juniper Lane Home Care client binder (2026-11-17)",
+        "Leah M. Park"
+      ],
+      "summary_line": "Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law)."
+    },
+    "molst": {
+      "fact_id": "advance.molst",
+      "form": "Massachusetts MOLST (Medical Orders for Life-Sustaining Treatment)",
+      "date_signed": "2026-10-27",
+      "clinician_fact_id": "provider.pcp_lindqvist",
+      "signed_by": "Maya R. Ellison (patient) and Grace Lindqvist, MD",
+      "section_a": "Attempt resuscitation (CPR)",
+      "section_b": "Intubate and ventilate",
+      "section_c": "Transfer to hospital",
+      "page2": {
+        "non_invasive_ventilation": "Use non-invasive ventilation",
+        "dialysis": "Use dialysis",
+        "artificial_nutrition": "Use artificial nutrition",
+        "artificial_hydration": "Use artificial hydration"
+      },
+      "location": "Original on the refrigerator door in a clear plastic sleeve; copy in the client binder",
+      "summary_line": "MOLST (signed 10/27/2026): attempt resuscitation, intubate and ventilate, transfer to hospital - original on the refrigerator door.",
+      "note": "MOLST remains valid; Massachusetts plans to move to POLST in 2027 and existing MOLST forms continue to be honored."
+    },
+    "durable_power_of_attorney": {
+      "fact_id": "advance.durable_poa",
+      "agent": "Leah M. Park",
+      "executed_date": "2021-03-15",
+      "scope": "Financial matters only (not health care)"
+    }
+  },
+  "documents": [
+    {
+      "doc_id": "discharge_summary",
+      "filename": "01_hospital_discharge_summary.pdf",
+      "title": "Hospital Discharge Summary - Right Total Knee Arthroplasty",
+      "category": "hospital_discharge_summary",
+      "document_date": "2026-11-12",
+      "author_org": "Wrenfield Regional Medical Center (Synthetic)",
+      "author_person": "Erin Galloway, PA-C (attending: Marcus T. Feldhaus, MD)",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.phone",
+        "patient.code_status",
+        "patient.height_weight",
+        "patient.payer",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.tka_aftercare",
+        "condition.postop_anemia",
+        "condition.vitd_insufficiency",
+        "history.right_tka",
+        "history.hospital_course",
+        "history.labs_postop",
+        "history.preop_visit",
+        "history.other_surgeries",
+        "history.social",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "pt.weight_bearing",
+        "pt.precautions",
+        "pt.icing",
+        "monitor.incision",
+        "safety.dvt_pe",
+        "safety.bleeding_aspirin",
+        "safety.incision_infection",
+        "safety.opioid",
+        "appt.postop_2wk",
+        "appt.ortho_6wk",
+        "func.dme",
+        "func.cognition",
+        "advance.health_care_proxy",
+        "advance.molst",
+        "history.immunizations",
+        "provider.ortho_feldhaus",
+        "provider.ortho_pa_galloway",
+        "provider.pcp_lindqvist",
+        "provider.home_health_thistlewood",
+        "provider.hospital_wrenfield",
+        "provider.pharmacy_cobblestone"
+      ],
+      "notes": "Discharge medication list marks aspirin, acetaminophen, oxycodone and senna-docusate as NEW and metformin/glipizide as RESUMED."
+    },
+    {
+      "doc_id": "home_health_485",
+      "filename": "02_cms485_home_health_plan_of_care.pdf",
+      "title": "Home Health Certification and Plan of Care (CMS-485)",
+      "category": "home_health_plan_of_care",
+      "document_date": "2026-11-13",
+      "author_org": "Thistlewood Home Health (Synthetic)",
+      "author_person": "Denise Carvalho, RN (certifying physician: Marcus T. Feldhaus, MD)",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": {
+        "name": "Form CMS-485 Home Health Certification and Plan of Care (OMB No. 0938-0357)",
+        "source_url": "https://vamedicaid.dmas.virginia.gov/sites/default/files/2021-12/CMS-485.pdf"
+      },
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.payer",
+        "condition.tka_aftercare",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.postop_anemia",
+        "history.right_tka",
+        "history.home_health_episode",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "func.dme",
+        "func.mobility",
+        "func.cognition",
+        "safety.fall_risk",
+        "safety.bleeding_aspirin",
+        "safety.hypoglycemia",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "pt.plan",
+        "pt.weight_bearing",
+        "pt.precautions",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "monitor.incision",
+        "monitor.pain",
+        "goal.knee_rom",
+        "goal.ambulation",
+        "goal.stairs",
+        "goal.no_falls",
+        "goal.incision",
+        "provider.ortho_feldhaus",
+        "provider.home_health_thistlewood",
+        "provider.rn_carvalho"
+      ],
+      "notes": "SOC 11/13/2026; certification period 11/13/2026 to 01/11/2027; orders SN 1W9 and PT eval + 3W5. Source URL is a .gov-hosted copy; the official-forms worker should confirm and record the URL actually used."
+    },
+    {
+      "doc_id": "appointment_letter",
+      "filename": "03_upcoming_appointments_scanned.pdf",
+      "title": "Upcoming Appointments Letter and Appointment Card",
+      "category": "appointment_letter",
+      "document_date": "2026-11-19",
+      "author_org": "Pleasant Ridge Primary Care (Synthetic)",
+      "author_person": "Grace Lindqvist, MD",
+      "scanned": true,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "appt.fasting_labs",
+        "appt.pcp_followup",
+        "appt.eye_exam",
+        "appt.ortho_6wk",
+        "provider.pcp_lindqvist",
+        "provider.lab_wrenfield",
+        "provider.eye_farouk",
+        "provider.ortho_feldhaus"
+      ],
+      "notes": "Page 1: PCP letter with the fasting lab instructions (exact prescriber wording in appt.fasting_labs.prescriber_instructions), PCP follow-up and eye exam. Page 2: orthopedic appointment reminder card for the 6-week visit."
+    },
+    {
+      "doc_id": "medication_profile",
+      "filename": "04_medication_profile.pdf",
+      "title": "Pharmacy Patient Medication Profile",
+      "category": "medication_list",
+      "document_date": "2026-11-25",
+      "author_org": "Cobblestone Community Pharmacy (Synthetic)",
+      "author_person": "Alan Mercer, RPh",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.phone",
+        "patient.payer",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "provider.pharmacy_cobblestone",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus"
+      ]
+    },
+    {
+      "doc_id": "mar_december",
+      "filename": "05_medication_administration_record_dec2026.pdf",
+      "title": "Medication Administration Record - December 2026 (self-administration with caregiver reminders)",
+      "category": "medication_administration_record",
+      "document_date": "2026-11-27",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.code_status",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "appt.fasting_labs",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "safety.opioid",
+        "safety.acetaminophen_limit",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus",
+        "provider.pharmacy_cobblestone",
+        "caregiver.profile"
+      ],
+      "notes": "Aspirin rows end after the 18:00 dose on 12/15. 12/3 row notes glipizide and metformin held until after the fasting draw, then taken with breakfast."
+    },
+    {
+      "doc_id": "pharmacy_labels",
+      "filename": "06_pharmacy_labels_photo.jpg",
+      "title": "Photo of Prescription Bottle Labels",
+      "category": "pharmacy_label",
+      "document_date": "2026-11-27",
+      "author_org": "Cobblestone Community Pharmacy (Synthetic)",
+      "author_person": "Alan Mercer, RPh",
+      "scanned": true,
+      "media_type": "image/jpeg",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "provider.pharmacy_cobblestone",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate"
+      ],
+      "notes": "Photo taken 2026-11-27 of eight prescription bottles; each label shows the fill date, Rx number, quantity, refills and auxiliary stickers."
+    },
+    {
+      "doc_id": "pt_home_exercise_program",
+      "filename": "07_pt_home_exercise_program.pdf",
+      "title": "Home Exercise Program - Right Total Knee Arthroplasty",
+      "category": "therapy_plan",
+      "document_date": "2026-11-23",
+      "author_org": "Thistlewood Home Health (Synthetic)",
+      "author_person": "Rachel Nwosu, PT, DPT",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "pt.plan",
+        "pt.weight_bearing",
+        "pt.hep_schedule",
+        "pt.walker_ambulation",
+        "pt.icing",
+        "pt.elevation",
+        "pt.precautions",
+        "pt.stairs",
+        "pt.ankle_pumps",
+        "pt.quad_sets",
+        "pt.glute_sets",
+        "pt.heel_slides",
+        "pt.short_arc_quads",
+        "pt.straight_leg_raises",
+        "pt.seated_knee_flexion",
+        "pt.heel_prop",
+        "appt.pt_home_visits",
+        "goal.knee_rom",
+        "goal.ambulation",
+        "goal.stairs",
+        "monitor.pain",
+        "safety.dvt_pe",
+        "safety.fall_risk",
+        "provider.pt_nwosu",
+        "provider.home_health_thistlewood"
+      ]
+    },
+    {
+      "doc_id": "dietitian_plan",
+      "filename": "08_dietitian_nutrition_plan.pdf",
+      "title": "Medical Nutrition Therapy Plan",
+      "category": "nutrition_plan",
+      "document_date": "2026-11-18",
+      "author_org": "Wrenfield Regional Medical Center Outpatient Nutrition (Synthetic)",
+      "author_person": "Teresa Molloy, MS, RD, LDN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.height_weight",
+        "condition.t2dm",
+        "condition.htn",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.no_potassium_salt_substitutes",
+        "diet.no_grapefruit_juice",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "diet.allergen_cross_contact",
+        "diet.fluids",
+        "diet.protein",
+        "diet.fiber",
+        "diet.alcohol",
+        "diet.texture",
+        "diet.sample_menu",
+        "food.oatmeal",
+        "food.eggs",
+        "food.greek_yogurt",
+        "food.roast_chicken",
+        "food.lentil_soup",
+        "food.garden_vegetables",
+        "food.apple_cheddar",
+        "food.chamomile_tea",
+        "food.coffee",
+        "food.dark_chocolate",
+        "food.dislike_liver",
+        "food.dislike_okra",
+        "food.dislike_spicy",
+        "food.dislike_lamb",
+        "food.dislike_canned_vegetables",
+        "food.dislike_diet_soda",
+        "food.cooking_participation",
+        "med.glipizide",
+        "med.metformin",
+        "med.lisinopril",
+        "med.simvastatin",
+        "safety.hypoglycemia",
+        "monitor.blood_glucose",
+        "routine.breakfast",
+        "routine.lunch",
+        "routine.supper",
+        "routine.afternoon_snack",
+        "routine.evening_snack",
+        "appt.dietitian_followup",
+        "goal.nutrition",
+        "provider.dietitian_molloy",
+        "provider.pcp_lindqvist"
+      ]
+    },
+    {
+      "doc_id": "home_safety_assessment",
+      "filename": "09_home_safety_assessment.pdf",
+      "title": "Home Safety Assessment",
+      "category": "safety_assessment",
+      "document_date": "2026-11-17",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.living_situation",
+        "safety.home_layout",
+        "safety.home_steps",
+        "safety.bathroom_equipment",
+        "safety.lighting",
+        "safety.smoke_co",
+        "safety.rugs_cords",
+        "safety.home_recommendations",
+        "safety.winter",
+        "safety.fall_risk",
+        "safety.emergency_plan",
+        "func.morse_history_of_falling",
+        "func.morse_secondary_diagnosis",
+        "func.morse_ambulatory_aid",
+        "func.morse_iv_access",
+        "func.morse_gait",
+        "func.morse_mental_status",
+        "func.morse_total",
+        "func.mobility",
+        "func.dme",
+        "func.vision",
+        "contact.medical_alert",
+        "pt.precautions",
+        "pt.stairs"
+      ]
+    },
+    {
+      "doc_id": "client_intake",
+      "filename": "10_client_intake_form.pdf",
+      "title": "Client Intake Form",
+      "category": "intake",
+      "document_date": "2026-11-16",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.phone",
+        "patient.living_situation",
+        "patient.payer",
+        "patient.code_status",
+        "patient.height_weight",
+        "contact.leah_park",
+        "contact.ruth_okafor",
+        "contact.daniel_park",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.tka_aftercare",
+        "condition.postop_anemia",
+        "condition.vitd_insufficiency",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "history.right_tka",
+        "history.hospital_course",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "func.mobility",
+        "func.cognition",
+        "agency.service_terms",
+        "advance.health_care_proxy",
+        "advance.durable_poa",
+        "history.immunizations",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus",
+        "provider.home_health_thistlewood",
+        "provider.pharmacy_cobblestone",
+        "provider.hospital_wrenfield"
+      ]
+    },
+    {
+      "doc_id": "needs_assessment",
+      "filename": "11_initial_needs_assessment.pdf",
+      "title": "Initial Needs Assessment",
+      "category": "assessment",
+      "document_date": "2026-11-17",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.living_situation",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.tka_aftercare",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "func.mobility",
+        "func.cognition",
+        "func.vision",
+        "func.hearing",
+        "func.continence",
+        "func.skin",
+        "func.swallowing",
+        "func.communication",
+        "func.katz_total",
+        "func.lawton_total",
+        "func.morse_total",
+        "safety.fall_risk",
+        "history.falls",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "pt.plan",
+        "routine.wake",
+        "routine.bedtime",
+        "routine.afternoon_rest",
+        "pref.bathing",
+        "pref.clothing",
+        "contact.leah_park",
+        "contact.ruth_okafor",
+        "advance.health_care_proxy"
+      ]
+    },
+    {
+      "doc_id": "adl_iadl_assessment",
+      "filename": "12_adl_iadl_assessment_katz_lawton.pdf",
+      "title": "ADL/IADL Assessment - Katz Index and Lawton IADL Scale",
+      "category": "functional_assessment",
+      "document_date": "2026-11-17",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "func.katz_bathing",
+        "func.katz_dressing",
+        "func.katz_toileting",
+        "func.katz_transferring",
+        "func.katz_continence",
+        "func.katz_feeding",
+        "func.katz_total",
+        "func.lawton_telephone",
+        "func.lawton_shopping",
+        "func.lawton_food_preparation",
+        "func.lawton_housekeeping",
+        "func.lawton_laundry",
+        "func.lawton_transportation",
+        "func.lawton_medications",
+        "func.lawton_finances",
+        "func.lawton_total",
+        "func.mobility",
+        "func.cognition",
+        "goal.dressing",
+        "goal.bathing"
+      ]
+    },
+    {
+      "doc_id": "emergency_info",
+      "filename": "13_emergency_information_sheet.pdf",
+      "title": "Emergency Information Sheet",
+      "category": "emergency_information",
+      "document_date": "2026-11-25",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.phone",
+        "patient.code_status",
+        "patient.height_weight",
+        "patient.payer",
+        "contact.leah_park",
+        "contact.ruth_okafor",
+        "contact.daniel_park",
+        "contact.medical_alert",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.tka_aftercare",
+        "condition.postop_anemia",
+        "condition.vitd_insufficiency",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "advance.health_care_proxy",
+        "advance.molst",
+        "safety.anaphylaxis",
+        "safety.hypoglycemia",
+        "safety.dvt_pe",
+        "safety.emergency_plan",
+        "func.cognition",
+        "func.mobility",
+        "func.hearing",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus",
+        "provider.hospital_wrenfield",
+        "provider.pharmacy_cobblestone",
+        "provider.home_health_thistlewood",
+        "provider.care_manager_bellamy",
+        "agency.juniper_lane"
+      ]
+    },
+    {
+      "doc_id": "plan_of_care",
+      "filename": "14_individualized_plan_of_care.pdf",
+      "title": "Individualized Plan of Care",
+      "category": "care_plan",
+      "document_date": "2026-11-23",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.code_status",
+        "patient.living_situation",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.tka_aftercare",
+        "condition.postop_anemia",
+        "condition.vitd_insufficiency",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.no_potassium_salt_substitutes",
+        "diet.no_grapefruit_juice",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "diet.allergen_cross_contact",
+        "diet.fluids",
+        "diet.protein",
+        "diet.fiber",
+        "diet.alcohol",
+        "diet.texture",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "monitor.pain",
+        "monitor.incision",
+        "monitor.dvt_signs",
+        "monitor.bowel",
+        "monitor.weight",
+        "pt.plan",
+        "pt.weight_bearing",
+        "pt.hep_schedule",
+        "pt.walker_ambulation",
+        "pt.icing",
+        "pt.elevation",
+        "pt.precautions",
+        "pt.stairs",
+        "pt.ankle_pumps",
+        "pt.quad_sets",
+        "pt.glute_sets",
+        "pt.heel_slides",
+        "pt.short_arc_quads",
+        "pt.straight_leg_raises",
+        "pt.seated_knee_flexion",
+        "pt.heel_prop",
+        "appt.hh_nurse_weekly",
+        "appt.pt_home_visits",
+        "appt.fasting_labs",
+        "appt.pcp_followup",
+        "appt.care_manager_visit",
+        "appt.dietitian_followup",
+        "appt.eye_exam",
+        "appt.ortho_6wk",
+        "goal.knee_rom",
+        "goal.ambulation",
+        "goal.stairs",
+        "goal.no_falls",
+        "goal.glucose",
+        "goal.blood_pressure",
+        "goal.pain",
+        "goal.incision",
+        "goal.vte_course",
+        "goal.medication_adherence",
+        "goal.dressing",
+        "goal.bathing",
+        "goal.nutrition",
+        "goal.bowel",
+        "goal.engagement",
+        "safety.fall_risk",
+        "safety.bleeding_aspirin",
+        "safety.hypoglycemia",
+        "safety.incision_infection",
+        "safety.dvt_pe",
+        "safety.opioid",
+        "safety.anaphylaxis",
+        "safety.acetaminophen_limit",
+        "safety.emergency_plan",
+        "care.morning_assist",
+        "care.glucose_checks",
+        "care.bp_check",
+        "care.weight",
+        "care.medication_reminders",
+        "care.dressing",
+        "care.bathing",
+        "care.breakfast_prep",
+        "care.lunch_prep",
+        "care.supper_prep",
+        "care.snacks",
+        "care.hydration",
+        "care.exercise_assistance",
+        "care.icing_elevation",
+        "care.mobility_walks",
+        "care.companionship",
+        "care.video_call_setup",
+        "care.evening_routine",
+        "care.bowel_tracking",
+        "care.appointment_escort",
+        "care.organizer_check",
+        "care.pendant_check",
+        "care.documentation",
+        "care.caregiver_break",
+        "care.night_availability",
+        "caregiver.profile",
+        "caregiver.duty_hours",
+        "caregiver.break",
+        "caregiver.sleep",
+        "caregiver.days_off",
+        "routine.wake",
+        "routine.breakfast",
+        "routine.lunch",
+        "routine.afternoon_rest",
+        "routine.supper",
+        "routine.bedtime",
+        "routine.daughter_video_call",
+        "pref.name",
+        "pref.communication",
+        "pref.bathing",
+        "pref.clothing",
+        "pref.distress",
+        "pref.comfort",
+        "advance.health_care_proxy",
+        "contact.leah_park",
+        "contact.ruth_okafor",
+        "provider.care_manager_bellamy",
+        "agency.juniper_lane",
+        "safety.infection_control"
+      ]
+    },
+    {
+      "doc_id": "assignment_sheet",
+      "filename": "15_caregiver_assignment_sheet.pdf",
+      "title": "Caregiver Assignment Sheet (effective 2026-11-30)",
+      "category": "caregiver_schedule",
+      "document_date": "2026-11-25",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "caregiver.profile",
+        "caregiver.duty_hours",
+        "caregiver.break",
+        "caregiver.sleep",
+        "caregiver.days_off",
+        "caregiver.weekend_relief",
+        "care.morning_assist",
+        "care.glucose_checks",
+        "care.bp_check",
+        "care.weight",
+        "care.medication_reminders",
+        "care.dressing",
+        "care.bathing",
+        "care.breakfast_prep",
+        "care.lunch_prep",
+        "care.supper_prep",
+        "care.snacks",
+        "care.hydration",
+        "care.exercise_assistance",
+        "care.icing_elevation",
+        "care.mobility_walks",
+        "care.companionship",
+        "care.video_call_setup",
+        "care.evening_routine",
+        "care.bowel_tracking",
+        "care.appointment_escort",
+        "care.organizer_check",
+        "care.pendant_check",
+        "care.documentation",
+        "care.caregiver_break",
+        "care.night_availability",
+        "task.laundry",
+        "task.housekeeping",
+        "task.grocery_shopping",
+        "task.pharmacy_refills",
+        "task.trash_recycling",
+        "task.plant_watering",
+        "task.mail",
+        "task.supplies",
+        "med.glipizide",
+        "med.metformin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.lisinopril",
+        "med.vitamin_d3",
+        "med.simvastatin",
+        "med.senna_docusate",
+        "med.oxycodone",
+        "med.epinephrine",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "pt.hep_schedule",
+        "pt.icing",
+        "pt.walker_ambulation",
+        "pt.precautions",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "diet.consistent_carb",
+        "diet.sodium_2000",
+        "diet.peanut_free",
+        "diet.shellfish_free",
+        "appt.hh_nurse_weekly",
+        "appt.pt_home_visits",
+        "appt.fasting_labs",
+        "appt.pcp_followup",
+        "appt.care_manager_visit",
+        "appt.dietitian_followup",
+        "appt.eye_exam",
+        "appt.ortho_6wk",
+        "routine.daughter_video_call",
+        "routine.afternoon_rest",
+        "routine.bedtime",
+        "patient.identity",
+        "patient.address",
+        "contact.leah_park",
+        "contact.ruth_okafor",
+        "provider.care_manager_bellamy",
+        "agency.juniper_lane"
+      ]
+    },
+    {
+      "doc_id": "preferences_profile",
+      "filename": "16_client_preferences_profile.pdf",
+      "title": "Client Preferences Profile",
+      "category": "preferences",
+      "document_date": "2026-11-17",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.living_situation",
+        "pref.name",
+        "pref.clothing",
+        "pref.bathing",
+        "pref.communication",
+        "pref.decision_making",
+        "pref.faith",
+        "pref.gardening",
+        "pref.reading",
+        "pref.cooking",
+        "pref.music_tv",
+        "pref.comfort",
+        "pref.distress",
+        "pref.temperature",
+        "pref.visitors",
+        "pref.phone",
+        "routine.wake",
+        "routine.morning_hygiene",
+        "routine.breakfast",
+        "routine.lunch",
+        "routine.afternoon_rest",
+        "routine.afternoon_snack",
+        "routine.supper",
+        "routine.evening_snack",
+        "routine.evening_wind_down",
+        "routine.bedtime",
+        "routine.night",
+        "routine.daughter_video_call",
+        "routine.sunday_service",
+        "routine.plant_time",
+        "food.oatmeal",
+        "food.eggs",
+        "food.greek_yogurt",
+        "food.roast_chicken",
+        "food.lentil_soup",
+        "food.garden_vegetables",
+        "food.apple_cheddar",
+        "food.chamomile_tea",
+        "food.coffee",
+        "food.dark_chocolate",
+        "food.dislike_liver",
+        "food.dislike_okra",
+        "food.dislike_spicy",
+        "food.dislike_lamb",
+        "food.dislike_canned_vegetables",
+        "food.dislike_diet_soda",
+        "food.cooking_participation"
+      ]
+    },
+    {
+      "doc_id": "cdc_complete_care_plan",
+      "filename": "17_cdc_complete_care_plan.pdf",
+      "title": "CDC Complete Care Plan",
+      "category": "care_plan",
+      "document_date": "2026-11-22",
+      "author_org": "Family caregiver",
+      "author_person": "Leah M. Park (daughter)",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": {
+        "name": "CDC Complete Care Plan (caregiving care plan form)",
+        "source_url": "https://www.cdc.gov/caregiving/media/pdfs/Complete-Care-Plan-Form-5081.pdf"
+      },
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.phone",
+        "patient.payer",
+        "patient.code_status",
+        "contact.leah_park",
+        "contact.ruth_okafor",
+        "contact.daniel_park",
+        "condition.t2dm",
+        "condition.htn",
+        "condition.oa",
+        "condition.tka_aftercare",
+        "condition.postop_anemia",
+        "condition.vitd_insufficiency",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "med.metformin",
+        "med.glipizide",
+        "med.lisinopril",
+        "med.simvastatin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.oxycodone",
+        "med.senna_docusate",
+        "med.vitamin_d3",
+        "med.epinephrine",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus",
+        "provider.home_health_thistlewood",
+        "provider.dietitian_molloy",
+        "provider.pharmacy_cobblestone",
+        "provider.eye_farouk",
+        "provider.hospital_wrenfield",
+        "provider.care_manager_bellamy",
+        "advance.health_care_proxy",
+        "advance.molst",
+        "advance.durable_poa",
+        "routine.wake",
+        "routine.breakfast",
+        "routine.lunch",
+        "routine.afternoon_rest",
+        "routine.supper",
+        "routine.bedtime",
+        "appt.fasting_labs",
+        "appt.pcp_followup",
+        "appt.ortho_6wk"
+      ],
+      "notes": "Filled in by hand-style overlay by Leah on 2026-11-22. The cdc.gov PDF link is the one on https://www.cdc.gov/caregiving/guidelines/index.html; the official-forms worker should confirm the downloaded copy and record it."
+    },
+    {
+      "doc_id": "service_agreement",
+      "filename": "18_client_service_agreement.pdf",
+      "title": "Client Service Agreement",
+      "category": "service_agreement",
+      "document_date": "2026-11-17",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.payer",
+        "agency.juniper_lane",
+        "agency.service_terms",
+        "agency.interim_hourly_service",
+        "caregiver.duty_hours",
+        "caregiver.break",
+        "caregiver.sleep",
+        "caregiver.days_off",
+        "caregiver.weekend_relief",
+        "contact.leah_park",
+        "provider.care_manager_bellamy"
+      ],
+      "notes": "Signed before a caregiver was named; schedule terms only. Jordan Alvarez was assigned on 2026-11-20."
+    },
+    {
+      "doc_id": "consent_release",
+      "filename": "19_consent_and_release_forms.pdf",
+      "title": "Consent and Release Forms",
+      "category": "consent",
+      "document_date": "2026-11-17",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "agency.juniper_lane",
+        "contact.leah_park",
+        "contact.daniel_park",
+        "provider.pcp_lindqvist",
+        "provider.ortho_feldhaus",
+        "provider.home_health_thistlewood",
+        "provider.pharmacy_cobblestone",
+        "care.medication_reminders",
+        "task.pharmacy_refills",
+        "care.appointment_escort"
+      ],
+      "notes": "Consent to services, HIPAA authorization to share information with listed family and providers, consent for medication reminders (self-administration), pharmacy pickup authorization, transportation consent."
+    },
+    {
+      "doc_id": "advance_directive",
+      "filename": "20_health_care_proxy_and_molst.pdf",
+      "title": "Massachusetts Health Care Proxy and MOLST",
+      "category": "advance_directive",
+      "document_date": "2026-11-11",
+      "author_org": "Maya R. Ellison (principal)",
+      "author_person": "Maya R. Ellison; MOLST clinician Grace Lindqvist, MD",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": {
+        "name": "Massachusetts Health Care Proxy form",
+        "source_url": "https://www.mass.gov/doc/download-the-massachusetts-healthcare-proxy-form/download"
+      },
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "patient.code_status",
+        "advance.health_care_proxy",
+        "advance.molst",
+        "contact.leah_park",
+        "contact.daniel_park",
+        "provider.pcp_lindqvist"
+      ],
+      "notes": "Health care proxy executed 2026-11-11 in the hospital (official mass.gov form). The MOLST pages (signed 2026-10-27) are reproduced in the packet's own layout with a citation line."
+    },
+    {
+      "doc_id": "shift_notes",
+      "filename": "21_previous_shift_notes_scanned.pdf",
+      "title": "Previous Shift Notes (interim hourly visits)",
+      "category": "shift_notes",
+      "document_date": "2026-11-27",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Patrice Dumont, HHA",
+      "scanned": true,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "agency.interim_hourly_service",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "monitor.pain",
+        "monitor.bowel",
+        "med.oxycodone",
+        "appt.pt_home_visits",
+        "history.postop_2wk_visit",
+        "pt.icing",
+        "pt.quad_sets",
+        "pt.heel_slides",
+        "pt.walker_ambulation",
+        "food.oatmeal",
+        "food.lentil_soup"
+      ],
+      "notes": "Handwritten-style notes for visits on 2026-11-23, 11-24, 11-25 and 11-27 (no visit 11-26). Glucose and BP values come from monitor.*.recent_readings as copied from Leah's log; pain and oxycodone use from monitor.pain.recent."
+    },
+    {
+      "doc_id": "daily_care_log_template",
+      "filename": "22_daily_care_log_template.pdf",
+      "title": "Daily Care Log",
+      "category": "care_log",
+      "document_date": "2026-11-27",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.code_status",
+        "caregiver.profile",
+        "allergy.peanut",
+        "allergy.shellfish",
+        "allergy.penicillin",
+        "monitor.blood_glucose",
+        "monitor.blood_pressure",
+        "monitor.pain",
+        "monitor.bowel",
+        "monitor.incision",
+        "monitor.dvt_signs",
+        "monitor.weight",
+        "med.glipizide",
+        "med.metformin",
+        "med.aspirin",
+        "med.acetaminophen",
+        "med.lisinopril",
+        "med.vitamin_d3",
+        "med.simvastatin",
+        "med.senna_docusate",
+        "med.oxycodone",
+        "pt.hep_schedule",
+        "pt.icing",
+        "pt.walker_ambulation",
+        "diet.fluids",
+        "diet.consistent_carb",
+        "care.breakfast_prep",
+        "care.lunch_prep",
+        "care.supper_prep",
+        "care.snacks",
+        "care.hydration",
+        "care.exercise_assistance",
+        "care.mobility_walks",
+        "care.documentation"
+      ],
+      "notes": "Blank daily log prefilled with the schedule rows (times) and checklists."
+    },
+    {
+      "doc_id": "incident_report_form",
+      "filename": "23_incident_report_form.pdf",
+      "title": "Incident Report Form",
+      "category": "incident_report",
+      "document_date": "2026-11-27",
+      "author_org": "Juniper Lane Home Care (Synthetic)",
+      "author_person": "Monique Bellamy, RN",
+      "scanned": false,
+      "media_type": "application/pdf",
+      "official_form": null,
+      "facts": [
+        "patient.identity",
+        "patient.address",
+        "agency.juniper_lane",
+        "provider.care_manager_bellamy",
+        "contact.leah_park",
+        "caregiver.profile",
+        "safety.fall_risk"
+      ],
+      "notes": "Blank agency incident report with client header prefilled."
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+  "document_id": "emergency_info",
+  "filename": "13_emergency_information_sheet.pdf",
+  "title": "Emergency Information Sheet",
+  "category": "emergency_information",
+  "document_date": "2026-11-25",
+  "author": "Monique Bellamy, RN, Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 1,
+      "quote": "Juniper Lane Home Care (Synthetic) | 1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Office 781-555-0160 | 24-hour on-call 781-555-0161",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)",
+        "address": "1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+        "phone": "781-555-0160",
+        "after_hours_on_call": "781-555-0161"
+      }
+    },
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Name Maya R. Ellison (goes by Maya) Date of birth 03/14/1948 (age 78)",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "preferred_name": "Maya",
+        "dob": "1948-03-14",
+        "age": 78,
+        "sex": "Female"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Address 47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476",
+        "cross_streets": "Between Larkhill Avenue and Tannery Brook Road"
+      }
+    },
+    {
+      "fact_id": "patient.phone",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Home phone 781-555-0119",
+      "fields": {
+        "home": "781-555-0119",
+        "mobile": "781-555-0118"
+      }
+    },
+    {
+      "fact_id": "patient.height_weight",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Height / weight 5 ft 4 in (163 cm); 168 lb (76.2 kg) on 11/13/2026",
+      "fields": {
+        "height": "5 ft 4 in (163 cm)",
+        "weight": "168 lb (76.2 kg)",
+        "weight_date": "2026-11-13"
+      }
+    },
+    {
+      "fact_id": "patient.payer",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Insurance Original Medicare Part A and Part B - SYN-MBI-00-0482 (synthetic)",
+      "fields": {
+        "primary": "Original Medicare Part A and Part B",
+        "medicare_number": "SYN-MBI-00-0482 (synthetic)",
+        "supplement": "Medigap Plan G - Harborlight Mutual (Synthetic)"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "patient",
+      "page": 1,
+      "quote": "CODE STATUS: FULL CODE Attempt CPR; intubation and ventilation acceptable; transfer to hospital",
+      "fields": {
+        "value": "Full Code",
+        "detail": "Attempt CPR; intubation and ventilation acceptable; transfer to hospital",
+        "molst_signed": "2026-10-27"
+      }
+    },
+    {
+      "fact_id": "advance.molst",
+      "entity": "advance_directive",
+      "page": 1,
+      "quote": "MOLST (signed 10/27/2026): attempt resuscitation, intubate and ventilate, transfer to hospital - original on the refrigerator door.",
+      "fields": {
+        "date_signed": "2026-10-27",
+        "section_a": "Attempt resuscitation (CPR)",
+        "section_b": "Intubate and ventilate",
+        "section_c": "Transfer to hospital",
+        "location": "Original on the refrigerator door"
+      }
+    },
+    {
+      "fact_id": "advance.health_care_proxy",
+      "entity": "advance_directive",
+      "page": 1,
+      "quote": "Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).",
+      "fields": {
+        "agent": "Leah M. Park (daughter)",
+        "agent_phone": "919-555-0143",
+        "alternate_agent": "Daniel Park (son-in-law)"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "type": "food",
+        "severity": "Severe",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "type": "food",
+        "severity": "Moderate",
+        "reaction": "Hives and vomiting (2009)"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "type": "medication",
+        "severity": "Moderate",
+        "reaction": "Hives (generalized itchy rash) in the 1970s"
+      }
+    },
+    {
+      "fact_id": "safety.anaphylaxis",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Anaphylaxis: give the epinephrine auto-injector into the outer thigh, call 911, lie her down with legs raised (sit up if breathing is hard); second dose after 5 minutes if not improving.",
+      "fields": {
+        "epinephrine_dose": "0.3 mg",
+        "second_dose_after_minutes": 5,
+        "call_911": true
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Type 2 diabetes mellitus without complications (since 2016)",
+      "fields": {
+        "name": "Type 2 diabetes mellitus without complications",
+        "icd10": "E11.9",
+        "onset": "2016",
+        "status": "Chronic, controlled"
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Essential (primary) hypertension (since 2012)",
+      "fields": {
+        "name": "Essential (primary) hypertension",
+        "icd10": "I10",
+        "onset": "2012",
+        "status": "Chronic, controlled"
+      }
+    },
+    {
+      "fact_id": "condition.tka_aftercare",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Aftercare following right total knee arthroplasty (surgery 11/10/2026)",
+      "fields": {
+        "name": "Aftercare following right total knee arthroplasty",
+        "icd10": [
+          "Z47.1",
+          "Z96.651"
+        ],
+        "onset": "2026-11-10",
+        "status": "Active - home rehabilitation"
+      }
+    },
+    {
+      "fact_id": "condition.postop_anemia",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Acute postoperative blood loss anemia, mild (resolving)",
+      "fields": {
+        "name": "Acute postoperative blood loss anemia, mild",
+        "icd10": "D62",
+        "onset": "2026-11-11",
+        "status": "Resolving"
+      }
+    },
+    {
+      "fact_id": "condition.oa",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Primary osteoarthritis of the left knee and both hands",
+      "fields": {
+        "name": "Primary osteoarthritis of the left knee and both hands",
+        "icd10": [
+          "M17.12",
+          "M19.041",
+          "M19.042"
+        ],
+        "onset": "2018",
+        "status": "Chronic"
+      }
+    },
+    {
+      "fact_id": "condition.vitd_insufficiency",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Vitamin D insufficiency (history)",
+      "fields": {
+        "name": "Vitamin D insufficiency (history)",
+        "icd10": "E55.9",
+        "onset": "2020",
+        "status": "Treated with daily supplement"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metformin 500 mg tablet 500 mg (1 tablet) by mouth 08:00, 18:00",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "prn": false,
+        "frequency": "twice daily with breakfast and supper"
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Glipizide 5 mg tablet 2.5 mg (1/2 tablet) by mouth 07:30",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "dose": "2.5 mg (1/2 tablet)",
+        "route": "by mouth",
+        "times": [
+          "07:30"
+        ],
+        "prn": false,
+        "frequency": "once daily, 30 minutes before breakfast"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Lisinopril 10 mg tablet 10 mg (1 tablet) by mouth 08:00",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "dose": "10 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00"
+        ],
+        "prn": false,
+        "frequency": "once daily in the morning"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Simvastatin 20 mg tablet 20 mg (1 tablet) by mouth 20:00",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "dose": "20 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "20:00"
+        ],
+        "prn": false,
+        "frequency": "once daily in the evening"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Aspirin 81 mg delayed-release tablet 81 mg (1 tablet) by mouth 08:00, 18:00 - last dose 12/15/2026 PM",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "dose": "81 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "prn": false,
+        "frequency": "twice daily with breakfast and supper",
+        "end_date": "2026-12-15"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Acetaminophen 500 mg tablet 1,000 mg (2 tablets) by mouth 08:00, 14:00, 20:00",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "1,000 mg (2 tablets)",
+        "route": "by mouth",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ],
+        "prn": false,
+        "frequency": "three times daily (scheduled)"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Oxycodone 5 mg tablet 5 mg (1 tablet) by mouth Every 6 h as needed (max 3 in 24 h)",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "dose": "5 mg (1 tablet)",
+        "route": "by mouth",
+        "times": [],
+        "prn": true,
+        "frequency": "every 6 hours as needed for severe pain",
+        "max_doses_per_day": 3
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Sennosides 8.6 mg / docusate sodium 50 mg tablet 2 tablets by mouth 20:00",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "dose": "2 tablets",
+        "route": "by mouth",
+        "times": [
+          "20:00"
+        ],
+        "prn": false,
+        "frequency": "once daily at bedtime (evening medicines)"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet 1,000 units (1 tablet) by mouth 08:00",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "dose": "1,000 units (1 tablet)",
+        "route": "by mouth",
+        "times": [
+          "08:00"
+        ],
+        "prn": false,
+        "frequency": "once daily with breakfast"
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Epinephrine 0.3 mg auto-injector 0.3 mg IM, outer thigh As needed; may repeat once in 5 min",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "dose": "0.3 mg (1 auto-injector)",
+        "route": "intramuscular, into the outer thigh (through clothing if needed)",
+        "times": [],
+        "prn": true,
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector",
+        "max_doses_per_day": 2
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "1. Leah M. Park Daughter; health care proxy agent 919-555-0143",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care proxy agent",
+        "phone": "919-555-0143",
+        "priority": 1
+      }
+    },
+    {
+      "fact_id": "contact.ruth_okafor",
+      "entity": "contact",
+      "page": 1,
+      "quote": "2. Ruth Okafor Neighbor (next door at 51 Quillfeather Lane) 781-555-0127",
+      "fields": {
+        "name": "Ruth Okafor",
+        "relationship": "Neighbor (next door at 51 Quillfeather Lane)",
+        "phone": "781-555-0127",
+        "priority": 2
+      }
+    },
+    {
+      "fact_id": "contact.daniel_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "3. Daniel Park Son-in-law; alternate health care proxy agent 919-555-0144",
+      "fields": {
+        "name": "Daniel Park",
+        "relationship": "Son-in-law; alternate health care proxy agent",
+        "phone": "919-555-0144",
+        "priority": 3
+      }
+    },
+    {
+      "fact_id": "contact.medical_alert",
+      "entity": "contact",
+      "page": 1,
+      "quote": "4. BrightLine Alert (Synthetic) monitoring center Medical alert pendant service (24/7) 800-555-0188",
+      "fields": {
+        "name": "BrightLine Alert (Synthetic) monitoring center",
+        "relationship": "Medical alert pendant service (24/7)",
+        "phone": "800-555-0188",
+        "priority": 4,
+        "account": "SYN-BLA-30482"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Primary care physician Grace Lindqvist, MD 781-555-0120",
+      "fields": {
+        "role": "Primary care physician",
+        "name": "Grace Lindqvist, MD",
+        "phone": "781-555-0120"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Orthopedic surgeon Marcus T. Feldhaus, MD 781-555-0110",
+      "fields": {
+        "role": "Orthopedic surgeon",
+        "name": "Marcus T. Feldhaus, MD",
+        "phone": "781-555-0110"
+      }
+    },
+    {
+      "fact_id": "provider.hospital_wrenfield",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Preferred hospital Wrenfield Regional Medical Center (Synthetic) 781-555-0100",
+      "fields": {
+        "role": "Preferred hospital",
+        "name": "Wrenfield Regional Medical Center (Synthetic)",
+        "phone": "781-555-0100"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Pharmacy Cobblestone Community Pharmacy (Synthetic) 781-555-0150",
+      "fields": {
+        "role": "Pharmacy",
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "phone": "781-555-0150"
+      }
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Home health (nurse, PT) Thistlewood Home Health (Synthetic) 781-555-0130",
+      "fields": {
+        "role": "Home health (nurse, PT)",
+        "name": "Thistlewood Home Health (Synthetic)",
+        "phone": "781-555-0130"
+      }
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Agency care manager Monique Bellamy, RN 781-555-0162",
+      "fields": {
+        "role": "Agency care manager",
+        "name": "Monique Bellamy, RN",
+        "phone": "781-555-0162"
+      }
+    },
+    {
+      "fact_id": "safety.emergency_plan",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Emergency: call 911, then the agency on-call line (781-555-0161) and Leah (919-555-0143). Full Code. MOLST is on the refrigerator door.",
+      "fields": {
+        "first_call": "911",
+        "agency_on_call": "781-555-0161",
+        "family_phone": "919-555-0143",
+        "code_status": "Full Code"
+      }
+    },
+    {
+      "fact_id": "func.cognition",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.",
+      "fields": {
+        "status": "Cognitively intact",
+        "mini_cog": "5 of 5",
+        "mini_cog_date": "2026-11-13"
+      }
+    },
+    {
+      "fact_id": "func.hearing",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.",
+      "fields": {
+        "hearing_aids": false
+      }
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 1,
+      "quote": "Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her own using armrests.",
+      "fields": {
+        "device": "Front-wheeled rolling walker",
+        "transfers": "Independent with armrests and walker",
+        "stairs": "3 front steps with handrail, standby assist"
+      }
+    },
+    {
+      "fact_id": "safety.hypoglycemia",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Low blood sugar signs: shaky, sweaty, confused, fast heartbeat, very hungry, irritable - check glucose and use the 15-15 rule if below 70 mg/dL.",
+      "fields": {
+        "threshold_mg_dl": 70,
+        "rule": "15-15"
+      }
+    },
+    {
+      "fact_id": "safety.dvt_pe",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Call the surgeon the same day for new calf pain, swelling, redness or warmth; call 911 for sudden shortness of breath, chest pain or coughing up blood.",
+      "fields": {}
+    },
+    {
+      "fact_id": "caregiver.profile",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Live-in caregiver Jordan Alvarez (781-555-0164)",
+      "fields": {
+        "name": "Jordan Alvarez",
+        "phone": "781-555-0164",
+        "start_date": "2026-11-30",
+        "start_time": "07:00"
+      }
+    }
+  ],
+  "page_text": [
+    "EMERGENCY INFORMATION SHEET\nUpdated 11/25/2026\nFor 911 / EMS responders - keep on the refrigerator door with the MOLST IN AN EMERGENCY CALL 911 FIRST\nJuniper Lane Home Care (Synthetic) | 1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 | Office 781-555-0160 | 24-hour on-call 781-555-0161 | JLHC Form EI-300 (Rev. 03/2026)\nPATIENT\nName Maya R. Ellison (goes by Maya) Date of birth 03/14/1948 (age 78) Sex Female\nAddress 47 Quillfeather Lane, Arlington, MA 02476 Home phone 781-555-0119\nCross streets Between Larkhill Avenue and Tannery Brook Road Mobile 781-555-0118\nHeight / weight 5 ft 4 in (163 cm); 168 lb (76.2 kg) on 11/13/2026 Language English (no interpreter)\nInsurance Original Medicare Part A and Part B - SYN-MBI-00-0482 (synthetic); Medigap Plan G - Harborlight Mutual (Synthetic)\nCODE STATUS: FULL CODE\nAttempt CPR; intubation and ventilation acceptable; transfer to hospital.\nMOLST (signed 10/27/2026): attempt resuscitation, intubate and ventilate, transfer to hospital - original on the refrigerator door.\nHealth care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).\nALLERGIES\nPEANUTS - anaphylaxis (hives, lip and throat swelling) - severe. Strict avoidance, including peanut oil.\nSHELLFISH - hives and vomiting - moderate. Avoids all shellfish: shrimp, crab, lobster, clams, mussels, oysters, scallops.\nPENICILLIN - hives - moderate. Received cefazolin for surgery on 11/10/2026 without reaction.\nAnaphylaxis: give the epinephrine auto-injector into the outer thigh, call 911, lie her down with legs raised (sit up if breathing is hard); second dose after 5 minutes if not\nimproving.\nEpinephrine 0.3 mg auto-injector twin pack: red zippered pouch on the kitchen counter next to the refrigerator (expires 08/2027).\nMEDICAL CONDITIONS\nAftercare following right total knee arthroplasty (surgery 11/10/2026) Type 2 diabetes mellitus without complications (since 2016)\nAcute postoperative blood loss anemia, mild (resolving) Essential (primary) hypertension (since 2012)\nPrimary osteoarthritis of the left knee and both hands Vitamin D insufficiency (history)\nMEDICATIONS (as of 11/25/2026) Dose / route When (24-hour clock) For\nMetformin 500 mg tablet 500 mg (1 tablet) by mouth 08:00, 18:00 Diabetes\nGlipizide 5 mg tablet 2.5 mg (1/2 tablet) by mouth 07:30 Diabetes - can cause low blood sugar\nLisinopril 10 mg tablet 10 mg (1 tablet) by mouth 08:00 High blood pressure\nSimvastatin 20 mg tablet 20 mg (1 tablet) by mouth 20:00 Cholesterol\nAspirin 81 mg delayed-release tablet 81 mg (1 tablet) by mouth 08:00, 18:00 - last dose 12/15/2026 PM Prevent blood clots after surgery\nAcetaminophen 500 mg tablet 1,000 mg (2 tablets) by mouth 08:00, 14:00, 20:00 Knee and arthritis pain\nOxycodone 5 mg tablet 5 mg (1 tablet) by mouth Every 6 h as needed (max 3 in 24 h) Severe knee pain (C-II, locked box)\nSennosides 8.6 mg / docusate sodium 50 mg tablet 2 tablets by mouth 20:00 Constipation (while on oxycodone)\nVitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet 1,000 units (1 tablet) by mouth 08:00 Vitamin D supplement\nEpinephrine 0.3 mg auto-injector 0.3 mg IM, outer thigh As needed; may repeat once in 5 min Anaphylaxis (peanut or shellfish)\nMaya takes her own medicines from the weekly AM/PM organizer filled by the home health nurse. Acetaminophen limit 3,000 mg in 24 hours from all sources.\nEMERGENCY CONTACTS Relationship Phone Other\n1. Leah M. Park Daughter; health care proxy agent 919-555-0143 Work 919-555-0145; any time for emergencies\n2. Ruth Okafor Neighbor (next door at 51 Quillfeather Lane) 781-555-0127 Home 781-555-0128; keeps a spare house key\n3. Daniel Park Son-in-law; alternate health care proxy agent 919-555-0144 Durham, NC (with Leah)\n4. BrightLine Alert (Synthetic) monitoring center Medical alert pendant service (24/7) 800-555-0188 Account SYN-BLA-30482\nCARE TEAM Name Phone After hours Details\nPrimary care physician Grace Lindqvist, MD 781-555-0120 781-555-0122 Pleasant Ridge Primary Care (Synthetic)\nOrthopedic surgeon Marcus T. Feldhaus, MD 781-555-0110 781-555-0111 Wrenfield Orthopedics & Joint Center (Synthetic)\nPreferred hospital Wrenfield Regional Medical Center (Synthetic) 781-555-0100 1 Wrenfield Way, Burlington; MRN SYN-000482\nPharmacy Cobblestone Community Pharmacy (Synthetic) 781-555-0150 142 Larkhill Avenue; refill line 781-555-0152\nHome health (nurse, PT) Thistlewood Home Health (Synthetic) 781-555-0130 781-555-0131 24-hour nurse line; skilled nursing and PT\nAgency care manager Monique Bellamy, RN 781-555-0162 781-555-0161 Juniper Lane Home Care (Synthetic) on-call line\nIMPORTANT FOR RESPONDERS AND CAREGIVERS\nEmergency plan Emergency: call 911, then the agency on-call line (781-555-0161) and Leah (919-555-0143). Full Code. MOLST is on the refrigerator door.\nCognition Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.\nHearing Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.\nMobility Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her\nown using armrests.\nLow blood sugar Low blood sugar signs: shaky, sweaty, confused, fast heartbeat, very hungry, irritable - check glucose and use the 15-15 rule if below 70 mg/dL. Glucose\ntablets: kitchen drawer and nightstand.\nBlood clot signs Call the surgeon the same day for new calf pain, swelling, redness or warmth; call 911 for sudden shortness of breath, chest pain or coughing up blood.\nAddress / entry 47 Quillfeather Lane, Arlington, between Larkhill Avenue and Tannery Brook Road. Use the front entry: 3 steps with a sturdy handrail on the right going up\n(side door not used). Unlock the front door and turn on the porch light for EMS.\nIn the home Maya sleeps in the first-floor bedroom. Daughter Leah is staying through 11/29/2026. Live-in caregiver Jordan Alvarez (781-555-0164) from Monday\n11/30/2026, Monday 07:00 to Saturday 07:00; weekend relief caregiver Saturday 07:00 to Monday 07:00. Pets: none.\nPrepared 11/25/2026 by Monique Bellamy, RN, Care Manager, Juniper Lane Home Care (Synthetic) (781-555-0162). Update this sheet whenever medicines, contacts or code status change.\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

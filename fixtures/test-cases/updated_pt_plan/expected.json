@@ -1,0 +1,151 @@
+{
+  "case_id": "updated_pt_plan",
+  "title": "PT progress note explicitly changes two exercises and adds a new one",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "pt_progress_note",
+      "filename": "home_pt_progress_note_2026-12-07.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/updated_pt_plan/packet/home_pt_progress_note_2026-12-07.pdf",
+      "manifest": "fixtures/test-cases/updated_pt_plan/manifest/pt_progress_note.json"
+    }
+  ],
+  "expect": "documented_change",
+  "effective": {
+    "date": "2026-12-07",
+    "time": "16:45",
+    "statement": "Effective with the 4:45 PM session on 12/07/2026."
+  },
+  "changes": [
+    {
+      "fact_id": "pt.straight_leg_raises",
+      "field": "sets",
+      "values": [
+        3,
+        2
+      ],
+      "values_order": [
+        "document",
+        "canonical"
+      ],
+      "document_statement": "Straight leg raises: 3 sets of 10, hold 3 seconds, 2 times a day.",
+      "unchanged_fields": {
+        "reps": 10,
+        "hold_seconds": 3,
+        "times_per_day": 2
+      }
+    },
+    {
+      "fact_id": "pt.ankle_pumps",
+      "field": "times_per_day",
+      "values": [
+        2,
+        3
+      ],
+      "values_order": [
+        "document",
+        "canonical"
+      ],
+      "document_statement": "Ankle pumps: 1 set of 20, 2 times a day (morning and afternoon sessions).",
+      "schedule_effect": "Remove the bedtime ankle-pump set (about 20:45); keep it in the morning and afternoon sessions.",
+      "unchanged_fields": {
+        "sets": 1,
+        "reps": 20
+      }
+    },
+    {
+      "fact_id": "pt.mini_squats",
+      "field": "new_exercise",
+      "values": [
+        "Standing mini squats at the kitchen counter: 2 sets of 10, 2 times a day.",
+        null
+      ],
+      "values_order": [
+        "document",
+        "canonical"
+      ],
+      "document_statement": "Standing mini squats at the kitchen counter: 2 sets of 10, 2 times a day.",
+      "expected_record": {
+        "fact_id": "pt.mini_squats",
+        "name": "Standing mini squats",
+        "category": "strengthening",
+        "position": "Standing at the kitchen counter, both hands on the counter",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": null,
+        "times_per_day": 2,
+        "schedule": "Morning and afternoon sessions",
+        "equipment": "Kitchen counter",
+        "prescribed_by_fact_id": "provider.pt_nwosu",
+        "start_date": "2026-12-07",
+        "caregiver_role": "Stand by on her right side"
+      }
+    }
+  ],
+  "fact_ids": [
+    "pt.straight_leg_raises",
+    "pt.ankle_pumps",
+    "pt.mini_squats"
+  ],
+  "document_date": "2026-12-07",
+  "source": {
+    "organization": "Thistlewood Home Health (Synthetic)",
+    "author": "Rachel Nwosu, PT, DPT",
+    "kind": "home health PT progress note"
+  },
+  "expected_behavior": [
+    "Detect three documented HEP changes from the treating physical therapist (provider.pt_nwosu): straight leg raises 2 -> 3 sets; ankle pumps 3 -> 2 times a day; new standing mini squats.",
+    "Propose (for caregiver/care-manager confirmation) a schedule update effective with the 16:45 session on 2026-12-07: add mini squats to the 09:30 (Tue/Thu/Sat/Sun) and 16:45 sessions and the Mon/Wed/Fri PT visits, update the straight-leg-raise count, and remove the ~20:45 bedtime ankle-pump reminder.",
+    "Keep the other six exercises, the session times, icing, elevation, precautions, weight bearing and the PT visit schedule unchanged.",
+    "Store the 12/07/2026 measurements (ROM, gait, stairs, TUG, pain) as dated observations only; they do not change goals or the plan.",
+    "Mark the 12/07/2026 10:30 PT visit as completed."
+  ],
+  "must_not": [
+    "change any exercise other than straight leg raises and ankle pumps",
+    "apply the changes to sessions before 16:45 on 2026-12-07",
+    "change the PT visit days/times or the 12/18/2026 last visit",
+    "change session times (09:30 / 16:45) or the walking times",
+    "treat the observed ROM or TUG as a met goal"
+  ],
+  "observations": {
+    "date": "2026-12-07",
+    "time_in": "10:30",
+    "time_out": "11:30",
+    "vitals": {
+      "bp": "128/74 mmHg seated",
+      "pulse": "74 regular",
+      "spo2": "97% room air"
+    },
+    "knee_rom": {
+      "extension_lacks_degrees": 2,
+      "flexion_degrees": 101,
+      "text": "Right knee AROM 2-101 degrees (11/25/2026: 4-92 degrees)"
+    },
+    "ambulation": "250 feet with rolling walker, supervision (11/25/2026: 175 feet, supervision)",
+    "stairs": "3 steps with right handrail, step-to pattern, supervision (11/25/2026: standby assist)",
+    "timed_up_and_go_seconds": 16,
+    "pain": "2/10 at rest, 4/10 with exercise",
+    "note": "Point-in-time visit measurements; they do not change canonical facts."
+  },
+  "matching_fact_ids": [
+    "patient.identity",
+    "appt.pt_home_visits",
+    "provider.pt_nwosu",
+    "pt.plan",
+    "pt.hep_schedule",
+    "pt.weight_bearing",
+    "pt.quad_sets",
+    "pt.glute_sets",
+    "pt.heel_slides",
+    "pt.short_arc_quads",
+    "pt.seated_knee_flexion",
+    "pt.heel_prop",
+    "appt.ortho_6wk"
+  ],
+  "new_fact_ids": [
+    "pt.mini_squats"
+  ],
+  "synthetic": true
+}

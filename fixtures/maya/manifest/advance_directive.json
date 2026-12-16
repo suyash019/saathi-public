@@ -1,0 +1,138 @@
+{
+  "document_id": "advance_directive",
+  "filename": "20_health_care_proxy_and_molst.pdf",
+  "title": "Massachusetts Health Care Proxy and MOLST",
+  "category": "advance_directive",
+  "document_date": "2026-11-11",
+  "author": "Maya R. Ellison (principal); MOLST clinician Grace Lindqvist, MD",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 4,
+  "official_form": {
+    "name": "Massachusetts Health Care Proxy form",
+    "source_url": "https://www.mass.gov/doc/download-the-massachusetts-healthcare-proxy-form/download"
+  },
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "MRN SYN-000482 DOB 03/14/1948",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "legal_name": "Maya Rosalind Ellison",
+        "dob": "1948-03-14",
+        "mrn": "SYN-000482",
+        "sex": "Female"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington Middlesex",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "county": "Middlesex",
+        "state": "Massachusetts"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "code_status",
+      "page": 3,
+      "quote": "[ ] Do Not Resuscitate [X] Attempt Resuscitation",
+      "fields": {
+        "value": "Full Code",
+        "cpr": "Attempt resuscitation (CPR)",
+        "ventilation": "Intubate and ventilate",
+        "transfer": "Transfer to hospital",
+        "non_invasive_ventilation": "Use non-invasive ventilation",
+        "source": "MOLST signed 2026-10-27"
+      }
+    },
+    {
+      "fact_id": "advance.health_care_proxy",
+      "entity": "advance_directive",
+      "page": 1,
+      "quote": "Leah M. Park (daughter) 919-555-0143",
+      "fields": {
+        "form": "Massachusetts Health Care Proxy (M.G.L. c. 201D)",
+        "agent": "Leah M. Park (daughter)",
+        "alternate_agent": "Daniel Park (son-in-law)",
+        "executed_date": "2026-11-11",
+        "signed_date_as_written": "November 11, 2026",
+        "limitations": "None",
+        "witnesses": [
+          "Hannah Brightwater, LICSW",
+          "Owen Castellanos, RN"
+        ]
+      }
+    },
+    {
+      "fact_id": "advance.molst",
+      "entity": "advance_directive",
+      "page": 3,
+      "quote": "[ ] No Transfer to Hospital (unless needed for comfort) [X] Transfer to Hospital",
+      "fields": {
+        "form": "Massachusetts MOLST (Medical Orders for Life-Sustaining Treatment)",
+        "date_signed": "2026-10-27",
+        "section_a": "Attempt resuscitation (CPR)",
+        "section_b": "Intubate and ventilate",
+        "section_c": "Transfer to hospital",
+        "page2": {
+          "non_invasive_ventilation": "Use non-invasive ventilation",
+          "dialysis": "Use dialysis",
+          "artificial_nutrition": "Use artificial nutrition",
+          "artificial_hydration": "Use artificial hydration"
+        },
+        "signed_by": "Maya R. Ellison (patient) and Grace Lindqvist, MD",
+        "clinician": "Grace Lindqvist, MD",
+        "original_location": "Refrigerator door (clear plastic sleeve); copy in the client binder"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Leah M. Park (daughter) 919-555-0143",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care agent",
+        "phone": "919-555-0143",
+        "address": "2218 Hollis Ridge Drive, Durham, NC 27705"
+      }
+    },
+    {
+      "fact_id": "contact.daniel_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Daniel Park (son-in-law) 919-555-0144",
+      "fields": {
+        "name": "Daniel Park",
+        "relationship": "Son-in-law; alternate health care agent",
+        "phone": "919-555-0144",
+        "address": "2218 Hollis Ridge Drive, Durham, NC 27705"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 3,
+      "quote": "Grace Lindqvist, MD",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "phone": "781-555-0120",
+        "organization": "Pleasant Ridge Primary Care (Synthetic)",
+        "role": "MOLST clinician (physician)"
+      }
+    }
+  ],
+  "page_text": [
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nWRENFIELD REGIONAL MEDICAL CENTER (SYNTHETIC)\nELLISON, MAYA R F 78Y\nMRN SYN-000482 DOB 03/14/1948\nADM 11/10/2026 ATT FELDHAUS, MARCUS\nMASSACHUSETTS HEALTH CARE PROXY FORM\nMaya Rosalind Ellison\nI, ________________________________________________________________________(the principal),\n47 Quillfeather Lane, Arlington Middlesex\nresiding at________________________________________, __________________ County, Massachusetts,\npursuant to Massachusetts General Laws Chapter 201D, appoint the following person to be my Health Care\nAgent:\nLeah M. Park (daughter) 919-555-0143\nName: ___________________________________ Phone #: ___________________________________\n2218 Hollis Ridge Drive Durham, NC 27705\nAddress: ______________________________ City/State/Zip: ___________________________________\nIf my Health Care Agent named above is not available, I name as an alternate Health Care Agent:\nDaniel Park (son-in-law) 919-555-0144\nName: ___________________________________ Phone #: ___________________________________\n2218 Hollis Ridge Drive Durham, NC 27705\nAddress: ______________________________ City/State/Zip: ___________________________________\nI give my Health Care Agent authority to make all health care decisions on my behalf if I become incapable\nof making such decisions for myself, including but not limited to decisions concerning initiation, continuing,\nwithdrawing or refusing any life-prolonging care, treatment, service or procedure, EXCEPT (here list the\nlimitations, IF ANY, you wish to place on your Agent’s authority):\nNone.\n____________________________________________________________________________________\n____________________________________________________________________________________\n____________________________________________________________________________________\n____________________________________________________________________________________\n____________________________________________________________________________________\nMy Health Care Agent shall make health care decisions for me in accordance with my Health Care Agent’s\nassessment of my wishes, including my religious and moral beliefs. If my wishes are unknown, my Health\nCare Agent shall make such decisions for me only in accordance with my Health Care Agent’s assessment of\nmy best interests.\nMy Agent may obtain any and all medical information, including confidential medical information, as I\nwould be entitled to receive. Photocopies of this Health Care Proxy shall have the same force and effect as the\noriginal and may be given to other health care providers.\nMy Health Care Agent’s authority to act on my behalf shall exist only for the period during which my attending\nphysician determines that I lack capacity to make or communicate health care decisions for myself.\nNovember 11 26\nI sign this Health Care Proxy on ________________, 20_____ in the presence of two witnesses.\nSigned: ___________________________________________________________\n(If the Principal cannot sign) The principal is unable to sign and at the direction of the principal I have signed\nhis/her name in his/her presence and in the presence of two witnesses.\nName: ______________________________________________________________________\nStreet: _____________________________ City/Town: ______________________________\n1",
+    "SYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nMASSACHUSETTS HEALTH CARE PROXY FORM\nWe, the undersigned witnesses, each declare in the presence of the principal that neither of us has been named\nas Health Care Agent or alternate Health Care Agent in this Health Care Proxy, and we further declare that\nthe principal signed this instrument as his/her Health Care Proxy, or directed its execution, in the presence\nof each of us, that each of us signs this Health Care Proxy as witness in the presence of the principal, and\nthat to the best of our knowledge he/she is eighteen (18) years of age or over, of sound mind, and under no\nconstraint or undue influence.\nHannah Brightwater, LICSW\nWitness: ________________________________ Printed Name: _____________________________\nWrenfield Regional Medical Center (Synthetic), 1 Wrenfield Way, Burlington, MA 01803\nAddress: ___________________________________________________________________________\nOwen Castellanos, RN\nWitness: ________________________________ Printed Name: _____________________________\nAddress: _W__r_e_n_fi_e_ld_ _R_e_g_io_n_a_l _M__ed_i_c_a_l _C_e_n_te_r_ _(S_y_n_t_h_e_t_ic_)_, _1_ _W_r_e_n_f_ie_ld_ _W__a_y,_ _B_u_r_li_n_g_to_n_,_ M__A_ _0_1_8_0_3___\nSTATEMENT OF HEALTH CARE AGENT (OPTIONAL)\nHealth Care Agent: I have been named by ______________________________________ (the “principal”)\nas the principal’s HHHeeeaaalllttthhh CCCaaarrreee AAAgggeeennnttt bbyy hhiiss oorr hheerr HHeeaalltthh CCaarree PPrrooxxyy aanndd II hheerreebbyy aacccceepptt tthhiiss aappppooiinnttmmeenntt..\nThe principal has communicated to me his/her health care wishes at a time of possible incapacity, and I will\ntry to give effect to the principal’s wishes. I am not an operator, administrator or employee of a hospital,\nnursing home, rest home, Soldiers Home or other health facility where the principal is presently a patient or\nresident or has applied for admission; or if I am such a person, I am also related to the principal by blood,\nmarriage or adoption.\nSignature of Health Care Agent: ______________________________________ Date: _____________\nSTATEMENT OF ALTERNATE HEALTH CARE AGENT (OPTIONAL)\nAlternate: I have been named by __________________________________________________________\n(the “principal”) as the principal’s AAAlllttteeerrrnnnaaattteee HHHeeeaaalllttthhh CCCaaarrreee AAAgggeeennnttt bbyy hhiiss oorr hheerr HHeeaalltthh CCaarree PPrrooxxyy aanndd II hheerreebbyy\naccept this appointment. The principal has communicated to me his/her health care wishes at a time of\npossible incapacity, and I will try to give effect to the principal’s wishes. I am not an operator, administrator or\nemployee of a hospital, nursing home, rest home, Soldiers Home or other health facility where the principal\nis presently a patient or resident or has applied for admission; or if I am such a person, I am also related to\nthe principal by blood, marriage or adoption.\nSignature of Alternate Health Care Agent: ______________________________ Date: ____________\nCOPY RECEIVED NOV 17 2026\nJuniper Lane Home Care (Synthetic)\nClient binder JLHC-SYN-1127\n2\nThis Health Care Proxy Form was prepared by The Central Massachusetts Partnership to Improve Care at the End of Life. The Partnership grants permission to\nreproduce this document in its entirety, so long as the source, including this statement, is shown. 12/03",
+    "MEDICAL ORDERS for LIFE-SUSTAINING TREATMENT (MOLST)\nMOLST page 1 of 2\nMassachusetts - medical orders that travel with the patient across care settings - recreated layout (synthetic)\nPatient's Name (last, first, middle initial) Date of Birth Medical Record Number (optional)\nEllison, Maya R. 03/14/1948\nThis form contains medical orders for the patient named above. Follow these orders until a clinician changes them. Sections A-C are valid orders only\nwhen Sections D and E are complete. A section left blank places no limit on that treatment. The form does not expire unless an expiration date is written\nin Section E. Federal privacy rules allow this form to be shared with health care providers as needed for treatment.\nA CARDIOPULMONARY RESUSCITATION (CPR) Patient in cardiac or respiratory arrest\n[ ] Do Not Resuscitate [X] Attempt Resuscitation\nB VENTILATION Patient in respiratory distress\n[ ] Do Not Intubate and Ventilate [X] Intubate and Ventilate\n[ ] Do Not Use Non-Invasive Ventilation (e.g. CPAP) [X] Use Non-Invasive Ventilation (e.g. CPAP)\nC TRANSFER TO HOSPITAL\n[ ] No Transfer to Hospital (unless needed for comfort) [X] Transfer to Hospital\nD SIGNATURE OF PATIENT OR PERSON AUTHORIZED TO SIGN A-C valid only if D and E are complete\nSignature confirms that this form was completed after a discussion with the clinician and reflects the signer's wishes at this time.\nSigned by: [X] Patient [ ] Health Care Agent [ ] Guardian [ ] Parent/Guardian of minor\n10/27/2026 781-555-0119\nSignature of patient or person authorized to sign Date Phone\nMaya R. Ellison\nPrinted name of signer If other than patient: legal authority (agent, guardian)\nE CLINICIAN SIGNATURE Physician, nurse practitioner or physician assistant\nSignature confirms that these orders were discussed with the signer in Section D and reflect the patient's medical condition and preferences.\n10/27/2026\nSignature of clinician Date Time\nGrace Lindqvist, MD 781-555-0120\nPrinted name of clinician Phone Optional expiration date (if any)\nClinician type: [X] Physician [ ] Nurse Practitioner [ ] Physician Assistant Pleasant Ridge Primary Care (Synthetic)\nSEND THIS FORM WITH THE PATIENT AT ALL TIMES. Photocopies, faxes and electronic copies of a signed MOLST are valid. Keep the original\nwhere emergency responders can find it.\nRecreated in this synthetic packet's own layout; item structure follows the Massachusetts MOLST form (approved by the Massachusetts Department of Public Health). Not an official MOLST form.\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "MEDICAL ORDERS for LIFE-SUSTAINING TREATMENT (MOLST)\nMOLST page 2 of 2\nMassachusetts - medical orders that travel with the patient across care settings - recreated layout (synthetic)\nPatient's Name (last, first, middle initial) Date of Birth Medical Record Number (optional)\nEllison, Maya R. 03/14/1948\nF PATIENT PREFERENCES FOR OTHER MEDICALLY INDICATED TREATMENTS\nMark one choice in each row after the clinician has discussed the benefits and burdens of the treatment. Section F is valid only if Sections G and H are\ncomplete.\nIntubation and ventilation [X] Refer to Section B on page 1 [ ] Undecided [ ] Did not discuss\nNon-invasive ventilation [X] Use as marked in Section B on page 1 [ ] Short-term trial only [ ] Undecided\n[ ] Did not discuss\nfor example CPAP\nDialysis [ ] No dialysis [X] Use dialysis [ ] Use dialysis, but short-term trial only [ ] Undecided\n[ ] Did not discuss\nArtificial nutrition [ ] No artificial nutrition [X] Use artificial nutrition\n[ ] Use artificial nutrition, but short-term trial only [ ] Undecided [ ] Did not discuss\nfor example a feeding tube\nArtificial hydration [ ] No artificial hydration [X] Use artificial hydration\n[ ] Use artificial hydration, but short-term trial only [ ] Undecided [ ] Did not discuss\nfor example IV fluids\nOther treatment preferences specific to the patient's medical condition and care\nStatement of patient goals, values or priorities (optional)\nG SIGNATURE OF PATIENT OR PERSON AUTHORIZED TO SIGN F valid only if G and H are complete\nSigned by: [X] Patient [ ] Health Care Agent [ ] Guardian [ ] Parent/Guardian of minor\n10/27/2026 Maya R. Ellison\nSignature Date Printed name\nH CLINICIAN SIGNATURE\n10/27/2026 Grace Lindqvist, MD\nSignature of clinician Date Printed name\nCOPY\nBinder copy - original MOLST is on the refrigerator door (clear plastic sleeve).\nRecreated in this synthetic packet's own layout; item structure follows the Massachusetts MOLST form (approved by the Massachusetts Department of Public Health). Not an official MOLST form.\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

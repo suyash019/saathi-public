@@ -1,0 +1,494 @@
+{
+  "document_id": "client_intake",
+  "filename": "10_client_intake_form.pdf",
+  "title": "Client Intake Form",
+  "category": "intake",
+  "document_date": "2026-11-16",
+  "author": "Monique Bellamy, RN, Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 4,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Ellison, Maya Rosalind Maya 03/14/1948",
+      "fields": {
+        "legal_name": "Maya Rosalind Ellison",
+        "preferred_name": "Maya",
+        "dob": "1948-03-14"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476",
+        "county": "Middlesex"
+      }
+    },
+    {
+      "fact_id": "patient.phone",
+      "entity": "patient",
+      "page": 1,
+      "quote": "781-555-0119 781-555-0118 maya.ellison@example.com",
+      "fields": {
+        "home": "781-555-0119",
+        "mobile": "781-555-0118",
+        "email": "maya.ellison@example.com"
+      }
+    },
+    {
+      "fact_id": "patient.height_weight",
+      "entity": "patient",
+      "page": 1,
+      "quote": "5 ft 4 in (163 cm) 168 lb (76.2 kg) 11/13/2026 28.8",
+      "fields": {
+        "height": "5 ft 4 in (163 cm)",
+        "weight": "168 lb (76.2 kg)",
+        "weight_date": "2026-11-13",
+        "bmi": 28.8
+      }
+    },
+    {
+      "fact_id": "patient.living_situation",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Lives independently in her own single-family home in Arlington, MA. Before surgery she lived alone and was fully independent.",
+      "fields": {
+        "lived_alone_before_surgery": true,
+        "home_type": "Two-story Cape-style single-family home that she owns",
+        "daughter_stay": "11/12/2026 through 11/29/2026",
+        "pets": "None"
+      }
+    },
+    {
+      "fact_id": "safety.home_steps",
+      "entity": "safety",
+      "page": 1,
+      "quote": "Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail and is not used.",
+      "fields": {
+        "summary": "Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with no rail and is not used."
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "1 Leah M. Park Daughter; health care proxy agent 919-555-0143",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care proxy agent",
+        "phone_mobile": "919-555-0143",
+        "phone_work": "919-555-0145",
+        "email": "leah.park@example.com",
+        "priority": 1
+      }
+    },
+    {
+      "fact_id": "contact.ruth_okafor",
+      "entity": "contact",
+      "page": 1,
+      "quote": "2 Ruth Okafor Neighbor (next door at 51 Quillfeather Lane) 781-555-0127",
+      "fields": {
+        "name": "Ruth Okafor",
+        "relationship": "Neighbor (next door at 51 Quillfeather Lane)",
+        "phone_mobile": "781-555-0127",
+        "phone_home": "781-555-0128",
+        "priority": 2
+      }
+    },
+    {
+      "fact_id": "contact.daniel_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "3 Daniel Park Son-in-law; alternate health care proxy agent 919-555-0144",
+      "fields": {
+        "name": "Daniel Park",
+        "relationship": "Son-in-law; alternate health care proxy agent",
+        "phone_mobile": "919-555-0144",
+        "priority": 3
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Primary care physician Grace Lindqvist, MD 781-555-0120",
+      "fields": {
+        "role": "Primary care physician",
+        "name": "Grace Lindqvist, MD",
+        "phone": "781-555-0120"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Orthopedic surgeon Marcus T. Feldhaus, MD 781-555-0110",
+      "fields": {
+        "role": "Orthopedic surgeon",
+        "name": "Marcus T. Feldhaus, MD",
+        "phone": "781-555-0110"
+      }
+    },
+    {
+      "fact_id": "provider.home_health_thistlewood",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Home health agency Thistlewood Home Health (Synthetic) 781-555-0130",
+      "fields": {
+        "role": "Home health agency",
+        "name": "Thistlewood Home Health (Synthetic)",
+        "phone": "781-555-0130"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Pharmacy Cobblestone Community Pharmacy (Synthetic) 781-555-0150",
+      "fields": {
+        "role": "Pharmacy",
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "phone": "781-555-0150"
+      }
+    },
+    {
+      "fact_id": "provider.hospital_wrenfield",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Preferred hospital Wrenfield Regional Medical Center (Synthetic) 781-555-0100",
+      "fields": {
+        "role": "Preferred hospital",
+        "name": "Wrenfield Regional Medical Center (Synthetic)",
+        "phone": "781-555-0100"
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 2,
+      "quote": "Type 2 diabetes mellitus without complications E11.9 2016",
+      "fields": {
+        "name": "Type 2 diabetes mellitus without complications",
+        "icd10": "E11.9",
+        "onset": "2016",
+        "status": "Chronic, controlled"
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 2,
+      "quote": "Essential (primary) hypertension I10 2012",
+      "fields": {
+        "name": "Essential (primary) hypertension",
+        "icd10": "I10",
+        "onset": "2012",
+        "status": "Chronic, controlled"
+      }
+    },
+    {
+      "fact_id": "condition.oa",
+      "entity": "condition",
+      "page": 2,
+      "quote": "Primary osteoarthritis of the left knee and both hands M17.12, M19.041, M19.042 2018",
+      "fields": {
+        "name": "Primary osteoarthritis of the left knee and both hands",
+        "icd10": [
+          "M17.12",
+          "M19.041",
+          "M19.042"
+        ],
+        "onset": "2018",
+        "status": "Chronic"
+      }
+    },
+    {
+      "fact_id": "condition.tka_aftercare",
+      "entity": "condition",
+      "page": 2,
+      "quote": "Aftercare following right total knee arthroplasty Z47.1, Z96.651 11/10/2026",
+      "fields": {
+        "name": "Aftercare following right total knee arthroplasty",
+        "icd10": [
+          "Z47.1",
+          "Z96.651"
+        ],
+        "onset": "2026-11-10",
+        "status": "Active - home rehabilitation"
+      }
+    },
+    {
+      "fact_id": "condition.postop_anemia",
+      "entity": "condition",
+      "page": 2,
+      "quote": "Acute postoperative blood loss anemia, mild D62 11/11/2026",
+      "fields": {
+        "name": "Acute postoperative blood loss anemia, mild",
+        "icd10": "D62",
+        "onset": "2026-11-11",
+        "status": "Resolving"
+      }
+    },
+    {
+      "fact_id": "condition.vitd_insufficiency",
+      "entity": "condition",
+      "page": 2,
+      "quote": "Vitamin D insufficiency (history) E55.9 2020",
+      "fields": {
+        "name": "Vitamin D insufficiency (history)",
+        "icd10": "E55.9",
+        "onset": "2020",
+        "status": "Treated with daily supplement"
+      }
+    },
+    {
+      "fact_id": "history.right_tka",
+      "entity": "history",
+      "page": 2,
+      "quote": "Right total knee arthroplasty (cemented) on 11/10/2026",
+      "fields": {
+        "procedure": "Right total knee arthroplasty (cemented)",
+        "date": "2026-11-10",
+        "surgeon": "Marcus T. Feldhaus, MD",
+        "facility": "Wrenfield Regional Medical Center (Synthetic)",
+        "complications": "None"
+      }
+    },
+    {
+      "fact_id": "history.hospital_course",
+      "entity": "history",
+      "page": 2,
+      "quote": "Admitted 11/10/2026, discharged 11/12/2026 (2 days); uncomplicated course.",
+      "fields": {
+        "admit_date": "2026-11-10",
+        "discharge_date": "2026-11-12",
+        "length_of_stay_days": 2,
+        "disposition": "Home with home health skilled nursing and physical therapy (Thistlewood Home Health (Synthetic))"
+      }
+    },
+    {
+      "fact_id": "history.immunizations",
+      "entity": "history",
+      "page": 2,
+      "quote": "Influenza vaccine 10/02/2026; COVID-19 vaccine 10/02/2026; Pneumococcal conjugate vaccine (PCV20) 04/18/2023",
+      "fields": {
+        "items": [
+          "Influenza vaccine 2026-10-02",
+          "COVID-19 vaccine 2026-10-02",
+          "Pneumococcal conjugate vaccine (PCV20) 2023-04-18",
+          "Recombinant zoster vaccine, 2 doses (2022)",
+          "Tdap 2019-06-11"
+        ]
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Peanuts Food Severe Hives with lip and throat swelling (anaphylaxis)",
+      "fields": {
+        "allergen": "Peanuts",
+        "type": "food",
+        "severity": "Severe",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Shellfish Food Moderate Hives and vomiting",
+      "fields": {
+        "allergen": "Shellfish",
+        "type": "food",
+        "severity": "Moderate",
+        "reaction": "Hives and vomiting (2009)"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Penicillin Medication Moderate Hives (generalized itchy rash) in the 1970s",
+      "fields": {
+        "allergen": "Penicillin",
+        "type": "medication",
+        "severity": "Moderate",
+        "reaction": "Hives (generalized itchy rash) in the 1970s"
+      }
+    },
+    {
+      "fact_id": "diet.consistent_carb",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.",
+      "fields": {
+        "meal_carb_g": "45-60",
+        "snack_carb_g": "15-20",
+        "snacks_per_day": 2
+      }
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Sodium: no more than 2,000 mg per day.",
+      "fields": {
+        "limit_mg_per_day": 2000
+      }
+    },
+    {
+      "fact_id": "diet.peanut_free",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.",
+      "fields": {
+        "restriction": "peanut-free"
+      }
+    },
+    {
+      "fact_id": "diet.shellfish_free",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.",
+      "fields": {
+        "restriction": "shellfish-free"
+      }
+    },
+    {
+      "fact_id": "func.mobility",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision; standby assist on the 3 front steps; transfers on her own using armrests.",
+      "fields": {
+        "device": "Front-wheeled rolling walker",
+        "transfers": "Independent with armrests and walker",
+        "stairs": "3 front steps with handrail, standby assist",
+        "weight_bearing": "as tolerated, right leg"
+      }
+    },
+    {
+      "fact_id": "func.cognition",
+      "entity": "functional_status",
+      "page": 3,
+      "quote": "Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.",
+      "fields": {
+        "status": "Cognitively intact",
+        "mini_cog": "5 of 5",
+        "mini_cog_date": "2026-11-13"
+      }
+    },
+    {
+      "fact_id": "patient.code_status",
+      "entity": "patient",
+      "page": 3,
+      "quote": "Full Code - Attempt CPR; intubation and ventilation acceptable; transfer to hospital",
+      "fields": {
+        "value": "Full Code",
+        "detail": "Attempt CPR; intubation and ventilation acceptable; transfer to hospital (MOLST signed 2026-10-27)",
+        "molst_signed": "2026-10-27"
+      }
+    },
+    {
+      "fact_id": "advance.health_care_proxy",
+      "entity": "advance_directive",
+      "page": 3,
+      "quote": "Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).",
+      "fields": {
+        "agent": "Leah M. Park (daughter)",
+        "agent_phone": "919-555-0143",
+        "alternate_agent": "Daniel Park (son-in-law)",
+        "executed_date": "2026-11-11"
+      }
+    },
+    {
+      "fact_id": "advance.durable_poa",
+      "entity": "advance_directive",
+      "page": 3,
+      "quote": "Leah M. Park - financial matters only (not health care); executed 03/15/2021",
+      "fields": {
+        "agent": "Leah M. Park",
+        "scope": "Financial matters only (not health care)",
+        "executed_date": "2021-03-15"
+      }
+    },
+    {
+      "fact_id": "agency.service_terms",
+      "entity": "agency",
+      "page": 3,
+      "quote": "Live-in personal care, companionship, homemaking, meal preparation, medication reminders, exercise assistance, escort and transportation to appointments",
+      "fields": {
+        "services": "Live-in personal care, companionship, homemaking, meal preparation, medication reminders, exercise assistance, escort and transportation to appointments",
+        "schedule": "Live-in caregiver Monday 07:00 to Saturday 07:00 plus weekend relief live-in Saturday 07:00 to Monday 07:00, starting 2026-11-30; interim hourly visits 2026-11-18 to 2026-11-27",
+        "rate_live_in": "$425.00 per 24-hour live-in day",
+        "rate_hourly": "$38.00 per hour (4-hour minimum) for hourly visits",
+        "live_in_start": "2026-11-30"
+      }
+    },
+    {
+      "fact_id": "agency.interim_hourly_service",
+      "entity": "agency",
+      "page": 3,
+      "quote": "Interim hourly personal care visits Monday-Friday 09:00-13:00 from 11/18/2026 to 11/27/2026",
+      "fields": {
+        "schedule": "Monday-Friday 09:00-13:00",
+        "start": "2026-11-18",
+        "end": "2026-11-27"
+      }
+    },
+    {
+      "fact_id": "pref.name",
+      "entity": "preference",
+      "page": 4,
+      "quote": "Prefers to be called Maya, not honey or sweetie.",
+      "fields": {
+        "preferred_name": "Maya"
+      }
+    },
+    {
+      "fact_id": "pref.decision_making",
+      "entity": "preference",
+      "page": 4,
+      "quote": "Makes her own decisions and wants Leah kept informed of any change in her care.",
+      "fields": {}
+    },
+    {
+      "fact_id": "routine.wake",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Wakes at 07:00.",
+      "fields": {
+        "time": "07:00"
+      }
+    },
+    {
+      "fact_id": "patient.payer",
+      "entity": "patient",
+      "page": 4,
+      "quote": "Original Medicare Part A and Part B - Medicare number SYN-MBI-00-0482 (synthetic)",
+      "fields": {
+        "primary": "Original Medicare Part A and Part B",
+        "medicare_number": "SYN-MBI-00-0482 (synthetic)",
+        "supplement": "Medigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482",
+        "part_d": "Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821, RxBIN 000000 (synthetic), RxPCN SYNRX, RxGroup SYN482",
+        "private_duty_care": "Private pay by Maya R. Ellison (not covered by Medicare); daughter Leah M. Park is the authorized billing contact"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nClient Intake and Admissions\njuniperlane.office@example.org\nPrivate-duty home care | License SYN-HCA-0193 (synthetic)\nCLIENT INTAKE FORM Intake date 11/16/2026\nClient ID JLHC-SYN-1127\nNew client intake and admission - private-duty (non-medical) home care\nIntake method Telephone intake\nCompleted by Monique Bellamy, RN\nInformation provided by: Maya R. Ellison (client) and Leah M. Park (daughter). Confidential client information - store in the client binder and agency record.\nReason for request Recovering at home after right total knee arthroplasty on 11/10/2026 (discharged 11/12/2026). Daughter\nLeah returns home on 11/29/2026; family requests interim hourly personal care from 11/18/2026 and a\nlive-in caregiver from Monday 11/30/2026.\n1. CLIENT INFORMATION\nLEGAL NAME (LAST, FIRST, MIDDLE) PREFERRED NAME DATE OF BIRTH\nEllison, Maya Rosalind Maya 03/14/1948\nAGE SEX PRONOUNS MARITAL STATUS\n78 Female she/her Widowed\nPRIMARY LANGUAGE INTERPRETER NEEDED RELIGION OCCUPATION\nEnglish No Unitarian Universalist Retired school librarian\nHOME ADDRESS COUNTY HOSPITAL MRN\n47 Quillfeather Lane, Arlington, MA 02476 Middlesex SYN-000482\nHOME PHONE MOBILE PHONE EMAIL\n781-555-0119 781-555-0118 maya.ellison@example.com\nHEIGHT WEIGHT WEIGHT DATE BMI\n5 ft 4 in (163 cm) 168 lb (76.2 kg) 11/13/2026 28.8\nHOME HEALTH RECORD NO. PHARMACY PATIENT ID AGENCY CLIENT ID MRN ISSUED BY\nTHH-SYN-20417 CCP-SYN-55810 JLHC-SYN-1127 Wrenfield Regional (Synthetic)\n2. LIVING ARRANGEMENT AND HOME\nLiving arrangement before surgery: [X] Alone [ ] With spouse/partner [ ] With family [ ] With others [ ] Assisted living\nResidence type: [X] Single-family house [ ] Apartment/condo [ ] Senior housing [ ] Other\nLiving situation Lives independently in her own single-family home in Arlington, MA. Before surgery she lived alone and\nwas fully independent. Daughter Leah is staying with her from discharge on 11/12/2026 through\n11/29/2026.\nHome type Two-story Cape-style single-family home that she owns\nCross streets (EMS) Between Larkhill Avenue and Tannery Brook Road\nEntrances and steps Use the front entry: 3 steps with a sturdy handrail on the right going up. The side door has 2 steps with\nno rail and is not used.\nPlanned sleeping Maya sleeps in the first-floor bedroom; caregiver uses the second-floor bedroom and bathroom\nPets None\nSpare key Neighbor Ruth Okafor (51 Quillfeather Lane) keeps a spare house key\n3. EMERGENCY CONTACTS AND RESPONSIBLE PARTY\n# Name Relationship Phone Other phone / email / address\n1 Leah M. Park Daughter; health care proxy agent 919-555-0143 Work 919-555-0145; leah.park@example.com;\n2218 Hollis Ridge Drive, Durham, NC 27705\n2 Ruth Okafor Neighbor (next door at 51 Quillfeather Lane) 781-555-0127 Home 781-555-0128; ruth.okafor@example.com;\nusually home on weekdays; can be at the house\nwithin 5 minutes\n3 Daniel Park Son-in-law; alternate health care proxy agent 919-555-0144 daniel.park@example.com; 2218 Hollis Ridge\nDrive, Durham, NC 27705\nLeah M. Park is authorized to receive health information and is the billing contact. Leah lives out of state (Eastern time) and is available any time for\nemergencies.\nJLHC Form CI-100 Client Intake (Rev. 03/2026) Page 1 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\n4. HEALTHCARE TEAM\nRole Name Phone Organization / address / other\nPrimary care physician Grace Lindqvist, MD 781-555-0120 Pleasant Ridge Primary Care (Synthetic), 15\nBrookmere Street, Suite 200, Arlington, MA\n02474; fax 781-555-0121; after hours\n781-555-0122\nOrthopedic surgeon Marcus T. Feldhaus, MD 781-555-0110 Wrenfield Orthopedics & Joint Center\n(Synthetic), 5 Wrenfield Way, Suite 210,\nBurlington, MA 01803; after hours\n781-555-0111\nHome health agency Thistlewood Home Health (Synthetic) 781-555-0130 Skilled nursing and physical therapy; 24-hour\nnurse line 781-555-0131; 400 Meadowmere\nRoad, Suite 5, Woburn, MA 01801\nPharmacy Cobblestone Community Pharmacy (Synthetic) 781-555-0150 142 Larkhill Avenue, Arlington, MA 02474; refill\nline 781-555-0152\nPreferred hospital Wrenfield Regional Medical Center (Synthetic) 781-555-0100 1 Wrenfield Way, Burlington, MA 01803; MRN\nSYN-000482\n5. MEDICAL HISTORY\nDiagnoses\nDiagnosis ICD-10 Onset Status / notes\nType 2 diabetes mellitus without complications E11.9 2016 Chronic, controlled\nEssential (primary) hypertension I10 2012 Chronic, controlled\nPrimary osteoarthritis of the left knee and both hands M17.12, M19.041, M19.042 2018 Chronic - Right knee osteoarthritis\n(M17.11) treated by right total knee\narthroplasty on 11/10/2026\nAftercare following right total knee arthroplasty Z47.1, Z96.651 11/10/2026 Active - home rehabilitation\nAcute postoperative blood loss anemia, mild D62 11/11/2026 Resolving - No transfusion needed;\nrecheck CBC with fasting labs on\n12/03/2026\nVitamin D insufficiency (history) E55.9 2020 Treated with daily supplement\nRecent surgery Right total knee arthroplasty (cemented) on 11/10/2026 for end-stage primary osteoarthritis of the right\nknee - Marcus T. Feldhaus, MD, Wrenfield Regional Medical Center (Synthetic); spinal anesthesia with\nright adductor canal block; no complications.\nHospital stay Admitted 11/10/2026, discharged 11/12/2026 (2 days); uncomplicated course. Discharged home with\nhome health skilled nursing and physical therapy (Thistlewood Home Health (Synthetic)).\nImmunizations Influenza vaccine 10/02/2026; COVID-19 vaccine 10/02/2026; Pneumococcal conjugate vaccine\n(PCV20) 04/18/2023; Recombinant zoster vaccine, 2 doses (2022); Tdap 06/11/2019\nCurrent medications Copy of the hospital discharge medication list (11/12/2026) attached. Maya takes her own medicines\nfrom the weekly organizer filled by the home health nurse. Medication review at the in-home\nassessment.\nAllergies\nAllergen Type Severity Reaction / history\nPeanuts Food Severe Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency\ndepartment\nShellfish Food Moderate Hives and vomiting (2009)\nPenicillin Medication Moderate Hives (generalized itchy rash) in the 1970s; received cefazolin for surgery on 11/10/2026\nwithout reaction\nJLHC Form CI-100 Client Intake (Rev. 03/2026) Page 2 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\nDiet orders\nConsistent carbohydrate Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.\nSodium restriction Sodium: no more than 2,000 mg per day.\nPeanut-free Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.\nShellfish-free Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.\n6. FUNCTIONAL STATUS AND COMMUNICATION\nMobility Walks with a front-wheeled rolling walker, weight bearing as tolerated on the right leg, with supervision;\nstandby assist on the 3 front steps; transfers on her own using armrests.\nCognition Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.\nCommunication Speaks English; clear speech; uses a smartphone and a tablet for video calls.\nHearing Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.\nVision Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic\nretinopathy on last dilated exam (12/09/2025).\nADL help reported Bathing (shower transfers, lower legs and feet) and lower-body dressing. Full Katz ADL and Lawton\nIADL assessment at the in-home visit.\nEquipment in the home: [X] Rolling walker [X] Shower chair [X] Raised toilet seat with arms [X] Grab bars [X] Reacher\n[X] Sock aid [X] Medical alert pendant [ ] Hospital bed [ ] Wheelchair [ ] Cane\n7. ADVANCE DIRECTIVES AND CODE STATUS\nDocuments in place: [X] Health care proxy [X] MOLST [X] Durable power of attorney [ ] Living will [ ] Guardian\nCode status Full Code - Attempt CPR; intubation and ventilation acceptable; transfer to hospital (MOLST signed\n10/27/2026)\nHealth care proxy Health care proxy agent: Leah M. Park (daughter), 919-555-0143; alternate: Daniel Park (son-in-law).\nSigned 11/11/2026 (Massachusetts Health Care Proxy (M.G.L. c. 201D)); replaces the earlier 2009\nproxy.\nDurable POA Leah M. Park - financial matters only (not health care); executed 03/15/2021\nWhere documents are kept Health care proxy original: red folder in the top drawer of the living-room desk. MOLST: original on the\nrefrigerator door in a clear plastic sleeve.\n8. SERVICES REQUESTED AND SCHEDULE\nServices requested: [X] Personal care [X] Companionship [X] Homemaking [X] Meal preparation [X] Medication reminders\n[X] Exercise assistance [X] Escort / transportation [ ] Overnight awake care [ ] Respite only\nServices Live-in personal care, companionship, homemaking, meal preparation, medication reminders, exercise\nassistance, escort and transportation to appointments\nSchedule requested Live-in caregiver Monday 07:00 to Saturday 07:00 plus weekend relief live-in Saturday 07:00 to Monday\n07:00, starting 11/30/2026; interim hourly visits 11/18/2026 to 11/27/2026\nInterim visits Interim hourly personal care visits Monday-Friday 09:00-13:00 from 11/18/2026 to 11/27/2026 (no visit\nThursday 11/26/2026, Thanksgiving)\nLive-in start Monday 11/30/2026 at 07:00 (daughter departs 11/29/2026)\nRates quoted $425.00 per 24-hour live-in day; $38.00 per hour (4-hour minimum) for hourly visits; holidays 1.5 times\nthe regular rate on Thanksgiving Day, Christmas Day and New Year's Day; mileage $0.70 per mile when\nthe caregiver drives Maya in the caregiver's own vehicle\nNotice 48 hours' notice to change or cancel scheduled service; termination: 14 days' written notice by either\nparty\nNext step In-home RN needs assessment and service agreement on 11/17/2026 (Monique Bellamy, RN, Care\nManager)\nJLHC Form CI-100 Client Intake (Rev. 03/2026) Page 3 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | DOB 03/14/1948 Juniper Lane Home Care (Synthetic)\n9. DAILY ROUTINE AND PREFERENCES\nPrefers to be called Maya, not honey or sweetie.\nExplain before helping and ask before touching; face her and speak at normal volume; do not rush her.\nMakes her own decisions and wants Leah kept informed of any change in her care.\nRoutine: Wakes at 07:00. Reads in bed and turns the light out at about 21:30.\n10. PAYER AND BILLING\nPayment source for agency services: [X] Private pay [ ] Long-term care insurance [ ] MassHealth [ ] VA benefits [ ] Other\nPrimary insurance Original Medicare Part A and Part B - Medicare number SYN-MBI-00-0482 (synthetic)\nMedicare supplement Medigap Plan G - Harborlight Mutual (Synthetic), member ID SYN-MG-770482\nPart D plan Harborlight Rx PDP (Synthetic), member ID SYN-RX-004821, RxBIN 000000 (synthetic), RxPCN\nSYNRX, RxGroup SYN482\nHome health coverage Medicare Part A home health benefit (skilled nursing and physical therapy)\nPrivate-duty services Private pay by Maya R. Ellison (not covered by Medicare); daughter Leah M. Park is the authorized\nbilling contact\nBilling Invoice emailed every Monday for the prior week; payment due within 15 days; automatic payment from\nclient checking account\nINTAKE ATTESTATION AND OFFICE USE\nInformation above was obtained by telephone from the client and her daughter and will be confirmed with the client at the in-home assessment. Synthetic\ndemonstration record.\nClient ID assigned JLHC-SYN-1127 Care manager Monique Bellamy, RN\nAssessment visit 11/17/2026 Care manager phone 781-555-0162\n11/16/2026\nIntake completed by (RN Care Manager) Date Reviewed by (Client Services Director) Date\nMonique Bellamy, RN, Care Manager\nJLHC Form CI-100 Client Intake (Rev. 03/2026) Page 4 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

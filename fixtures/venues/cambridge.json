@@ -1,0 +1,806 @@
+{
+ "area": "Cambridge, MA",
+ "source": "Ported from legacy/data/activities.json (working records; new-venues.json was the staging copy and activities.json takes precedence). Each venue keeps checkedOn: the date its official page was read.",
+ "venues": [
+  {
+   "id": "home-art",
+   "environment": "indoors",
+   "title": "Make art at home",
+   "shortLabel": "Art at home",
+   "setting": "home",
+   "interests": [
+    "art",
+    "drawing",
+    "crafts"
+   ],
+   "description": "Pick a familiar drawing or art activity together.",
+   "access": "Use the family's own materials and usual setup.",
+   "stepFree": "not_applicable",
+   "quiet": "unknown",
+   "confirm": [
+    "Does the person want this activity today?",
+    "Can you reach home in time, and are their preferred materials and setup available?"
+   ],
+   "sourceTitle": "Family choice",
+   "sourceUrl": null,
+   "checkedOn": null,
+   "hoursUrl": null,
+   "closedDates": []
+  },
+  {
+   "id": "main-library",
+   "environment": "indoors",
+   "stationId": "place-harsq",
+   "stationSource": "https://www.cambridgema.gov/CityCalendar/~/media/B471BFED44D1408DB1B4968766498931.ashx",
+   "title": "Browse at Cambridge Main Library",
+   "shortLabel": "Library",
+   "setting": "venue",
+   "interests": [
+    "reading",
+    "books",
+    "comics",
+    "art"
+   ],
+   "description": "Choose a book, explore the graphic novels, or look at the community art display.",
+   "access": "The library lists an accessible entrance at its 449 Broadway location. Graphic novels are on a lower level.",
+   "stepFree": "documented",
+   "quiet": "unknown",
+   "confirm": [
+    "Check today's branch and room hours, including holiday closures.",
+    "Check the route, elevator if needed, and return time.",
+    "Ask whether a quieter space is available if needed."
+   ],
+   "sourceTitle": "City of Cambridge • Main Library",
+   "sourceUrl": "https://www.cambridgema.gov/departments/cambridgepubliclibrary/locations/mainlibrary",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://www.cambridgema.gov/departments/cambridgepubliclibrary/locations",
+   "weeklyHours": {
+    "0": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ],
+    "1": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "21:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "specialHours": {
+    "2026-11-25": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "2026-12-31": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-01-01",
+    "2026-01-19",
+    "2026-02-16",
+    "2026-04-20",
+    "2026-05-25",
+    "2026-06-05",
+    "2026-06-19",
+    "2026-07-03",
+    "2026-07-04",
+    "2026-09-06",
+    "2026-09-07",
+    "2026-10-12",
+    "2026-11-11",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-12-24",
+    "2026-12-25"
+   ]
+  },
+  {
+   "id": "peabody-museum",
+   "environment": "indoors",
+   "stationId": "place-harsq",
+   "stationSource": "https://peabody.harvard.edu/directions-and-parking",
+   "title": "Explore the Peabody Museum",
+   "shortLabel": "Museum",
+   "setting": "venue",
+   "interests": [
+    "museum",
+    "history",
+    "drawing",
+    "art"
+   ],
+   "description": "Choose one gallery to explore or sketch something together.",
+   "access": "Use the Tozzer entrance at 21 Divinity Avenue and take the elevator to the first floor. The museum entrance at 11 Divinity has eight steps.",
+   "stepFree": "documented",
+   "quiet": "unknown",
+   "confirm": [
+    "Check opening hours, admission cost, and time to get home.",
+    "Confirm the Tozzer entrance and elevator are available.",
+    "For sensory support, ask the front desk about a sensory bag."
+   ],
+   "sourceTitle": "Peabody Museum • Accessibility",
+   "sourceUrl": "https://peabody.harvard.edu/accessibility",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://peabody.harvard.edu/hours-admission",
+   "weeklyHours": {
+    "0": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "1": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "specialHours": {
+    "2026-09-10": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "2026-11-17": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "2027-01-12": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "2027-02-25": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "2027-05-25": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ]
+  },
+  {
+   "id": "multicultural-arts",
+   "environment": "indoors",
+   "title": "See a performance at the Multicultural Arts Center",
+   "shortLabel": "Performance",
+   "setting": "venue",
+   "interests": [
+    "music",
+    "theater",
+    "performance",
+    "arts"
+   ],
+   "description": "Look for a performance the person would like at 41 Second Street.",
+   "access": "The Second Street lobby has an accessible entrance and an elevator to the theater. During performances the center designates its gallery as a quiet room.",
+   "stepFree": "documented",
+   "quiet": "documented",
+   "confirm": [
+    "Check that a suitable performance is scheduled, seats are available, and the timing works.",
+    "Confirm ticket cost, the elevator, and quiet-room access for that performance."
+   ],
+   "sourceTitle": "Multicultural Arts Center • Visiting and accessibility",
+   "sourceUrl": "https://multiculturalartscenter.org/about/visit/",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://multiculturalartscenter.org/about/visit/",
+   "closedDates": []
+  },
+  {
+   "id": "broad-discovery",
+   "environment": "indoors",
+   "title": "Explore the Broad Discovery Center",
+   "shortLabel": "Science exhibits",
+   "setting": "venue",
+   "interests": [
+    "science",
+    "museum",
+    "video"
+   ],
+   "description": "Choose a science exhibit or watch a captioned exhibit video.",
+   "access": "Broad describes the ground-floor center at 415 Main Street as wheelchair accessible, with a push-button main door. Confirm the step-free approach from your arrival point.",
+   "stepFree": "unknown",
+   "quiet": "unknown",
+   "confirm": [
+    "Check museum hours and holiday closures. Lobby and museum hours differ.",
+    "Check return travel and whether today's sound and crowd levels work."
+   ],
+   "sourceTitle": "Broad Institute • Plan your visit",
+   "sourceUrl": "https://www.broadinstitute.org/broad-discovery-center/plan-your-visit",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://www.broadinstitute.org/broad-discovery-center",
+   "weeklyHours": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-28",
+    "2026-11-29",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01"
+   ]
+  },
+  {
+   "id": "natural-history-museum",
+   "environment": "indoors",
+   "stationId": "place-harsq",
+   "stationSource": "https://peabody.harvard.edu/day-harvard-square",
+   "title": "Explore the Harvard Museum of Natural History",
+   "shortLabel": "Natural history",
+   "setting": "venue",
+   "interests": [
+    "museum",
+    "science",
+    "animals",
+    "nature"
+   ],
+   "description": "Choose one gallery to explore at 26 Oxford Street.",
+   "access": "Use the North Entrance on the left side of the building, which has an accessible entrance and elevator. From the main entrance the third-floor galleries can only be reached by 51 steps.",
+   "stepFree": "documented",
+   "quiet": "unknown",
+   "confirm": [
+    "Check today's hours, admission cost (youth 3–18 is $15), and time to get home.",
+    "Confirm the North Entrance elevator is working.",
+    "For sensory support, ask the front desk for a sensory bag with noise-canceling headphones or a lap pad."
+   ],
+   "sourceTitle": "Harvard Museum of Natural History • Accessibility",
+   "sourceUrl": "https://hmnh.harvard.edu/accessibility",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://hmnh.harvard.edu/plan-your-visit",
+   "weeklyHours": {
+    "0": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "1": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "2": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "3": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "4": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "09:00",
+      "17:00"
+     ]
+    ]
+   },
+   "specialHours": {
+    "2026-11-17": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "2027-01-12": [
+     [
+      "09:00",
+      "15:00"
+     ]
+    ],
+    "2027-02-25": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ],
+    "2027-05-25": [
+     [
+      "11:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-01"
+   ]
+  },
+  {
+   "id": "harvard-art-museums",
+   "environment": "indoors",
+   "stationId": "place-harsq",
+   "stationSource": "https://afvs.fas.harvard.edu/visit",
+   "title": "Visit the Harvard Art Museums",
+   "shortLabel": "Art museum",
+   "setting": "venue",
+   "interests": [
+    "art",
+    "museum",
+    "drawing",
+    "paintings"
+   ],
+   "description": "Look at paintings and art together at 32 Quincy Street.",
+   "access": "Accessible entrances are on Quincy Street and Broadway. The museum says it is accessible for visitors using wheelchairs and other mobility devices, and lends wheelchairs in the lobby.",
+   "stepFree": "documented",
+   "quiet": "unknown",
+   "confirm": [
+    "Check today's hours: the museum's pages disagree on whether it opens on Mondays.",
+    "Check holiday closures for the date. Under-18s and Cambridge residents are free; adults are $20.",
+    "Check the route to the Quincy Street entrance and the return time."
+   ],
+   "sourceTitle": "Harvard Art Museums • Museum access",
+   "sourceUrl": "https://harvardartmuseums.org/visit/accessibility/museum-access",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://harvardartmuseums.org/plan-your-visit",
+   "weeklyHours": {
+    "0": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "2": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "3": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "4": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-11-11",
+    "2026-11-26",
+    "2027-01-01",
+    "2027-01-18",
+    "2027-02-15",
+    "2027-05-31"
+   ]
+  },
+  {
+   "id": "mit-museum",
+   "environment": "indoors",
+   "lastAdmissionBeforeClose": 30,
+   "title": "Explore the MIT Museum",
+   "shortLabel": "MIT Museum",
+   "setting": "venue",
+   "interests": [
+    "science",
+    "technology",
+    "museum"
+   ],
+   "description": "Explore science and technology exhibits at 314 Main Street.",
+   "access": "The museum says all ramps, elevators, hallways and doorways are accessible to wheelchairs and other mobility aids. It names a drop-off point for visitors with limited mobility and lends a limited number of wheelchairs.",
+   "stepFree": "unknown",
+   "quiet": "unknown",
+   "confirm": [
+    "Check holiday closures: the website lists only 2023–24 holiday dates. Last entry is 30 minutes before closing.",
+    "Check admission (youth 18 and under $10, 5 and under free) and the return time.",
+    "Ask for the museum's sensory map if noise or crowds are a concern."
+   ],
+   "sourceTitle": "MIT Museum • Accessibility",
+   "sourceUrl": "https://mitmuseum.mit.edu/visit/accessibility",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://mitmuseum.mit.edu/visit/hours-admission-directions",
+   "weeklyHours": {
+    "0": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "1": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "2": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "3": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "4": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "5": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "6": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": []
+  },
+  {
+   "id": "central-square-library",
+   "environment": "indoors",
+   "stationId": "place-cntsq",
+   "stationSource": "https://www.cambridgema.gov/departments/cambridgepubliclibrary/locations/centralsquarebranch",
+   "title": "Browse at the Central Square Branch Library",
+   "shortLabel": "Central library",
+   "setting": "venue",
+   "interests": [
+    "reading",
+    "books",
+    "stories"
+   ],
+   "description": "Choose a book or join a story time at 45 Pearl Street.",
+   "access": "The accessible entrance is from Martin Luther King, Jr. Plaza. The library says all its facilities are wheelchair accessible.",
+   "stepFree": "documented",
+   "quiet": "unknown",
+   "confirm": [
+    "Check today's branch hours. The Children's Room keeps shorter hours (Tuesday–Thursday, 10am–7pm).",
+    "Check the route to the Martin Luther King, Jr. Plaza entrance and the return time."
+   ],
+   "sourceTitle": "City of Cambridge • Central Square Branch",
+   "sourceUrl": "https://www.cambridgema.gov/Departments/cambridgepubliclibrary/Locations/centralsquarebranch",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://www.cambridgema.gov/cpl/hoursandlocations",
+   "weeklyHours": {
+    "0": [],
+    "1": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "2": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "3": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "4": [
+     [
+      "10:00",
+      "21:00"
+     ]
+    ],
+    "5": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "6": [
+     [
+      "10:00",
+      "14:00"
+     ]
+    ]
+   },
+   "specialHours": {
+    "2026-11-25": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "2026-12-31": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-11-11",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-12-24",
+    "2026-12-25"
+   ]
+  },
+  {
+   "id": "valente-library",
+   "environment": "indoors",
+   "title": "Browse at the Valente Branch Library",
+   "shortLabel": "Valente library",
+   "setting": "venue",
+   "interests": [
+    "reading",
+    "books",
+    "stories"
+   ],
+   "description": "Choose a book or join a story time at 826 Cambridge Street.",
+   "access": "The branch lists an accessible entrance. The library says all its facilities are wheelchair accessible.",
+   "stepFree": "documented",
+   "quiet": "unknown",
+   "confirm": [
+    "Check today's branch hours, including holiday closures.",
+    "Check the route to the accessible entrance and the return time."
+   ],
+   "sourceTitle": "City of Cambridge • Valente Branch",
+   "sourceUrl": "https://cambridgema.gov/Departments/cambridgepubliclibrary/Locations/valentebranch",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": "https://www.cambridgema.gov/cpl/hoursandlocations",
+   "weeklyHours": {
+    "0": [],
+    "1": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "2": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "3": [
+     [
+      "10:00",
+      "20:00"
+     ]
+    ],
+    "4": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "5": [
+     [
+      "10:00",
+      "18:00"
+     ]
+    ],
+    "6": [
+     [
+      "13:00",
+      "17:00"
+     ]
+    ]
+   },
+   "specialHours": {
+    "2026-11-25": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ],
+    "2026-12-31": [
+     [
+      "10:00",
+      "17:00"
+     ]
+    ]
+   },
+   "closedDates": [
+    "2026-11-11",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-12-24",
+    "2026-12-25"
+   ]
+  },
+  {
+   "id": "danehy-playground",
+   "environment": "outdoors",
+   "title": "Play at the Danehy Park Universal Design Playground",
+   "shortLabel": "Playground",
+   "setting": "venue",
+   "interests": [
+    "playground",
+    "outdoors",
+    "swings",
+    "music",
+    "sensory"
+   ],
+   "description": "Try the swings, the sensory walk or the music area at the Louis A. DePasquale Playground in Danehy Park.",
+   "access": "The city describes it as fully universal design. Rubber surfacing between play structures is smooth for people who use mobility devices, and an accessible path leads to the Sensory Hilltop. It sits between Field Street and the Briston Arms complex. The route from the street or parking is not described.",
+   "stepFree": "unknown",
+   "quiet": "unknown",
+   "confirm": [
+    "Check the weather and daylight. This is an outdoor option.",
+    "No public restroom is documented at the park; plan for this.",
+    "Check the route from drop-off to the playground and the return time."
+   ],
+   "sourceTitle": "City of Cambridge • Louis A. DePasquale Universal Design Playground",
+   "sourceUrl": "https://www.cambridgema.gov/news/2024/07/cambridgeplaygroundnamedbestoutdoorplayspace",
+   "checkedOn": "2026-11-26",
+   "hoursUrl": null,
+   "closedDates": []
+  },
+  {
+   "id": "break",
+   "title": "Neither • Take a break",
+   "shortLabel": "Take a break",
+   "setting": "anywhere",
+   "interests": [],
+   "description": "Pause, say no to both options, or ask for something different.",
+   "access": "Use the person's preferred way to say where or how they would like to pause.",
+   "stepFree": "not_applicable",
+   "quiet": "unknown",
+   "confirm": [],
+   "sourceTitle": "Personal choice",
+   "sourceUrl": null,
+   "checkedOn": null,
+   "hoursUrl": null,
+   "closedDates": []
+  }
+ ]
+}

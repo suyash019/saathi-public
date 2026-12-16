@@ -1,0 +1,293 @@
+{
+  "document_id": "pharmacy_labels",
+  "filename": "06_pharmacy_labels_photo.jpg",
+  "title": "Photo of Prescription Bottle Labels",
+  "category": "pharmacy_label",
+  "document_date": "2026-11-27",
+  "author": "Alan Mercer, RPh, Cobblestone Community Pharmacy (Synthetic)",
+  "media_type": "image/jpeg",
+  "scanned": true,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "MAYA R. ELLISON",
+      "fields": {
+        "name": "Maya R. Ellison"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_cobblestone",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Cobblestone Community Pharmacy (Synthetic) 142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150",
+      "fields": {
+        "name": "Cobblestone Community Pharmacy (Synthetic)",
+        "address": "142 Larkhill Avenue, Arlington, MA 02474",
+        "phone": "781-555-0150",
+        "pharmacist": "Alan Mercer, RPh"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Prescriber: Grace Lindqvist, MD",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "role": "prescriber",
+        "medications": [
+          "Metformin 500 mg tablet",
+          "Glipizide 5 mg tablet",
+          "Lisinopril 10 mg tablet",
+          "Simvastatin 20 mg tablet"
+        ]
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Prescriber: Marcus T. Feldhaus, MD",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD",
+        "role": "prescriber",
+        "medications": [
+          "Aspirin 81 mg delayed-release tablet",
+          "Acetaminophen 500 mg tablet",
+          "Oxycodone 5 mg tablet",
+          "Sennosides 8.6 mg / docusate sodium 50 mg tablet"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metformin 500 mg tablet Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "strength": "500 mg",
+        "dose": "500 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "sig": "Take 1 tablet (500 mg) by mouth twice daily with breakfast and supper.",
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "rx_number": "RX 7104882",
+        "fill_date": "2026-11-02",
+        "quantity": "180 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "prescriber": "Grace Lindqvist, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "TAKE WITH FOOD"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Glipizide 5 mg tablet Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "strength": "5 mg (scored tablet)",
+        "dose": "2.5 mg (1/2 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily, 30 minutes before breakfast",
+        "sig": "Take 1/2 tablet (2.5 mg) by mouth once daily 30 minutes before breakfast.",
+        "purpose": "Type 2 diabetes (blood sugar control)",
+        "rx_number": "RX 7104883",
+        "fill_date": "2026-11-02",
+        "quantity": "45 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "prescriber": "Grace Lindqvist, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "TAKE 30 MINUTES BEFORE A MEAL",
+          "MAY CAUSE LOW BLOOD SUGAR"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Lisinopril 10 mg tablet Take 1 tablet (10 mg) by mouth once daily in the morning.",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "strength": "10 mg",
+        "dose": "10 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "sig": "Take 1 tablet (10 mg) by mouth once daily in the morning.",
+        "purpose": "High blood pressure",
+        "rx_number": "RX 7104884",
+        "fill_date": "2026-11-02",
+        "quantity": "90 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "prescriber": "Grace Lindqvist, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "DO NOT USE SALT SUBSTITUTES CONTAINING POTASSIUM WITHOUT ASKING YOUR DOCTOR"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Simvastatin 20 mg tablet Take 1 tablet (20 mg) by mouth once daily in the evening.",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "strength": "20 mg",
+        "dose": "20 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily in the evening",
+        "sig": "Take 1 tablet (20 mg) by mouth once daily in the evening.",
+        "purpose": "Cholesterol - heart attack and stroke prevention (diabetes)",
+        "rx_number": "RX 7104885",
+        "fill_date": "2026-11-02",
+        "quantity": "90 tablets",
+        "days_supply": 90,
+        "refills_remaining": 2,
+        "next_refill_request_by": "2027-01-24",
+        "prescriber": "Grace Lindqvist, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "AVOID GRAPEFRUIT JUICE"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Aspirin 81 mg delayed-release tablet Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "strength": "81 mg",
+        "dose": "81 mg (1 tablet)",
+        "form": "delayed-release (enteric-coated) tablet",
+        "route": "by mouth",
+        "frequency": "twice daily with breakfast and supper",
+        "sig": "Take 1 tablet (81 mg) by mouth twice daily with breakfast and supper. Stop after the evening dose on 12/15/2026.",
+        "purpose": "Prevent blood clots after knee replacement (VTE prophylaxis)",
+        "rx_number": "RX 7106120",
+        "fill_date": "2026-11-12",
+        "quantity": "70 tablets",
+        "days_supply": 35,
+        "refills_remaining": 0,
+        "next_refill_request_by": null,
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "TAKE WITH FOOD",
+          "DO NOT CRUSH OR CHEW"
+        ],
+        "end_date": "2026-12-15"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Acetaminophen 500 mg tablet Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "strength": "500 mg",
+        "dose": "1,000 mg (2 tablets)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "three times daily (scheduled)",
+        "sig": "Take 2 tablets (1,000 mg) by mouth three times daily at 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of acetaminophen in 24 hours.",
+        "purpose": "Knee pain after surgery and osteoarthritis pain (scheduled)",
+        "rx_number": "RX 7106121",
+        "fill_date": "2026-11-12",
+        "quantity": "180 tablets",
+        "days_supply": 30,
+        "refills_remaining": 1,
+        "next_refill_request_by": "2026-12-03",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "DO NOT TAKE WITH OTHER PRODUCTS CONTAINING ACETAMINOPHEN"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Oxycodone 5 mg tablet Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "strength": "5 mg",
+        "dose": "5 mg (1 tablet)",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "every 6 hours as needed for severe pain",
+        "sig": "Take 1 tablet (5 mg) by mouth every 6 hours as needed for severe pain not relieved by acetaminophen. Do not take more than 3 tablets in 24 hours.",
+        "purpose": "Severe breakthrough knee pain not relieved by acetaminophen",
+        "rx_number": "RX 7106122",
+        "fill_date": "2026-11-12",
+        "quantity": "20 tablets",
+        "days_supply": 7,
+        "refills_remaining": 0,
+        "next_refill_request_by": null,
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": [
+          "MAY CAUSE DROWSINESS",
+          "ALCOHOL MAY INTENSIFY THIS EFFECT",
+          "CAUTION: FEDERAL LAW PROHIBITS THE TRANSFER OF THIS DRUG TO ANY PERSON OTHER THAN THE PATIENT FOR WHOM IT WAS PRESCRIBED"
+        ],
+        "controlled_substance_schedule": "C-II",
+        "prn": true,
+        "prn_min_interval_hours": 6,
+        "prn_max_doses_per_day": 3
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Sennosides 8.6 mg / docusate sodium 50 mg tablet Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "strength": "8.6 mg sennosides / 50 mg docusate sodium",
+        "dose": "2 tablets",
+        "form": "tablet",
+        "route": "by mouth",
+        "frequency": "once daily at bedtime (evening medicines)",
+        "sig": "Take 2 tablets by mouth at bedtime. Hold for loose stools.",
+        "purpose": "Prevent constipation while taking oxycodone (bowel regimen)",
+        "rx_number": "RX 7106123",
+        "fill_date": "2026-11-12",
+        "quantity": "60 tablets",
+        "days_supply": 30,
+        "refills_remaining": 0,
+        "next_refill_request_by": "2026-12-03",
+        "prescriber": "Marcus T. Feldhaus, MD",
+        "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+        "auxiliary_labels": []
+      }
+    }
+  ],
+  "page_text": [
+    "Cobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nMetformin 500 mg tablet\nTake 1 tablet (500 mg) by mouth twice daily with\nbreakfast and supper.\nFor: Type 2 diabetes (blood sugar control)\nRX 7104882 Date filled: 11/02/2026 RPh: AM\nQty: 180 tablets Days supply: 90 Refills left: 2\nPrescriber: Grace Lindqvist, MD Reorder by: 01/24/2027\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nTAKE WITH FOOD\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nGlipizide 5 mg tablet\nTake 1/2 tablet (2.5 mg) by mouth once daily 30\nminutes before breakfast.\nFor: Type 2 diabetes (blood sugar control)\nRX 7104883 Date filled: 11/02/2026 RPh: AM\nQty: 45 tablets Days supply: 90 Refills left: 2\nPrescriber: Grace Lindqvist, MD Reorder by: 01/24/2027\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nTAKE 30\nMINUTES\nBEFORE A MEAL\nMAY CAUSE LOW\nBLOOD SUGAR\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nLisinopril 10 mg tablet\nTake 1 tablet (10 mg) by mouth once daily in the\nmorning.\nFor: High blood pressure\nRX 7104884 Date filled: 11/02/2026 RPh: AM\nQty: 90 tablets Days supply: 90 Refills left: 2\nPrescriber: Grace Lindqvist, MD Reorder by: 01/24/2027\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nDO NOT USE SALT\nSUBSTITUTES\nCONTAINING\nPOTASSIUM\nWITHOUT ASKING\nYOUR DOCTOR\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nSimvastatin 20 mg tablet\nTake 1 tablet (20 mg) by mouth once daily in the\nevening.\nFor: Cholesterol - heart attack and stroke prevention (diabetes)\nRX 7104885 Date filled: 11/02/2026 RPh: AM\nQty: 90 tablets Days supply: 90 Refills left: 2\nPrescriber: Grace Lindqvist, MD Reorder by: 01/24/2027\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nAVOID\nGRAPEFRUIT\nJUICE\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nAspirin 81 mg delayed-release tablet\nTake 1 tablet (81 mg) by mouth twice daily with\nbreakfast and supper. Stop after the evening dose\non 12/15/2026.\nFor: Prevent blood clots after knee replacement (VTE prophylaxis)\nRX 7106120 Date filled: 11/12/2026 RPh: AM\nQty: 70 tablets Days supply: 35 Refills left: 0\nPrescriber: Marcus T. Feldhaus, MD\nNO REFILLS - PRESCRIBER AUTHORIZATION REQUIRED\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nTAKE WITH FOOD\nDO NOT CRUSH\nOR CHEW\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nAcetaminophen 500 mg tablet\nTake 2 tablets (1,000 mg) by mouth three times daily\nat 8 AM, 2 PM and 8 PM. Do not exceed 3,000 mg of\nacetaminophen in 24 hours.\nFor: Knee pain after surgery and osteoarthritis pain (scheduled)\nRX 7106121 Date filled: 11/12/2026 RPh: AM\nQty: 180 tablets Days supply: 30 Refills left: 1\nPrescriber: Marcus T. Feldhaus, MD Reorder by: 12/03/2026\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nDO NOT TAKE\nWITH OTHER\nPRODUCTS\nCONTAINING\nACETAMINOPHEN\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nOxycodone 5 mg tablet\nTake 1 tablet (5 mg) by mouth every 6 hours as\nneeded for severe pain not relieved by\nacetaminophen. Do not take more than 3 tablets in\n24 hours.\nFor: Severe breakthrough knee pain not relieved by acetaminophen\nRX 7106122 C-II Date filled: 11/12/2026 RPh: AM\nQty: 20 tablets Days supply: 7 Refills left: 0\nPrescriber: Marcus T. Feldhaus, MD\nNO REFILLS - NEW PRESCRIPTION REQUIRED\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use\nMAY CAUSE\nDROWSINESS\nALCOHOL MAY\nINTENSIFY THIS\nEFFECT\nCAUTION: FEDERAL LAW\nPROHIBITS THE TRANSFER OF\nTHIS DRUG TO ANY PERSON\nOTHER THAN THE PATIENT FOR\nWHOM IT WAS PRESCRIBED\n\nCobblestone Community Pharmacy (Synthetic)\n142 Larkhill Avenue, Arlington, MA 02474 | Tel 781-555-0150\nMAYA R. ELLISON\nSennosides 8.6 mg / docusate sodium 50 mg tablet\nTake 2 tablets by mouth at bedtime. Hold for loose\nstools.\nFor: Prevent constipation while taking oxycodone (bowel regimen)\nRX 7106123 Date filled: 11/12/2026 RPh: AM\nQty: 60 tablets Days supply: 30 Refills left: 0\nPrescriber: Marcus T. Feldhaus, MD Reorder by: 12/03/2026\nNO REFILLS - PRESCRIBER AUTHORIZATION REQUIRED\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

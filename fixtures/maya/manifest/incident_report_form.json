@@ -1,0 +1,98 @@
+{
+  "document_id": "incident_report_form",
+  "filename": "23_incident_report_form.pdf",
+  "title": "Incident Report Form",
+  "category": "incident_report",
+  "document_date": "2026-11-27",
+  "author": "Monique Bellamy, RN (Juniper Lane Home Care (Synthetic))",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Maya R. Ellison Date of birth 03/14/1948",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476"
+      }
+    },
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 1,
+      "quote": "Juniper Lane Home Care (Synthetic), 1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 - fax 781-555-0163",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)",
+        "address": "1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+        "fax": "781-555-0163",
+        "email": "juniperlane.office@example.org",
+        "after_hours_on_call": "781-555-0161"
+      }
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Care manager Monique Bellamy, RN 781-555-0162",
+      "fields": {
+        "name": "Monique Bellamy, RN",
+        "role": "Care manager",
+        "phone": "781-555-0162"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Leah M. Park (daughter; health care proxy agent) - mobile 919-555-0143",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care proxy agent",
+        "phone_mobile": "919-555-0143"
+      }
+    },
+    {
+      "fact_id": "caregiver.profile",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Jordan Alvarez, HHA - live-in caregiver - 781-555-0164",
+      "fields": {
+        "name": "Jordan Alvarez",
+        "credentials": "HHA",
+        "role": "live-in caregiver",
+        "phone": "781-555-0164"
+      }
+    },
+    {
+      "fact_id": "safety.fall_risk",
+      "entity": "safety_precaution",
+      "page": 2,
+      "quote": "Remember - High fall risk (Morse 50). If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager.",
+      "fields": {
+        "title": "High fall risk (Morse 50)",
+        "if_she_falls": "If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care manager"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nQuality and Risk Management\njuniperlane.office@example.org\nINCIDENT / ACCIDENT REPORT\nReport no. (office) ____________\nFor any fall or near fall, injury, medication event, change in condition, emergency call, abuse or neglect allegation, damage or complaint.\nCaregiver instructions\n1. Make sure the client is safe; call 911 for any emergency. 2. Call the care manager right away (after hours the Agency on-call line\n781-555-0161). 3. Complete this form before the end of your shift, in ink, in your own words: facts only - what you saw, heard and did. Do not\nguess or assign blame. 4. Do not copy this report into the daily care log; write only \"incident report completed\" there. 5. Return the completed\nform to Juniper Lane Home Care (Synthetic), 1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421 - fax 781-555-0163 or\njuniperlane.office@example.org - within 24 hours.\n1. Client information\nClient name Maya R. Ellison Date of birth 03/14/1948\nClient ID JLHC-SYN-1127 Code status Full Code (MOLST on refrigerator door)\nAddress 47 Quillfeather Lane, Arlington, MA 02476\nEmergency contact Leah M. Park (daughter; health care proxy agent) - mobile 919-555-0143\nKnown risks High fall risk (Morse 50) - walker within reach, standby for walking and stairs. On aspirin through 12/15/2026: check for\nbruising or bleeding after any fall. Allergies: peanuts (anaphylaxis), shellfish, penicillin.\n2. Person completing this report\n[ ] Jordan Alvarez, HHA - live-in caregiver - 781-555-0164\n[ ] Celia Marchetti, HHA - weekend relief - 781-555-0165\n[ ] Other (name, title, phone): ________________________________________________\nDate of report: ______________ Time of report: ________ Shift: [ ] Live-in day [ ] Night [ ] Relief\n3. When and where\nDate of incident: ______________ Time (24-hour): ________ [ ] Witnessed [ ] Not witnessed / found\nLocation: [ ] Bedroom [ ] Bathroom [ ] Kitchen [ ] Living room / recliner [ ] Hallway [ ] Front steps [ ] Driveway / outside\n[ ] Vehicle [ ] Appointment / community [ ] Other: ________\n4. Type of incident (check all that apply)\n[ ] Fall [ ] Near fall (lowered to floor or caught) [ ] Found on the floor\n[ ] Injury: bruise, skin tear, cut, burn [ ] Hit head [ ] Incision opened or bleeding\n[ ] Medication: missed or refused dose [ ] Medication: wrong time or wrong dose [ ] Oxycodone: extra or early dose\n[ ] Low blood sugar (below 70 mg/dL) [ ] Allergic reaction / epinephrine used [ ] Chest pain or trouble breathing\n[ ] New confusion or change in condition [ ] 911 call / ER visit / admission [ ] Equipment: walker, pendant, chair\n[ ] Property damage or loss [ ] Caregiver injury [ ] Allegation of abuse, neglect or exploitation\n[ ] Client or family complaint [ ] Other: ______________________\n5. What happened\nDescribe events in order: what the client was doing just before, what you saw and heard, what the client said (use her words in quotes), and what you did.\nJLHC Form IR-01 (Rev. 06/2026) CONFIDENTIAL - quality improvement record Page 1 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "INCIDENT / ACCIDENT REPORT | Maya R. Ellison | Client ID JLHC-SYN-1127 Juniper Lane Home Care (Synthetic)\n6. Fall details (complete for any fall or near fall)\nWalker within reach? [ ] Yes [ ] No Using the walker at the time? [ ] Yes [ ] No\nFootwear: [ ] Non-skid shoes [ ] Slippers [ ] Socks only [ ] Barefoot Medical alert pendant worn? [ ] Yes [ ] No\nPendant pressed? [ ] Yes [ ] No Lighting: [ ] Lights / night lights on [ ] Dark\nFloor: [ ] Dry and clear [ ] Wet [ ] Clutter or cord Hit her head? [ ] Yes [ ] No [ ] Unknown\nGot up with help of: [ ] Self [ ] Caregiver [ ] EMS\nRemember - High fall risk (Morse 50). If she falls: do not lift her; check for injury, call 911 if hurt or unable to get up safely, then call the care\nmanager.\n7. Injury and condition after the incident\nInjury: [ ] None seen [ ] Yes - mark on the figures and describe\nDescribe: ____________________________________________________\nR L L R\nPain (0-10): ______ Where: ____________________________________\nBlood glucose (her own meter, if checked): ________ mg/dL at ________\nBlood pressure (if taken): ________ / ________ Pulse ________\nRight knee incision: [ ] No change [ ] Change - describe above\nAlert and oriented: [ ] Same as usual [ ] Confused [ ] Drowsy [ ] Upset\nFRONT BACK\n8. Actions taken\n911 called at ________ EMS arrived at ________ Taken to: [ ] Wrenfield Regional Medical Center (Synthetic) [ ] Other: ____________________\nEpinephrine given at ________ 15-15 rule (juice or tablets) at ____ First aid / ice / rest: ______________\nClient refused care or transport [ ] Pain medicine taken (time): ________ Other: ______________________\n9. Notifications\nWho Name and number Date Time Notified by\n911 / EMS (emergencies) 911\nAgency on-call (after hours) 781-555-0161\nCare manager Monique Bellamy, RN 781-555-0162\nDaughter / health care proxy agent Leah M. Park 919-555-0143\nHome health nurse line (24 hours) Thistlewood Home Health (Synthetic) 781-555-0131\nSurgeon's office Marcus T. Feldhaus, MD 781-555-0110 (after hours 781-555-0111)\nPrimary care physician Grace Lindqvist, MD 781-555-0120\n10. Witnesses\nName Relationship Phone\nSignature of person reporting Date / time Received by care manager Date / time\n11. Supervisor follow-up (office use)\nClient contacted by: [ ] Phone [ ] Home visit Level: [ ] Minor [ ] Moderate [ ] Serious\nContributing factors: [ ] Environment [ ] Equipment [ ] Health change [ ] Medication [ ] Communication [ ] Staffing\nCorrective actions: ________________________________________________________\nCare plan updated? [ ] Yes [ ] No Date closed: ____________ Care manager initials: ______\nJLHC Form IR-01 (Rev. 06/2026) CONFIDENTIAL - quality improvement record Page 2 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

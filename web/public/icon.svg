@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="111 21 1000 1000">
+  <defs>
+    <linearGradient id="ribbon" x1=".06" y1=".15" x2=".94" y2=".72">
+      <stop stop-color="#943281"/>
+      <stop offset=".3" stop-color="#5e1965"/>
+      <stop offset=".79" stop-color="#35358e"/>
+      <stop offset="1" stop-color="#1e3076"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#da96d3"/>
+      <stop offset=".48" stop-color="#cf8dd4"/>
+      <stop offset="1" stop-color="#e2cdf6"/>
+    </linearGradient>
+  </defs>
+  <circle cx="452" cy="306" r="107" fill="#642773"/>
+  <circle cx="806" cy="330" r="111" fill="#373a92"/>
+  <path fill="url(#fold)" d="M300 535C374 432 480 414 563 490C608 528 644 582 683 665C758 747 849 804 918 765C837 852 717 846 625 714L570 622C488 525 387 478 300 535Z"/>
+  <path fill="url(#ribbon)" d="M276 611C274 677 318 727 384 726C515 725 675 465 870 465C992 465 1080 553 1080 653C1080 820 842 915 690 782C763 838 868 823 921 760C986 682 954 583 859 583C719 583 564 843 357 843C345 843 330 842 317 840C158 812 88 637 185 517C278 404 434 397 543 475C464 430 368 458 310 527C289 552 276 581 276 611Z"/>
+</svg>

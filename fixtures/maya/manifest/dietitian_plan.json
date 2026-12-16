@@ -1,0 +1,635 @@
+{
+  "document_id": "dietitian_plan",
+  "filename": "08_dietitian_nutrition_plan.pdf",
+  "title": "Medical Nutrition Therapy Plan",
+  "category": "nutrition_plan",
+  "document_date": "2026-11-18",
+  "author": "Teresa Molloy, MS, RD, LDN",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 5,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient: Maya R. Ellison | DOB: 03/14/1948 | Age: 78 | Sex: Female | MRN: SYN-000482",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "sex": "Female",
+        "mrn": "SYN-000482"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Referring physician: Grace Lindqvist, MD, Pleasant Ridge Primary Care (Synthetic), Tel 781-555-0120, Fax 781-555-0121",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "organization": "Pleasant Ridge Primary Care (Synthetic)",
+        "phone": "781-555-0120",
+        "fax": "781-555-0121",
+        "role": "Referring physician (primary care)"
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Type 2 diabetes mellitus without complications E11.9 Since 2016; chronic, controlled; A1c 7.2% (10/27/2026)",
+      "fields": {
+        "name": "Type 2 diabetes mellitus without complications",
+        "icd10": "E11.9",
+        "onset": "2016",
+        "last_a1c": {
+          "value": "7.2%",
+          "date": "2026-10-27"
+        }
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Essential (primary) hypertension I10 Since 2012",
+      "fields": {
+        "name": "Essential (primary) hypertension",
+        "icd10": "I10",
+        "onset": "2012"
+      }
+    },
+    {
+      "fact_id": "patient.height_weight",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Height 5 ft 4 in (163 cm); weight 168 lb (76.2 kg) on 11/13/2026; BMI 28.8.",
+      "fields": {
+        "height": "5 ft 4 in (163 cm)",
+        "weight": "168 lb (76.2 kg)",
+        "weight_date": "2026-11-13",
+        "bmi": 28.8
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate",
+        "scope": "Shrimp, crab, lobster and other crustaceans; she also avoids clams, mussels, oysters and scallops on her allergist's advice"
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Penicillin - hives - moderate",
+      "fields": {
+        "allergen": "Penicillin",
+        "reaction": "Hives (generalized itchy rash) in the 1970s",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "diet.texture",
+      "entity": "diet",
+      "page": 2,
+      "quote": "Regular texture with thin liquids; no chewing or swallowing problems.",
+      "fields": {
+        "texture": "Regular",
+        "liquids": "Thin"
+      }
+    },
+    {
+      "fact_id": "goal.nutrition",
+      "entity": "care_goal",
+      "page": 2,
+      "quote": "Follow the consistent-carbohydrate, 2,000 mg sodium, peanut-free and shellfish-free plan with no allergen exposures and weight within 3 lb of 168 lb",
+      "fields": {
+        "goal": "Follow the consistent-carbohydrate, 2,000 mg sodium, peanut-free and shellfish-free plan with no allergen exposures and weight within 3 lb of 168 lb",
+        "target_date": "2026-12-16",
+        "review": "Monday weights; dietitian video visit 2026-12-16"
+      }
+    },
+    {
+      "fact_id": "appt.dietitian_followup",
+      "entity": "appointment",
+      "page": 2,
+      "quote": "Dietitian video visit Wednesday 12/16/2026 at 1:30 PM",
+      "fields": {
+        "date": "2026-12-16",
+        "day": "Wednesday",
+        "time": "13:30",
+        "duration_minutes": 30,
+        "type": "Nutrition follow-up (video visit)",
+        "prep": "Have 3 days of food notes and the glucose log ready",
+        "location": "Video visit from home (caregiver sets up the tablet at 13:25)"
+      }
+    },
+    {
+      "fact_id": "provider.dietitian_molloy",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Teresa Molloy, MS, RD, LDN | Tel 781-555-0140 | Fax 781-555-0141 | teresa.molloy@example.org",
+      "fields": {
+        "name": "Teresa Molloy, MS, RD, LDN",
+        "phone": "781-555-0140",
+        "fax": "781-555-0141",
+        "email": "teresa.molloy@example.org",
+        "organization": "Wrenfield Regional Medical Center Outpatient Nutrition (Synthetic)"
+      }
+    },
+    {
+      "fact_id": "diet.consistent_carb",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.",
+      "fields": {
+        "meal_carb_g": "45-60",
+        "snack_carb_g": "15-20",
+        "meals_per_day": 3,
+        "snacks_per_day": 2,
+        "meal_times": {
+          "breakfast": "08:00",
+          "lunch": "12:30",
+          "supper": "18:00"
+        },
+        "snack_times": {
+          "afternoon": "16:30",
+          "evening": "20:00"
+        }
+      }
+    },
+    {
+      "fact_id": "routine.breakfast",
+      "entity": "routine",
+      "page": 3,
+      "quote": "Breakfast 8:00 AM 45-60 g",
+      "fields": {
+        "meal": "breakfast",
+        "time": "08:00",
+        "carbohydrate_g": "45-60"
+      }
+    },
+    {
+      "fact_id": "routine.lunch",
+      "entity": "routine",
+      "page": 3,
+      "quote": "Lunch 12:30 PM 45-60 g",
+      "fields": {
+        "meal": "lunch",
+        "time": "12:30",
+        "carbohydrate_g": "45-60"
+      }
+    },
+    {
+      "fact_id": "routine.afternoon_snack",
+      "entity": "routine",
+      "page": 3,
+      "quote": "Afternoon snack 4:30 PM 15-20 g",
+      "fields": {
+        "meal": "afternoon snack",
+        "time": "16:30",
+        "carbohydrate_g": "15-20"
+      }
+    },
+    {
+      "fact_id": "routine.supper",
+      "entity": "routine",
+      "page": 3,
+      "quote": "Supper 6:00 PM 45-60 g",
+      "fields": {
+        "meal": "supper",
+        "time": "18:00",
+        "carbohydrate_g": "45-60"
+      }
+    },
+    {
+      "fact_id": "routine.evening_snack",
+      "entity": "routine",
+      "page": 3,
+      "quote": "Evening snack 8:00 PM 15-20 g",
+      "fields": {
+        "meal": "evening snack",
+        "time": "20:00",
+        "carbohydrate_g": "15-20"
+      }
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Sodium: no more than 2,000 mg per day.",
+      "fields": {
+        "limit_mg_per_day": 2000
+      }
+    },
+    {
+      "fact_id": "diet.no_potassium_salt_substitutes",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Do not use salt substitutes or lite salt that contain potassium chloride (lisinopril can raise potassium).",
+      "fields": {
+        "related_med": "lisinopril"
+      }
+    },
+    {
+      "fact_id": "diet.peanut_free",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.",
+      "fields": {
+        "allergen": "peanut"
+      }
+    },
+    {
+      "fact_id": "diet.shellfish_free",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.",
+      "fields": {
+        "allergen": "shellfish"
+      }
+    },
+    {
+      "fact_id": "diet.allergen_cross_contact",
+      "entity": "diet",
+      "page": 3,
+      "quote": "Prevent cross-contact: wash hands with soap and water and use clean utensils, boards and pans before preparing Maya's food.",
+      "fields": {}
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Glipizide 2.5 mg (1/2 tablet) at 7:30 AM, 30 minutes before breakfast",
+      "fields": {
+        "name": "Glipizide",
+        "dose": "2.5 mg (1/2 tablet)",
+        "time": "07:30",
+        "food_instructions": "Take 30 minutes before breakfast and eat breakfast within 30 minutes. If breakfast will be skipped, skip this dose and call the PCP office."
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Metformin 500 mg with breakfast and with supper (8:00 AM and 6:00 PM)",
+      "fields": {
+        "name": "Metformin",
+        "dose": "500 mg (1 tablet)",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "food_instructions": "Take with food (with breakfast and with supper)."
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Lisinopril 10 mg every morning",
+      "fields": {
+        "name": "Lisinopril",
+        "dose": "10 mg (1 tablet)",
+        "time": "08:00",
+        "food_caution": "No potassium salt substitutes"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 4,
+      "quote": "Simvastatin 20 mg every evening",
+      "fields": {
+        "name": "Simvastatin",
+        "dose": "20 mg (1 tablet)",
+        "time": "20:00",
+        "food_caution": "Avoid grapefruit juice"
+      }
+    },
+    {
+      "fact_id": "diet.no_grapefruit_juice",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Avoid grapefruit juice (interacts with simvastatin).",
+      "fields": {
+        "related_med": "simvastatin"
+      }
+    },
+    {
+      "fact_id": "diet.alcohol",
+      "entity": "diet",
+      "page": 4,
+      "quote": "No alcohol while taking oxycodone; ask Dr. Lindqvist before resuming wine.",
+      "fields": {}
+    },
+    {
+      "fact_id": "safety.hypoglycemia",
+      "entity": "safety_precaution",
+      "page": 4,
+      "quote": "Low blood sugar signs: shaky, sweaty, confused, fast heartbeat, very hungry, irritable - check glucose and use the 15-15 rule if below 70 mg/dL.",
+      "fields": {
+        "threshold_mg_dl": 70,
+        "treatment": "15-15 rule"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 4,
+      "quote": "Check blood glucose twice daily at 7:15 AM (before breakfast) and 5:45 PM (before supper); target 90-150 mg/dL.",
+      "fields": {
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "frequency": "Twice daily",
+        "target": "90-150 mg/dL before meals"
+      }
+    },
+    {
+      "fact_id": "diet.protein",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Protein: about 75-90 grams a day - include a protein food at every meal and snack.",
+      "fields": {
+        "target_g_per_day": "75-90"
+      }
+    },
+    {
+      "fact_id": "diet.fiber",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Fiber: at least 21-25 grams a day, with fluids, to prevent constipation from oxycodone.",
+      "fields": {
+        "target_g_per_day": "21-25"
+      }
+    },
+    {
+      "fact_id": "diet.fluids",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Fluids: 6-8 cups (48-64 oz) a day unless the nurse or doctor says otherwise; mostly water.",
+      "fields": {
+        "target_cups": "6-8",
+        "target_oz": "48-64"
+      }
+    },
+    {
+      "fact_id": "diet.sample_menu",
+      "entity": "diet",
+      "page": 4,
+      "quote": "About 180 g carbohydrate, about 1,200 mg sodium, about 88 g protein, about 30 g fiber",
+      "fields": {
+        "meals": [
+          {
+            "meal": "Breakfast 08:00",
+            "items": "1 cup cooked oatmeal with 1/2 cup blueberries and cinnamon; 1 slice whole-grain toast with 1 tsp butter; 1 scrambled egg; coffee with 2 oz 2% milk",
+            "carb_g": 53,
+            "sodium_mg": 255
+          },
+          {
+            "meal": "Lunch 12:30",
+            "items": "1 1/2 cups homemade low-sodium lentil and vegetable soup; 1 small whole-wheat roll; side salad with olive oil and vinegar",
+            "carb_g": 48,
+            "sodium_mg": 500
+          },
+          {
+            "meal": "Afternoon snack 16:30",
+            "items": "1 small apple with 1 oz sharp cheddar",
+            "carb_g": 15,
+            "sodium_mg": 180
+          },
+          {
+            "meal": "Supper 18:00",
+            "items": "3 oz roast chicken with rosemary; 2/3 cup brown rice; 1 cup green beans with olive oil and garlic; 1/2 cup sauteed zucchini; 1 small square dark chocolate",
+            "carb_g": 47,
+            "sodium_mg": 200
+          },
+          {
+            "meal": "Evening snack 20:00",
+            "items": "3/4 cup plain Greek yogurt with 1/2 cup blueberries; chamomile tea",
+            "carb_g": 17,
+            "sodium_mg": 60
+          }
+        ],
+        "day_totals": "About 180 g carbohydrate, about 1,200 mg sodium, about 88 g protein, about 30 g fiber",
+        "approximate": true
+      }
+    },
+    {
+      "fact_id": "food.oatmeal",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Oatmeal with blueberries and cinnamon Likes",
+      "fields": {
+        "item": "Oatmeal with blueberries and cinnamon",
+        "preference": "like",
+        "notes": "Her usual breakfast"
+      }
+    },
+    {
+      "fact_id": "food.eggs",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Soft scrambled eggs Likes",
+      "fields": {
+        "item": "Soft scrambled eggs",
+        "preference": "like",
+        "notes": "Breakfast, with whole-grain toast"
+      }
+    },
+    {
+      "fact_id": "food.greek_yogurt",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Plain Greek yogurt with berries Likes",
+      "fields": {
+        "item": "Plain Greek yogurt with berries",
+        "preference": "like",
+        "notes": "Evening snack"
+      }
+    },
+    {
+      "fact_id": "food.roast_chicken",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Roast chicken with rosemary Likes",
+      "fields": {
+        "item": "Roast chicken with rosemary",
+        "preference": "like",
+        "notes": "Uses rosemary from her windowsill herb pot"
+      }
+    },
+    {
+      "fact_id": "food.lentil_soup",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Homemade lentil and vegetable soup Likes",
+      "fields": {
+        "item": "Homemade lentil and vegetable soup",
+        "preference": "like",
+        "notes": "Her own recipe, made without added salt"
+      }
+    },
+    {
+      "fact_id": "food.garden_vegetables",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Green beans, zucchini and tomatoes Likes",
+      "fields": {
+        "item": "Green beans, zucchini and tomatoes",
+        "preference": "like",
+        "notes": "Prefers fresh or frozen"
+      }
+    },
+    {
+      "fact_id": "food.apple_cheddar",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Apple slices with sharp cheddar Likes",
+      "fields": {
+        "item": "Apple slices with sharp cheddar",
+        "preference": "like",
+        "notes": "Afternoon snack"
+      }
+    },
+    {
+      "fact_id": "food.chamomile_tea",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Chamomile tea Likes",
+      "fields": {
+        "item": "Chamomile tea",
+        "preference": "like",
+        "notes": "In the evening"
+      }
+    },
+    {
+      "fact_id": "food.coffee",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "One cup of regular coffee with 2% milk at breakfast Likes",
+      "fields": {
+        "item": "One cup of regular coffee with 2% milk at breakfast",
+        "preference": "like",
+        "notes": "Decaf after that"
+      }
+    },
+    {
+      "fact_id": "food.dark_chocolate",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "One small square of dark chocolate after supper Likes",
+      "fields": {
+        "item": "One small square of dark chocolate after supper",
+        "preference": "like",
+        "notes": "Counted in supper carbohydrate"
+      }
+    },
+    {
+      "fact_id": "food.dislike_liver",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Liver Dislikes",
+      "fields": {
+        "item": "Liver",
+        "preference": "dislike",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_okra",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Okra Dislikes",
+      "fields": {
+        "item": "Okra",
+        "preference": "dislike",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_spicy",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Very spicy food Dislikes",
+      "fields": {
+        "item": "Very spicy food",
+        "preference": "dislike",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_lamb",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Lamb Dislikes",
+      "fields": {
+        "item": "Lamb",
+        "preference": "dislike",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_canned_vegetables",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Canned vegetables Dislikes",
+      "fields": {
+        "item": "Canned vegetables",
+        "preference": "dislike",
+        "notes": "Finds them mushy and salty"
+      }
+    },
+    {
+      "fact_id": "food.dislike_diet_soda",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Diet soda Dislikes",
+      "fields": {
+        "item": "Diet soda",
+        "preference": "dislike",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.cooking_participation",
+      "entity": "food_preference",
+      "page": 5,
+      "quote": "Helps cook while seated Habit",
+      "fields": {
+        "item": "Helps cook while seated",
+        "preference": "habit",
+        "notes": "Likes to wash and chop vegetables and season food sitting at the kitchen table; family recipe box is in the drawer left of the stove"
+      }
+    }
+  ],
+  "page_text": [
+    "1 Wrenfield Way, Building C\nWrenfield Regional Medical Center (Synthetic)\nBurlington, MA 01803\nTel 781-555-0140\nOutpatient Nutrition Services - Medical Nutrition Therapy\nFax 781-555-0141\nwww.example.org\nMEDICAL NUTRITION THERAPY PLAN Visit date 11/18/2026\nVisit type Telehealth video\nInitial nutrition consultation - telehealth (video) visit\nDietitian Teresa Molloy, MS, RD,\nLDN\nReferred by Grace Lindqvist, MD\nPatient: Maya R. Ellison | DOB: 03/14/1948 | Age: 78 | Sex: Female | MRN: SYN-000482\nReferring physician: Grace Lindqvist, MD, Pleasant Ridge Primary Care (Synthetic), Tel 781-555-0120, Fax 781-555-0121\nReason for referral: medical nutrition therapy for type 2 diabetes and hypertension (diet orders: consistent carbohydrate; 2,000\nmg sodium) during recovery from right total knee arthroplasty on 11/10/2026. Patient seen by secure video from her home.\nNutrition Assessment\nPertinent diagnoses\nDiagnosis ICD-10 Notes\nType 2 diabetes mellitus without complications E11.9 Since 2016; chronic, controlled; A1c 7.2% (10/27/2026)\nEssential (primary) hypertension I10 Since 2012; chronic, controlled\nAftercare following right total knee arthroplasty Z47.1, Z96.651 Surgery 11/10/2026; active - home rehabilitation\nAcute postoperative blood loss anemia, mild D62 Resolving; Hgb 10.9 g/dL (2026-11-11)\nVitamin D insufficiency (history) E55.9 Vitamin D3 1,000 units daily\nAnthropometrics\nHeight 5 ft 4 in (163 cm); weight 168 lb (76.2 kg) on 11/13/2026; BMI 28.8. Goal: maintain current weight while healing.\nPertinent labs\nTest Result Date Test Result Date\nHemoglobin A1c 7.2% 10/27/2026 eGFR 64 mL/min/1.73 m2 11/11/2026\nHemoglobin 10.9 g/dL 11/11/2026 Potassium 4.3 mmol/L 11/11/2026\nCreatinine 0.9 mg/dL 11/11/2026 Glucose 168 mg/dL 11/11/2026\nInpatient glucose 142-214 mg/dL on correction-scale insulin; metformin and glipizide resumed at discharge.\nMedications with nutrition implications\nMedication Dose and schedule Nutrition note\nGlipizide 5 mg tablet 2.5 mg (1/2 tablet), once daily, 30 minutes before Low blood sugar risk; do not skip\nbreakfast or delay breakfast\nMetformin 500 mg tablet 500 mg (1 tablet), twice daily with breakfast and Take with food\nsupper\nLisinopril 10 mg tablet 10 mg (1 tablet), once daily in the morning No potassium salt substitutes\nSimvastatin 20 mg tablet 20 mg (1 tablet), once daily in the evening Avoid grapefruit juice\nOxycodone 5 mg tablet 5 mg (1 tablet), every 6 hours as needed for severe Constipation; no alcohol\npain\nSennosides 8.6 mg / docusate sodium 50 mg 2 tablets, once daily at bedtime (evening medicines) Take with a full glass of water\ntablet\nVitamin D3 (cholecalciferol) 25 mcg (1,000 1,000 units (1 tablet), once daily with breakfast Take with a meal\nunits) tablet\nFood allergies and intolerances\nAllergy - reaction - severity Comment\nPeanuts - anaphylaxis (hives, lip and throat swelling) - severe Confirmed by allergist (skin testing, 1994)\nNUT-MNT-02 Medical Nutrition Therapy Plan (Rev. 04/2026) Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | MRN SYN-000482 | DOB 03/14/1948 | MNT visit 11/18/2026 Wrenfield Regional Medical Center (Synthetic)\nAllergy - reaction - severity Comment\nShellfish - hives and vomiting - moderate Avoids all shellfish, including mollusks, on her allergist's advice\nPenicillin - hives - moderate (medication) Not food related\nDiet and food history\nUsual pattern of 3 meals and 2 snacks: breakfast 8:00 AM at the kitchen table, lunch 12:30 PM, afternoon snack 4:30 PM,\nsupper 6:00 PM, evening snack 8:00 PM (often with chamomile tea). Usual breakfast is oatmeal with blueberries and\ncinnamon. Makes her own lentil and vegetable soup recipe without added salt; currently needs meals prepared and served but\nlikes to help seated at the kitchen table. Alcohol: before surgery, a glass of wine with dinner about twice a week; none while\ntaking oxycodone.\nChewing and swallowing: Regular texture with thin liquids; no chewing or swallowing problems.\nEstimated needs\nNutrient Target Basis\nCarbohydrate 45-60 g per meal; 15-20 g per snack Consistent-carbohydrate diet order\nProtein 75-90 g/day Healing after surgery (weight 76.2 kg)\nFiber 21-25 g/day Constipation prevention while taking oxycodone\nFluids 6-8 cups (48-64 oz)/day No fluid restriction\nSodium 2,000 mg/day or less Hypertension diet order\nNutrition Prescription\nDiet order as planned\nConsistent-carbohydrate diet (45-60 g carbohydrate per meal, 15-20 g per snack, 3 meals and 2 snacks), 2,000 mg sodium, strictly\npeanut-free and shellfish-free, regular texture with thin liquids; protein 75-90 g/day; fiber 21-25 g/day; fluids 48-64 oz/day; no\ngrapefruit juice; no potassium salt substitutes; no alcohol while taking oxycodone.\nNutrition Interventions and Education\n• Carbohydrate counting and the plate method; even carbohydrate distribution at consistent meal times; breakfast within 30 minutes of glipizide.\n• Sodium label reading: under 600 mg per serving for a main dish and under 300 mg for a side dish.\n• Peanut and shellfish avoidance, label reading (including undeclared mollusks) and kitchen cross-contact prevention for family and caregivers.\n• Drug-nutrient interactions: grapefruit juice with simvastatin; potassium salt substitutes with lisinopril.\n• Recognizing and treating low blood sugar (15-15 rule); juice saved for treating lows.\n• Protein, fiber and fluid targets for healing and regular bowels; sample menu built from her favorite foods.\nWritten eating plan (attached) reviewed on screen and sent to the patient portal; copy to the referring physician.\nMonitoring and Evaluation\nGoal: Follow the consistent-carbohydrate, 2,000 mg sodium, peanut-free and shellfish-free plan with no allergen exposures\nand weight within 3 lb of 168 lb (target date 12/16/2026).\n• Monitor: fingerstick glucose log (twice daily) - 90-150 mg/dL before meals; weekly Monday weight; meal intake and food notes; bowel pattern; any\nallergen exposure.\n• Evaluate at follow-up: glucose pattern, weight trend, adherence to carbohydrate and sodium targets.\nFollow-up: Dietitian video visit Wednesday 12/16/2026 at 1:30 PM (30 minutes). Have 3 days of food notes and the glucose\nlog ready.\n11/18/2026\nRegistered dietitian (electronically signed) Date\nTeresa Molloy, MS, RD, LDN\nTeresa Molloy, MS, RD, LDN | Tel 781-555-0140 | Fax 781-555-0141 | teresa.molloy@example.org\ncc: Grace Lindqvist, MD, Pleasant Ridge Primary Care (Synthetic) (fax 781-555-0121)\nNUT-MNT-02 Medical Nutrition Therapy Plan (Rev. 04/2026) Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | MRN SYN-000482 | DOB 03/14/1948 | MNT visit 11/18/2026 Wrenfield Regional Medical Center (Synthetic)\nYour Eating Plan\nFor Maya R. Ellison and her caregivers - from your nutrition visit on 11/18/2026. Keep this page on the kitchen clipboard\nwith the glucose log.\n1. Carbohydrate: same amount, same times, every day\nCarbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.\nSpread carbohydrate evenly through the day and keep meal times consistent. Do not skip meals, especially breakfast after the glipizide dose. Choose\nwhole grains, beans, vegetables and whole fruit; limit sweets and sweetened drinks.\nMeal Time Carbohydrate Ideas from her favorite foods\nBreakfast 8:00 AM 45-60 g Oatmeal with blueberries and cinnamon, toast, scrambled egg\nLunch 12:30 PM 45-60 g Lentil and vegetable soup, whole-wheat roll, salad\nAfternoon snack 4:30 PM 15-20 g Small apple with sharp cheddar\nSupper 6:00 PM 45-60 g Roast chicken, brown rice, green beans, zucchini\nEvening snack 8:00 PM 15-20 g Plain Greek yogurt with berries; chamomile tea\nPlate method (9-inch plate)\nHalf: non-starchy vegetables such as green beans, zucchini, tomatoes or salad.\nQuarter: protein such as chicken, fish, eggs, tofu or Greek yogurt.\nQuarter: whole grains, beans or starchy vegetables (brown rice, oatmeal, whole-wheat bread).\nAdd a glass of water. Fruit counts as carbohydrate.\n2. Sodium (salt)\nSodium: no more than 2,000 mg per day.\nNo salt shaker at the table and only a pinch in cooking. Read labels: choose foods with less than 600 mg sodium per serving for a main dish and less\nthan 300 mg for a side. Limit deli meats, canned soups, frozen dinners, pickles, soy sauce and restaurant food.\nDo not use salt substitutes or lite salt that contain potassium chloride (lisinopril can raise potassium). Use salt-free herb and spice blends whose\ningredient list does not include potassium chloride.\n3. Food allergies: peanut and shellfish\nStrictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil. Also avoid mixed nuts, trail mix, granola and baked\ngoods unless the label is checked, and satay or Thai-style peanut sauces. Do not buy foods labeled 'may contain peanuts' or\n'made in a facility that processes peanuts'. Read the label every time, even for familiar products. No peanut products are kept in\nthe house.\nStrictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops. Avoid seafood stocks,\nchowders, paella and dishes cooked with shellfish. Crustacean shellfish must be named on U.S. food labels, but clams, mussels,\noysters and scallops do not have to be, so check ingredient lists.\nCross-contact. Prevent cross-contact: wash hands with soap and water and use clean utensils, boards and pans before\npreparing Maya's food. Hand sanitizer gel does not remove food proteins. Wash cutting boards, pans and utensils in hot soapy\nwater after any contact with peanuts or shellfish. Never fry Maya's food in oil used for shellfish. Caregivers and visitors do not\nbring or eat peanut or shellfish foods in the home. Before ordering takeout, ask about peanut ingredients, shared fryers and\nshellfish.\nIf a reaction happens: Anaphylaxis: give the epinephrine auto-injector into the outer thigh, call 911, lie her down with legs raised (sit up if breathing is\nhard); second dose after 5 minutes if not improving.\n4. Medicines and food\n• Glipizide 2.5 mg (1/2 tablet) at 7:30 AM, 30 minutes before breakfast: take 30 minutes before breakfast and eat\nbreakfast within 30 minutes. If breakfast will be skipped, skip this dose and call the PCP office.\nNUT-MNT-02 Medical Nutrition Therapy Plan (Rev. 04/2026) Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | MRN SYN-000482 | DOB 03/14/1948 | MNT visit 11/18/2026 Wrenfield Regional Medical Center (Synthetic)\n• Metformin 500 mg with breakfast and with supper (8:00 AM and 6:00 PM): take with food (with breakfast and with\nsupper).\n• Lisinopril 10 mg every morning: do not use salt substitutes or lite salt that contain potassium chloride (lisinopril can raise\npotassium).\n• Simvastatin 20 mg every evening: Avoid grapefruit juice (interacts with simvastatin).\n• Oxycodone (only as needed for severe pain): No alcohol while taking oxycodone; ask Dr. Lindqvist before resuming\nwine.\n5. Low blood sugar (glipizide)\nLow blood sugar signs: shaky, sweaty, confused, fast heartbeat, very hungry, irritable - check glucose and use the\n15-15 rule if below 70 mg/dL.\n• Do not skip or delay meals after glipizide\n• Glucose tablets (4 g each) in the kitchen drawer and on the nightstand; 4 oz juice boxes in the refrigerator door\n• 15-15 rule: 15 grams fast sugar (4 oz juice or 4 glucose tablets), recheck in 15 minutes, repeat if still below 70\n• Call 911 if she is unconscious, cannot swallow safely or glucose is below 54 mg/dL with confusion; give nothing by mouth if she cannot swallow\nCheck blood glucose twice daily at 7:15 AM (before breakfast) and 5:45 PM (before supper); target 90-150 mg/dL.\nCall the PCP office the same day if glucose is above 300 mg/dL once, or above 250 mg/dL on two checks in a row (after hours 781-555-0122).\n6. Protein, fiber and fluids\n• Protein: about 75-90 grams a day - include a protein food at every meal and snack. Good choices: eggs, plain Greek\nyogurt, cheese, chicken, turkey, fish, beans, lentils and tofu.\n• Fiber: at least 21-25 grams a day, with fluids, to prevent constipation from oxycodone. Whole grains, beans and\nlentils, vegetables, and fruit with the skin on.\n• Fluids: 6-8 cups (48-64 oz) a day unless the nurse or doctor says otherwise; mostly water. Offer a glass of water with\neach meal, with medicines and with each exercise session. No fluid restriction. Save juice for treating low blood sugar. One\ncup of regular coffee at breakfast; decaf or herbal tea after that.\n7. Sample one-day menu\nMeal Menu (approximate portions) Carb (g) Sodium (mg)\nBreakfast 8:00 AM 1 cup cooked oatmeal with 1/2 cup blueberries and cinnamon; 1 slice 53 255\nwhole-grain toast with 1 tsp butter; 1 scrambled egg; coffee with 2 oz 2% milk\nLunch 12:30 PM 1 1/2 cups homemade low-sodium lentil and vegetable soup; 1 small 48 500\nwhole-wheat roll; side salad with olive oil and vinegar\nAfternoon snack 4:30 1 small apple with 1 oz sharp cheddar 15 180\nPM\nSupper 6:00 PM 3 oz roast chicken with rosemary; 2/3 cup brown rice; 1 cup green beans with 47 200\nolive oil and garlic; 1/2 cup sauteed zucchini; 1 small square dark chocolate\nEvening snack 8:00 3/4 cup plain Greek yogurt with 1/2 cup blueberries; chamomile tea 17 60\nPM\nDay totals: About 180 g carbohydrate, about 1,200 mg sodium, about 88 g protein, about 30 g fiber.\n8. Foods to choose and foods to limit\nChoose more often Limit or avoid\nWhole grains: oatmeal, brown rice, whole-wheat bread Sweets and sweetened drinks\nBeans, lentils, tofu, eggs, plain Greek yogurt, cheese Deli meats, canned soups, frozen dinners\nChicken, turkey and fish (never shellfish) Pickles, soy sauce and restaurant food\nFresh or frozen vegetables; whole fruit with the skin Juice (save it for treating low blood sugar)\nWater; decaf coffee or herbal tea after breakfast Salt shaker at the table (a pinch in cooking only)\nSalt-free herb and spice blends (no potassium chloride) Grapefruit juice, potassium salt substitutes, alcohol\nNUT-MNT-02 Medical Nutrition Therapy Plan (Rev. 04/2026) Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | MRN SYN-000482 | DOB 03/14/1948 | MNT visit 11/18/2026 Wrenfield Regional Medical Center (Synthetic)\n9. Food likes and dislikes\nFood Preference Notes\nOatmeal with blueberries and cinnamon Likes Her usual breakfast\nSoft scrambled eggs Likes Breakfast, with whole-grain toast\nPlain Greek yogurt with berries Likes Evening snack\nRoast chicken with rosemary Likes Uses rosemary from her windowsill herb pot\nHomemade lentil and vegetable soup Likes Her own recipe, made without added salt\nGreen beans, zucchini and tomatoes Likes Prefers fresh or frozen\nApple slices with sharp cheddar Likes Afternoon snack\nChamomile tea Likes In the evening\nOne cup of regular coffee with 2% milk at breakfast Likes Decaf after that\nOne small square of dark chocolate after supper Likes Counted in supper carbohydrate\nLiver Dislikes\nOkra Dislikes\nVery spicy food Dislikes\nLamb Dislikes\nCanned vegetables Dislikes Finds them mushy and salty\nDiet soda Dislikes\nHelps cook while seated Habit Likes to wash and chop vegetables and season food sitting\nat the kitchen table; family recipe box is in the drawer left of\nthe stove\nNext visit and questions\nDietitian video visit Wednesday 12/16/2026 at 1:30 PM. Caregiver sets up the tablet at 1:25 PM. Have 3 days of food notes\nand the glucose log ready.\nQuestions about this plan? Call Teresa Molloy, MS, RD, LDN at 781-555-0140 or email teresa.molloy@example.org. For blood sugar or medicine\nquestions call Grace Lindqvist, MD at 781-555-0120.\nNUT-MNT-02 Medical Nutrition Therapy Plan (Rev. 04/2026) Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

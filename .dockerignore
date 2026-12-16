@@ -1,0 +1,19 @@
+# Keep media/ in the image: server/routes/media.js serves the cover page's demo video from it.
+node_modules
+web/node_modules
+web/dist
+.data*
+.env
+.env.*
+!.env.example
+.git
+tools/docgen/.venv
+tools/docgen/_scratch
+evals/*/results
+test-results
+playwright-report
+
+*.db*
+*.sqlite*
+*.log
+**/.private

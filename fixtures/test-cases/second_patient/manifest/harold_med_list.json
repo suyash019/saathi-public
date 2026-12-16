@@ -1,0 +1,186 @@
+{
+  "document_id": "harold_med_list",
+  "filename": "harold_bishop_medication_list_2026-11-20.pdf",
+  "title": "Current Medication List",
+  "category": "medication_list",
+  "document_date": "2026-11-20",
+  "author": "Oren Halvorsen, MD",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient Harold J. Bishop Date of birth 06/09/1942 (age 84)",
+      "fields": {
+        "name": "Harold J. Bishop",
+        "dob": "1942-06-09",
+        "mrn": "SYN-000913"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "22 Wexley Terrace, Apt 1, Somerville, MA 02144",
+      "fields": {
+        "address": "22 Wexley Terrace, Apt 1, Somerville, MA 02144"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_halvorsen",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Provider Oren Halvorsen, MD",
+      "fields": {
+        "name": "Oren Halvorsen, MD"
+      }
+    },
+    {
+      "fact_id": "provider.cardiology_achterberg",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Heart medicines are managed by Samuel Achterberg, MD",
+      "fields": {
+        "name": "Samuel Achterberg, MD",
+        "phone": "617-555-0174"
+      }
+    },
+    {
+      "fact_id": "provider.pharmacy_marlowe",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Marlowe Square Pharmacy (Synthetic), 617-555-0178",
+      "fields": {
+        "name": "Marlowe Square Pharmacy (Synthetic)",
+        "phone": "617-555-0178"
+      }
+    },
+    {
+      "fact_id": "allergy.codeine",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Codeine - severe nausea and vomiting - moderate",
+      "fields": {
+        "allergen": "Codeine",
+        "reaction": "Severe nausea and vomiting",
+        "severity": "moderate"
+      }
+    },
+    {
+      "fact_id": "condition.hfref",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Chronic systolic (congestive) heart failure (ejection fraction 35%) (I50.22)",
+      "fields": {
+        "name": "Chronic systolic (congestive) heart failure (ejection fraction 35%)",
+        "icd10": "I50.22"
+      }
+    },
+    {
+      "fact_id": "condition.afib",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Permanent atrial fibrillation (I48.21)",
+      "fields": {
+        "name": "Permanent atrial fibrillation",
+        "icd10": "I48.21"
+      }
+    },
+    {
+      "fact_id": "condition.ckd3a",
+      "entity": "condition",
+      "page": 1,
+      "quote": "Chronic kidney disease, stage 3a (N18.31)",
+      "fields": {
+        "name": "Chronic kidney disease, stage 3a",
+        "icd10": "N18.31"
+      }
+    },
+    {
+      "fact_id": "med.apixaban",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Take 1 tablet (2.5 mg) by mouth twice daily at 8 AM and 8 PM.",
+      "fields": {
+        "name": "Apixaban 2.5 mg tablet",
+        "dose": "2.5 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "twice daily",
+        "times": [
+          "08:00",
+          "20:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.metoprolol_succinate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Take 1 tablet (25 mg) by mouth once daily at 8 AM. Do not crush or chew.",
+      "fields": {
+        "name": "Metoprolol succinate ER 25 mg tablet",
+        "dose": "25 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.furosemide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Take 1 tablet (40 mg) by mouth once daily at 8 AM.",
+      "fields": {
+        "name": "Furosemide 40 mg tablet",
+        "dose": "40 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.spironolactone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Take 1/2 tablet (12.5 mg) by mouth once daily at 8 AM.",
+      "fields": {
+        "name": "Spironolactone 25 mg tablet",
+        "dose": "12.5 mg (1/2 tablet)",
+        "route": "by mouth",
+        "frequency": "once daily in the morning",
+        "times": [
+          "08:00"
+        ],
+        "prn": false
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Take 1 tablet (500 mg) by mouth every 6 hours as needed for pain. Do not take more than 3,000 mg in 24 hours.",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "route": "by mouth",
+        "frequency": "every 6 hours as needed for pain",
+        "times": [],
+        "prn": true
+      }
+    }
+  ],
+  "page_text": [
+    "61 Dunmore Street\nLowell Street Family Medicine (Synthetic)\nSomerville, MA 02144\nTel 617-555-0176 | Fax 617-555-0177\nFamily Medicine | After Visit Summary\nCURRENT MEDICATION LIST Printed 11/20/2026\nProvider Oren Halvorsen, MD\nKeep this list with you and bring it to every visit\nMRN SYN-000913\nPatient Harold J. Bishop\nDate of birth 06/09/1942 (age 84)\nAddress 22 Wexley Terrace, Apt 1, Somerville, MA 02144\nPharmacy Marlowe Square Pharmacy (Synthetic), 617-555-0178\nAllergies\nCodeine - severe nausea and vomiting - moderate\nProblem List\nChronic systolic (congestive) heart failure (ejection fraction 35%) (I50.22)\nPermanent atrial fibrillation (I48.21)\nChronic kidney disease, stage 3a (N18.31)\nYour Medicines\nApixaban 2.5 mg tablet\nTake 1 tablet (2.5 mg) by mouth twice daily at 8 AM and 8 PM.\nFor: Stroke prevention (atrial fibrillation). Prescribed by Samuel Achterberg, MD. Blood thinner: do not skip doses; no ibuprofen, naproxen or aspirin\nunless the cardiologist says so.\nMetoprolol succinate ER 25 mg tablet\nTake 1 tablet (25 mg) by mouth once daily at 8 AM. Do not crush or chew.\nFor: Heart failure and heart rate control. Prescribed by Samuel Achterberg, MD. Call the cardiology office if the pulse is below 50 or the top blood\npressure number is below 90.\nFurosemide 40 mg tablet\nTake 1 tablet (40 mg) by mouth once daily at 8 AM.\nFor: Water pill (heart failure). Prescribed by Samuel Achterberg, MD.\nSpironolactone 25 mg tablet\nTake 1/2 tablet (12.5 mg) by mouth once daily at 8 AM.\nFor: Heart failure. Prescribed by Samuel Achterberg, MD.\nAcetaminophen 500 mg tablet (as needed)\nTake 1 tablet (500 mg) by mouth every 6 hours as needed for pain. Do not take more than 3,000 mg in 24 hours.\nFor: Pain (preferred over ibuprofen or naproxen). Prescribed by Oren Halvorsen, MD.\nWhen to Take Your Medicines\nMedicine Morning 8 AM Evening 8 PM Other\nApixaban 2.5 mg X X\nMetoprolol succinate ER 25 mg X\nFurosemide 40 mg X\nSpironolactone 25 mg X\nAcetaminophen 500 mg As needed\nImportant: Do not take ibuprofen (Advil, Motrin) or naproxen (Aleve) while on apixaban. Ask the pharmacist before starting any new medicine, vitamin or\nsupplement.\nHeart medicines are managed by Samuel Achterberg, MD, Mystic Valley Heart Associates (Synthetic), 617-555-0174. Questions about this list: call\nLowell Street Family Medicine (Synthetic) at 617-555-0176.\nCurrent Medication List - Lowell Street Family Medicine (Synthetic) Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

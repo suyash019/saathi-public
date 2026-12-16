@@ -1,0 +1,2760 @@
+{
+ "recordedAt": "2026-11-28T03:24:54.000Z",
+ "source": "https://api-v3.mbta.com/alerts?filter[activity]=USING_WHEELCHAIR (fixed system-wide request, no key)",
+ "note": "Recorded MBTA v3 accessibility alerts, used when SAATHI_OFFLINE=1 or LLM_PROVIDER=mock so tests and the demo never depend on the network. Shown to the caregiver as a recording, never as live.",
+ "body": {
+  "data": [
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": "2026-12-02T03:00:00-05:00",
+       "start": "2026-09-22T03:00:00-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "State Elevator 803 (Forest Hills platform to Washington Street, Milk Street) is unavailable due to maintenance through Tuesday, December 1. ",
+     "informed_entity": [
+      {
+       "stop": "70022",
+       "route": "Blue",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70023",
+       "route": "Blue",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70041",
+       "route": "Blue",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70042",
+       "route": "Blue",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "door-state-meeting",
+       "route": "Blue",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "place-state",
+       "route": "Blue",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70022",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70023",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70041",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "70042",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "door-state-meeting",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      },
+      {
+       "stop": "place-state",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "803"
+      }
+     ],
+     "updated_at": "2026-10-12T11:55:34-04:00"
+    },
+    "id": "1031519",
+    "links": {
+     "self": "/alerts/1031519"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "70022",
+        "type": "stop"
+       },
+       {
+        "id": "70023",
+        "type": "stop"
+       },
+       {
+        "id": "70041",
+        "type": "stop"
+       },
+       {
+        "id": "70042",
+        "type": "stop"
+       },
+       {
+        "id": "door-state-meeting",
+        "type": "stop"
+       },
+       {
+        "id": "place-state",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-10-01T08:08:25-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Natick Center Elevator 751 (Track 2 to street) is unavailable.",
+     "informed_entity": [
+      {
+       "stop": "WML-0177-02",
+       "route": "CR-Worcester",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "751"
+      },
+      {
+       "stop": "place-WML-0177",
+       "route": "CR-Worcester",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "751"
+      }
+     ],
+     "updated_at": "2026-10-07T15:54:46-04:00"
+    },
+    "id": "1036024",
+    "links": {
+     "self": "/alerts/1036024"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "WML-0177-02",
+        "type": "stop"
+       },
+       {
+        "id": "place-WML-0177",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-11-26T19:14:01-05:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Arlington Elevator 962 (Copley & West platform to lobby) is unavailable due to maintenance.",
+     "informed_entity": [
+      {
+       "stop": "70157",
+       "route": "Green-B",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "place-armnl",
+       "route": "Green-B",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "70157",
+       "route": "Green-C",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "place-armnl",
+       "route": "Green-C",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "70157",
+       "route": "Green-D",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "place-armnl",
+       "route": "Green-D",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "70157",
+       "route": "Green-E",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      },
+      {
+       "stop": "place-armnl",
+       "route": "Green-E",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "962"
+      }
+     ],
+     "updated_at": "2026-11-26T19:14:02-05:00"
+    },
+    "id": "1047736",
+    "links": {
+     "self": "/alerts/1047736"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "70157",
+        "type": "stop"
+       },
+       {
+        "id": "place-armnl",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-09-17T11:18:04-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "South Acton Elevator 704 (Track 1 (outbound platform) to pedestrian bridge) is unavailable.",
+     "informed_entity": [
+      {
+       "stop": "FR-0253-01",
+       "route": "CR-Fitchburg",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "704"
+      },
+      {
+       "stop": "FR-0253-B",
+       "route": "CR-Fitchburg",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "704"
+      },
+      {
+       "stop": "place-FR-0253",
+       "route": "CR-Fitchburg",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "704"
+      }
+     ],
+     "updated_at": "2026-10-07T15:56:17-04:00"
+    },
+    "id": "1033322",
+    "links": {
+     "self": "/alerts/1033322"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "FR-0253-01",
+        "type": "stop"
+       },
+       {
+        "id": "FR-0253-B",
+        "type": "stop"
+       },
+       {
+        "id": "place-FR-0253",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-10-22T10:48:48-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Worcester Elevator 781 (Platform to pedestrian bridge) is unavailable. Please use the elevator in the main facility at 2 Washington Sq.",
+     "informed_entity": [
+      {
+       "stop": "WML-0442-CS",
+       "route": "CR-Worcester",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "781"
+      },
+      {
+       "stop": "place-WML-0442",
+       "route": "CR-Worcester",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "781"
+      }
+     ],
+     "updated_at": "2026-10-22T10:48:48-04:00"
+    },
+    "id": "1040512",
+    "links": {
+     "self": "/alerts/1040512"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "WML-0442-CS",
+        "type": "stop"
+       },
+       {
+        "id": "place-WML-0442",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-04-28T14:00:23-04:00"
+      }
+     ],
+     "effect": "ACCESS_ISSUE",
+     "header": "Lynn Elevators 929 (Street to parking garage) and 930 (Street to parking garage) are unavailable until further notice. Please use the accessible parking spaces on the ground level of the garage while the elevators are out of service.",
+     "informed_entity": [
+      {
+       "stop": "ER-0115",
+       "route": "426",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "426",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "426",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "429",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "429",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "429",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "435",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "435",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "435",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "436",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "436",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "436",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "439",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "439",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "439",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "441",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "441",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "441",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "442",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "442",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "442",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "929"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "426",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "426",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "426",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "429",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "429",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "429",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "435",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "435",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "435",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "436",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "436",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "436",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "439",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "439",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "439",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "441",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "441",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "441",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "442",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "442",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "442",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-01",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      },
+      {
+       "stop": "ER-0115-02",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "930"
+      }
+     ],
+     "updated_at": "2026-04-28T14:08:17-04:00"
+    },
+    "id": "1007380",
+    "links": {
+     "self": "/alerts/1007380"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "ER-0115",
+        "type": "stop"
+       },
+       {
+        "id": "ER-0115-01",
+        "type": "stop"
+       },
+       {
+        "id": "ER-0115-02",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-11-25T15:05:01-05:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Copley Elevator 977 (Kenmore & West, Heath Street platform to Boylston Street) is unavailable due to maintenance.",
+     "informed_entity": [
+      {
+       "stop": "70155",
+       "route": "Green-B",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "door-coecl-church",
+       "route": "Green-B",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "place-coecl",
+       "route": "Green-B",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "70155",
+       "route": "Green-C",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "door-coecl-church",
+       "route": "Green-C",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "place-coecl",
+       "route": "Green-C",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "70155",
+       "route": "Green-D",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "door-coecl-church",
+       "route": "Green-D",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "place-coecl",
+       "route": "Green-D",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "70155",
+       "route": "Green-E",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "door-coecl-church",
+       "route": "Green-E",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      },
+      {
+       "stop": "place-coecl",
+       "route": "Green-E",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "977"
+      }
+     ],
+     "updated_at": "2026-11-25T15:05:01-05:00"
+    },
+    "id": "1047601",
+    "links": {
+     "self": "/alerts/1047601"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "70155",
+        "type": "stop"
+       },
+       {
+        "id": "door-coecl-church",
+        "type": "stop"
+       },
+       {
+        "id": "place-coecl",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": "2026-12-02T03:00:00-05:00",
+       "start": "2026-09-22T03:00:00-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Downtown Crossing Elevator 869 (Alewife platform to Summer Street Concourse) is unavailable due to maintenance through Tuesday, December 1.",
+     "informed_entity": [
+      {
+       "stop": "place-dwnxg",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "70078",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "door-dwnxg-101arch",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "door-dwnxg-macys",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "door-dwnxg-rochebros",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "door-dwnxg-summer",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "door-dwnxg-summereast",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      },
+      {
+       "stop": "place-dwnxg",
+       "route": "Red",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "869"
+      }
+     ],
+     "updated_at": "2026-10-12T11:54:37-04:00"
+    },
+    "id": "1031518",
+    "links": {
+     "self": "/alerts/1031518"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "place-dwnxg",
+        "type": "stop"
+       },
+       {
+        "id": "70078",
+        "type": "stop"
+       },
+       {
+        "id": "door-dwnxg-101arch",
+        "type": "stop"
+       },
+       {
+        "id": "door-dwnxg-macys",
+        "type": "stop"
+       },
+       {
+        "id": "door-dwnxg-rochebros",
+        "type": "stop"
+       },
+       {
+        "id": "door-dwnxg-summer",
+        "type": "stop"
+       },
+       {
+        "id": "door-dwnxg-summereast",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-10-19T17:37:39-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Salem Elevator 997 (Bridge St to parking garage to busway and platforms) is unavailable due to maintenance.",
+     "informed_entity": [
+      {
+       "stop": "37150",
+       "route": "450",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-B",
+       "route": "450",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-S",
+       "route": "450",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "place-ER-0168",
+       "route": "450",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "37150",
+       "route": "451",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-B",
+       "route": "451",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-S",
+       "route": "451",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "place-ER-0168",
+       "route": "451",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "37150",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-B",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-S",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "place-ER-0168",
+       "route": "455",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "37150",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-B",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-S",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "place-ER-0168",
+       "route": "456",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "37150",
+       "route": "465",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-B",
+       "route": "465",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-S",
+       "route": "465",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "place-ER-0168",
+       "route": "465",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "37150",
+       "route": "CR-Newburyport",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-B",
+       "route": "CR-Newburyport",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "ER-0168-S",
+       "route": "CR-Newburyport",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      },
+      {
+       "stop": "place-ER-0168",
+       "route": "CR-Newburyport",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "997"
+      }
+     ],
+     "updated_at": "2026-10-19T17:37:39-04:00"
+    },
+    "id": "1039875",
+    "links": {
+     "self": "/alerts/1039875"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "37150",
+        "type": "stop"
+       },
+       {
+        "id": "ER-0168-B",
+        "type": "stop"
+       },
+       {
+        "id": "ER-0168-S",
+        "type": "stop"
+       },
+       {
+        "id": "place-ER-0168",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-10-11T17:40:34-04:00"
+      }
+     ],
+     "effect": "ELEVATOR_CLOSURE",
+     "header": "Back Bay Elevator 854 (Commuter Rail track 2 to lobby) is unavailable.",
+     "informed_entity": [
+      {
+       "stop": "place-bbsta",
+       "route": "39",
+       "route_type": 3,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "NEC-2276",
+       "route": "CR-Franklin",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "NEC-2276-02",
+       "route": "CR-Franklin",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "place-bbsta",
+       "route": "CR-Franklin",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "place-bbsta",
+       "route": "CR-Needham",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "NEC-2276",
+       "route": "CR-Providence",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "NEC-2276-02",
+       "route": "CR-Providence",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "place-bbsta",
+       "route": "CR-Providence",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "place-bbsta",
+       "route": "CR-Worcester",
+       "route_type": 2,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      },
+      {
+       "stop": "place-bbsta",
+       "route": "Orange",
+       "route_type": 1,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "854"
+      }
+     ],
+     "updated_at": "2026-10-11T17:40:34-04:00"
+    },
+    "id": "1038229",
+    "links": {
+     "self": "/alerts/1038229"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "place-bbsta",
+        "type": "stop"
+       },
+       {
+        "id": "NEC-2276",
+        "type": "stop"
+       },
+       {
+        "id": "NEC-2276-02",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   },
+   {
+    "attributes": {
+     "active_period": [
+      {
+       "end": null,
+       "start": "2026-09-26T11:27:00-04:00"
+      }
+     ],
+     "effect": "ACCESS_ISSUE",
+     "header": "The Central Avenue mini-high platform (Ashmont side) is out of service. ",
+     "informed_entity": [
+      {
+       "stop": "70270",
+       "route": "Mattapan",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "subplat-cenav-1"
+      },
+      {
+       "stop": "door-cenav-ashmont",
+       "route": "Mattapan",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "subplat-cenav-1"
+      },
+      {
+       "stop": "door-cenav-mattapan",
+       "route": "Mattapan",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "subplat-cenav-1"
+      },
+      {
+       "stop": "place-cenav",
+       "route": "Mattapan",
+       "route_type": 0,
+       "activities": [
+        "USING_WHEELCHAIR"
+       ],
+       "facility": "subplat-cenav-1"
+      }
+     ],
+     "updated_at": "2026-10-07T15:56:08-04:00"
+    },
+    "id": "1035010",
+    "links": {
+     "self": "/alerts/1035010"
+    },
+    "relationships": {
+     "stops": {
+      "data": [
+       {
+        "id": "70270",
+        "type": "stop"
+       },
+       {
+        "id": "door-cenav-ashmont",
+        "type": "stop"
+       },
+       {
+        "id": "door-cenav-mattapan",
+        "type": "stop"
+       },
+       {
+        "id": "place-cenav",
+        "type": "stop"
+       }
+      ]
+     }
+    },
+    "type": "alert"
+   }
+  ],
+  "included": [
+   {
+    "attributes": {
+     "name": "Salem"
+    },
+    "id": "ER-0168-S",
+    "links": {
+     "self": "/stops/ER-0168-S"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=ER-0168-S"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-ER-0168",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-3",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "South Acton"
+    },
+    "id": "place-FR-0253",
+    "links": {
+     "self": "/stops/place-FR-0253"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-FR-0253"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-6",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Lynn"
+    },
+    "id": "ER-0115-02",
+    "links": {
+     "self": "/stops/ER-0115-02"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=ER-0115-02"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-ER-0115",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-2",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Downtown Crossing"
+    },
+    "id": "70078",
+    "links": {
+     "self": "/stops/70078"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70078"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-dwnxg",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "South Acton"
+    },
+    "id": "FR-0253-01",
+    "links": {
+     "self": "/stops/FR-0253-01"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=FR-0253-01"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-FR-0253",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-6",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Natick Center"
+    },
+    "id": "WML-0177-02",
+    "links": {
+     "self": "/stops/WML-0177-02"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=WML-0177-02"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-WML-0177",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-4",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Back Bay"
+    },
+    "id": "NEC-2276",
+    "links": {
+     "self": "/stops/NEC-2276"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=NEC-2276"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-bbsta",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-1A",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Salem - Busway"
+    },
+    "id": "ER-0168-B",
+    "links": {
+     "self": "/stops/ER-0168-B"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=ER-0168-B"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-ER-0168",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "State"
+    },
+    "id": "70022",
+    "links": {
+     "self": "/stops/70022"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70022"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-state",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Dartmouth St, Old South Church"
+    },
+    "id": "door-coecl-church",
+    "links": {
+     "self": "/stops/door-coecl-church"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-coecl-church"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-coecl",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Washington St, Milk St"
+    },
+    "id": "door-state-meeting",
+    "links": {
+     "self": "/stops/door-state-meeting"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-state-meeting"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-state",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Lynn"
+    },
+    "id": "ER-0115",
+    "links": {
+     "self": "/stops/ER-0115"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=ER-0115"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-ER-0115",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-2",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Central Ave (South)"
+    },
+    "id": "door-cenav-ashmont",
+    "links": {
+     "self": "/stops/door-cenav-ashmont"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-cenav-ashmont"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-cenav",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Arlington"
+    },
+    "id": "place-armnl",
+    "links": {
+     "self": "/stops/place-armnl"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-armnl"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "State"
+    },
+    "id": "70041",
+    "links": {
+     "self": "/stops/70041"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70041"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-state",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Washington St, Summer St"
+    },
+    "id": "door-dwnxg-summer",
+    "links": {
+     "self": "/stops/door-dwnxg-summer"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-dwnxg-summer"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-dwnxg",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Natick Center"
+    },
+    "id": "place-WML-0177",
+    "links": {
+     "self": "/stops/place-WML-0177"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-WML-0177"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-4",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Back Bay"
+    },
+    "id": "NEC-2276-02",
+    "links": {
+     "self": "/stops/NEC-2276-02"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=NEC-2276-02"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-bbsta",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-1A",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Central Avenue"
+    },
+    "id": "place-cenav",
+    "links": {
+     "self": "/stops/place-cenav"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-cenav"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Worcester"
+    },
+    "id": "place-WML-0442",
+    "links": {
+     "self": "/stops/place-WML-0442"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-WML-0442"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-8",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Back Bay"
+    },
+    "id": "place-bbsta",
+    "links": {
+     "self": "/stops/place-bbsta"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-bbsta"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-1A",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Salem"
+    },
+    "id": "37150",
+    "links": {
+     "self": "/stops/37150"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=37150"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-ER-0168",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "LocalBus",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Copley"
+    },
+    "id": "place-coecl",
+    "links": {
+     "self": "/stops/place-coecl"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-coecl"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "State"
+    },
+    "id": "70042",
+    "links": {
+     "self": "/stops/70042"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70042"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-state",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Roche Bros"
+    },
+    "id": "door-dwnxg-rochebros",
+    "links": {
+     "self": "/stops/door-dwnxg-rochebros"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-dwnxg-rochebros"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-dwnxg",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Central Ave (North), Neponset Trail"
+    },
+    "id": "door-cenav-mattapan",
+    "links": {
+     "self": "/stops/door-cenav-mattapan"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-cenav-mattapan"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-cenav",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Central Avenue"
+    },
+    "id": "70270",
+    "links": {
+     "self": "/stops/70270"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70270"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-cenav",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Macy's"
+    },
+    "id": "door-dwnxg-macys",
+    "links": {
+     "self": "/stops/door-dwnxg-macys"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-dwnxg-macys"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-dwnxg",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Worcester"
+    },
+    "id": "WML-0442-CS",
+    "links": {
+     "self": "/stops/WML-0442-CS"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=WML-0442-CS"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-WML-0442",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-8",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "State"
+    },
+    "id": "70023",
+    "links": {
+     "self": "/stops/70023"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70023"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-state",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Arlington"
+    },
+    "id": "70157",
+    "links": {
+     "self": "/stops/70157"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70157"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-armnl",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "South Acton"
+    },
+    "id": "FR-0253-B",
+    "links": {
+     "self": "/stops/FR-0253-B"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=FR-0253-B"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-FR-0253",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Copley"
+    },
+    "id": "70155",
+    "links": {
+     "self": "/stops/70155"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=70155"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-coecl",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "RapidTransit",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Lynn"
+    },
+    "id": "ER-0115-01",
+    "links": {
+     "self": "/stops/ER-0115-01"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=ER-0115-01"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-ER-0115",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-2",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Summer St, Washington St"
+    },
+    "id": "door-dwnxg-summereast",
+    "links": {
+     "self": "/stops/door-dwnxg-summereast"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-dwnxg-summereast"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-dwnxg",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Salem"
+    },
+    "id": "place-ER-0168",
+    "links": {
+     "self": "/stops/place-ER-0168"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-ER-0168"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": {
+       "id": "CR-zone-3",
+       "type": "zone"
+      }
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "101 Arch St, Summer St"
+    },
+    "id": "door-dwnxg-101arch",
+    "links": {
+     "self": "/stops/door-dwnxg-101arch"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=door-dwnxg-101arch"
+      }
+     },
+     "parent_station": {
+      "data": {
+       "id": "place-dwnxg",
+       "type": "stop"
+      }
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "Downtown Crossing"
+    },
+    "id": "place-dwnxg",
+    "links": {
+     "self": "/stops/place-dwnxg"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-dwnxg"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   },
+   {
+    "attributes": {
+     "name": "State"
+    },
+    "id": "place-state",
+    "links": {
+     "self": "/stops/place-state"
+    },
+    "relationships": {
+     "facilities": {
+      "links": {
+       "related": "/facilities/?filter[stop]=place-state"
+      }
+     },
+     "parent_station": {
+      "data": null
+     },
+     "zone": {
+      "data": null
+     }
+    },
+    "type": "stop"
+   }
+  ],
+  "jsonapi": {
+   "version": "1.0"
+  }
+ }
+}

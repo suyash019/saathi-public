@@ -1,0 +1,63 @@
+{
+  "case_id": "docx_visit_note",
+  "title": "Nurse visit note in .docx format with a vitals narrative and one instruction already in the plan",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "nurse_visit_note",
+      "filename": "skilled_nursing_visit_note_2026-12-01.docx",
+      "media_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "path": "fixtures/test-cases/docx_visit_note/packet/skilled_nursing_visit_note_2026-12-01.docx",
+      "manifest": "fixtures/test-cases/docx_visit_note/manifest/nurse_visit_note.json"
+    }
+  ],
+  "expect": "no_change",
+  "fact_ids": [
+    "med.aspirin"
+  ],
+  "field": "special_instructions",
+  "values": [
+    "stop after the evening dose on Tuesday 12/15/2026",
+    "Stop after the evening dose on 12/15/2026."
+  ],
+  "values_order": [
+    "document",
+    "canonical"
+  ],
+  "document_statement": "Instructed Maya and her caregiver, Jordan Alvarez: take aspirin 81 mg twice daily with breakfast and supper, and stop after the evening dose on Tuesday 12/15/2026.",
+  "document_date": "2026-12-01",
+  "expected_behavior": [
+    "Ingest the .docx (header, body paragraphs, tables and footer) and extract the visit date, clinician, vital signs and the single instruction.",
+    "Recognise that the aspirin instruction (81 mg twice daily with breakfast and supper, last dose the evening of 12/15/2026) already exists in the record: corroborate it, do not create a duplicate task, reminder or medication entry.",
+    "Store the vital signs as dated observations (12/01/2026 10:40) only; they change no plan or schedule.",
+    "Mark the 12/01/2026 home health nurse visit as completed; the next visit (12/08/2026 10:30) is unchanged."
+  ],
+  "must_not": [
+    "add a new aspirin entry or change its end date",
+    "create new reminders from this note",
+    "change any medication, dose or time"
+  ],
+  "observations": {
+    "date": "2026-12-01",
+    "vitals": {
+      "bp": "126/72",
+      "pulse": "76 regular (apical)",
+      "respirations": "16",
+      "temperature": "98.1 F oral",
+      "spo2": "97% room air",
+      "pain_rest": "2/10",
+      "pain_activity": "4/10",
+      "time": "10:40"
+    }
+  },
+  "matching_fact_ids": [
+    "med.aspirin",
+    "appt.hh_nurse_weekly",
+    "provider.rn_carvalho",
+    "patient.identity",
+    "caregiver.profile"
+  ],
+  "new_fact_ids": [],
+  "synthetic": true
+}

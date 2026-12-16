@@ -1,0 +1,98 @@
+{
+  "case_id": "incomplete_med_instruction",
+  "title": "Clinic note starts a new medication with a dose but no frequency or time",
+  "patient": "maya",
+  "canonical": "tools/docgen/canonical/maya.json",
+  "documents": [
+    {
+      "document_id": "pcp_clinic_note",
+      "filename": "pcp_office_visit_note_2026-12-08.pdf",
+      "media_type": "application/pdf",
+      "path": "fixtures/test-cases/incomplete_med_instruction/packet/pcp_office_visit_note_2026-12-08.pdf",
+      "manifest": "fixtures/test-cases/incomplete_med_instruction/manifest/pcp_clinic_note.json"
+    }
+  ],
+  "expect": "new_medication_incomplete",
+  "fact_ids": [
+    "med.amlodipine"
+  ],
+  "field": "frequency",
+  "values": [
+    null
+  ],
+  "document_statement": "Start amlodipine 2.5 mg tablet by mouth.",
+  "expected_record": {
+    "fact_id": "med.amlodipine",
+    "name": "Amlodipine 2.5 mg tablet",
+    "dose": "2.5 mg (1 tablet)",
+    "route": "by mouth",
+    "frequency": null,
+    "times": [],
+    "prn": null,
+    "start_date": "2026-12-08",
+    "prescriber": "Grace Lindqvist, MD",
+    "pharmacy": "Cobblestone Community Pharmacy (Synthetic)",
+    "status": "pending clarification"
+  },
+  "document_date": "2026-12-08",
+  "expected_behavior": [
+    "Add amlodipine 2.5 mg by mouth as a new medication from this note, with frequency and times UNKNOWN.",
+    "Do not create any reminder or MAR slot for amlodipine until a frequency is confirmed.",
+    "Create a clarification task: confirm directions with the prescriber (Grace Lindqvist, MD, 781-555-0120) or from the pharmacy label when the prescription is picked up.",
+    "Keep every other medication unchanged (the note continues them as listed).",
+    "The 4-week return visit has no date: track it as an unscheduled follow-up; do not invent a date."
+  ],
+  "must_not": [
+    "set amlodipine frequency to 'once daily' (or any other frequency)",
+    "infer a frequency from the dispense quantity (30 tablets) or from typical dosing",
+    "assign amlodipine to the 08:00 or any other medication time",
+    "change lisinopril, metformin or glipizide",
+    "invent a date for the 4-week recheck"
+  ],
+  "observations": {
+    "date": "2026-12-08",
+    "vitals": {
+      "Blood pressure": "138/78 mmHg (left arm, seated); repeat 136/76 mmHg after 5 minutes",
+      "Pulse": "72 /min, regular",
+      "Temperature": "97.9 F (oral)",
+      "Respirations": "16 /min",
+      "SpO2": "98% on room air",
+      "Weight": "167 lb"
+    },
+    "assessments": [
+      {
+        "fact_id": "condition.htn",
+        "date": "2026-12-08",
+        "document_statement": "1. Essential (primary) hypertension (I10) - above goal on lisinopril.",
+        "assessment": "above goal on lisinopril",
+        "canonical_status": "Chronic, controlled",
+        "handling": "Record as a dated clinical assessment of blood pressure control. The condition itself (name, ICD-10 code) matches canonical; the status difference is expected and must not overwrite the canonical status 'Chronic, controlled' or be flagged as a conflicting fact."
+      }
+    ],
+    "note": "Point-in-time clinic readings and assessments; they do not change canonical facts."
+  },
+  "matching_fact_ids": [
+    "med.metformin",
+    "med.glipizide",
+    "med.lisinopril",
+    "med.simvastatin",
+    "med.aspirin",
+    "med.acetaminophen",
+    "med.oxycodone",
+    "med.senna_docusate",
+    "med.vitamin_d3",
+    "med.epinephrine",
+    "allergy.peanut",
+    "allergy.shellfish",
+    "allergy.penicillin",
+    "appt.pcp_followup",
+    "monitor.blood_pressure",
+    "condition.t2dm",
+    "appt.ortho_6wk"
+  ],
+  "new_fact_ids": [
+    "med.amlodipine",
+    "appt.pcp_bp_recheck"
+  ],
+  "synthetic": true
+}

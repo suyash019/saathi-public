@@ -1,0 +1,249 @@
+{
+  "document_id": "dental_intake_form",
+  "filename": "dental_new_patient_health_history_2026-11-26.pdf",
+  "title": "Dental New Patient Registration and Health History",
+  "category": "dental_intake",
+  "document_date": "2026-11-26",
+  "author": "Leah M. Park (daughter) via Brightwater Family Dentistry (Synthetic) patient portal",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Ellison, Maya R.",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "preferred_name": "Maya",
+        "dob": "1948-03-14",
+        "sex": "Female"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "address": "47 Quillfeather Lane, Arlington, MA 02476"
+      }
+    },
+    {
+      "fact_id": "patient.phone",
+      "entity": "patient",
+      "page": 1,
+      "quote": "781-555-0119 781-555-0118",
+      "fields": {
+        "home": "781-555-0119",
+        "mobile": "781-555-0118",
+        "email": "maya.ellison@example.com"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Leah M. Park Daughter 919-555-0143 leah.park@example.com",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter",
+        "phone_mobile": "919-555-0143",
+        "email": "leah.park@example.com",
+        "role_on_form": "emergency contact; completed the form"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Grace Lindqvist, MD Pleasant Ridge Primary Care (Synthetic) 781-555-0120",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "organization": "Pleasant Ridge Primary Care (Synthetic)",
+        "phone": "781-555-0120"
+      }
+    },
+    {
+      "fact_id": "history.right_tka",
+      "entity": "history",
+      "page": 1,
+      "quote": "Do you have an artificial (prosthetic) joint? [X] Yes [ ] No Right knee replaced 11/10/2026",
+      "fields": {
+        "procedure": "Right knee replacement",
+        "date": "2026-11-10"
+      }
+    },
+    {
+      "fact_id": "condition.t2dm",
+      "entity": "condition",
+      "page": 1,
+      "quote": "[X] Diabetes",
+      "fields": {
+        "name": "Diabetes",
+        "present": true
+      }
+    },
+    {
+      "fact_id": "condition.htn",
+      "entity": "condition",
+      "page": 1,
+      "quote": "[X] High blood pressure",
+      "fields": {
+        "name": "High blood pressure",
+        "present": true
+      }
+    },
+    {
+      "fact_id": "condition.oa",
+      "entity": "condition",
+      "page": 1,
+      "quote": "[X] Arthritis",
+      "fields": {
+        "name": "Arthritis",
+        "present": true
+      }
+    },
+    {
+      "fact_id": "allergy.penicillin",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "Penicillin or other antibiotics [ ] Yes [X] No",
+      "fields": {
+        "allergen": "Penicillin or other antibiotics",
+        "answer": "No",
+        "allergy_listed": false
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "[X] No known allergies (NKA)",
+      "fields": {
+        "allergy_status": "No known allergies (NKA)",
+        "allergen": "Peanuts",
+        "allergy_listed": false,
+        "foods_answer": "No"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 2,
+      "quote": "[X] No known allergies (NKA)",
+      "fields": {
+        "allergy_status": "No known allergies (NKA)",
+        "allergen": "Shellfish",
+        "allergy_listed": false,
+        "foods_answer": "No"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Metformin 500 mg twice a day",
+      "fields": {
+        "as_written": "Metformin 500 mg twice a day",
+        "name": "Metformin 500 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 1,
+      "quote": "glipizide 2.5 mg before breakfast",
+      "fields": {
+        "as_written": "glipizide 2.5 mg before breakfast",
+        "name": "Glipizide 5 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 1,
+      "quote": "lisinopril 10 mg in the morning",
+      "fields": {
+        "as_written": "lisinopril 10 mg in the morning",
+        "name": "Lisinopril 10 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "simvastatin 20 mg in the evening",
+      "fields": {
+        "as_written": "simvastatin 20 mg in the evening",
+        "name": "Simvastatin 20 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 1,
+      "quote": "aspirin 81 mg twice a day until 12/15/2026",
+      "fields": {
+        "as_written": "aspirin 81 mg twice a day until 12/15/2026",
+        "name": "Aspirin 81 mg delayed-release tablet"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 1,
+      "quote": "acetaminophen 1,000 mg three times a day",
+      "fields": {
+        "as_written": "acetaminophen 1,000 mg three times a day",
+        "name": "Acetaminophen 500 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "oxycodone 5 mg only if needed for bad pain",
+      "fields": {
+        "as_written": "oxycodone 5 mg only if needed for bad pain",
+        "name": "Oxycodone 5 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 1,
+      "quote": "senna-docusate 2 tablets at bedtime",
+      "fields": {
+        "as_written": "senna-docusate 2 tablets at bedtime",
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 1,
+      "quote": "vitamin D3 1,000 units with breakfast",
+      "fields": {
+        "as_written": "vitamin D3 1,000 units with breakfast",
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet"
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 1,
+      "quote": "epinephrine 0.3 mg auto-injector (she carries it)",
+      "fields": {
+        "as_written": "epinephrine 0.3 mg auto-injector (she carries it)",
+        "name": "Epinephrine 0.3 mg auto-injector"
+      }
+    }
+  ],
+  "page_text": [
+    "220 Corbel Street, Suite 2\nBrightwater Family Dentistry (Synthetic)\nArlington, MA 02474\nTel 781-555-0181 | Fax 781-555-0182\nGeneral and Family Dentistry\nfrontdesk.brightwater@example.org\nNew patients welcome\nNEW PATIENT REGISTRATION AND Submitted 11/26/2026 09:14\nCompleted by Leah M. Park (daughter)\nHEALTH HISTORY\nChart no. pending\nOnline pre-registration - please review with the patient at the first visit Status Not yet reviewed\n1. Patient Information\nPATIENT NAME (LAST, FIRST, MIDDLE) PREFERRED NAME DATE OF BIRTH SEX\nEllison, Maya R. Maya 03/14/1948 Female\nHOME ADDRESS HOME PHONE CELL PHONE\n47 Quillfeather Lane, Arlington, MA 02476 781-555-0119 781-555-0118\nEMAIL PREFERRED CONTACT\nmaya.ellison@example.com Cell phone\n2. Emergency Contact and Person Completing This Form\nEMERGENCY CONTACT RELATIONSHIP MOBILE PHONE EMAIL\nLeah M. Park Daughter 919-555-0143 leah.park@example.com\nIs this form being completed by someone other than the patient? [X] Yes [ ] No\nDo you have dental insurance? (If yes, bring your card to the first visit.) [ ] Yes [ ] No\n3. Physician and Medical History\nPHYSICIAN NAME PRACTICE PHYSICIAN PHONE\nGrace Lindqvist, MD Pleasant Ridge Primary Care (Synthetic) 781-555-0120\nAre you under a physician's care now? [X] Yes [ ] No Recovering from right knee replacement surgery\nHave you been hospitalized or had surgery in the [X] Yes [ ] No Right knee replacement at Wrenfield Regional Medical\npast 2 years? Center (Synthetic), 11/10/2026 to 11/12/2026\nDo you have an artificial (prosthetic) joint? [X] Yes [ ] No Right knee replaced 11/10/2026\nDo you take a blood thinner or aspirin? [X] Yes [ ] No Aspirin 81 mg twice a day until 12/15/2026\nDo you take, or have you taken, bisphosphonates [ ] Yes [X] No\n(bone medicine)?\nHave you ever had a reaction to dental treatment? [ ] Yes [X] No\nDo you have, or have you had, any of the following? (check all that apply)\n[X] Diabetes [X] High blood pressure [X] Arthritis\n[X] Joint replacement [ ] Heart attack or heart disease [ ] Heart murmur or valve problem\n[ ] Stroke [ ] Asthma or lung disease [ ] Kidney disease\n[ ] Liver disease or hepatitis [ ] Bleeding disorder [ ] Cancer or radiation treatment\n4. Medications\nList all prescription medicines, over-the-counter medicines, vitamins and supplements you take:\nMetformin 500 mg twice a day; glipizide 2.5 mg before breakfast; lisinopril 10 mg in the morning; simvastatin 20 mg in the\nevening; aspirin 81 mg twice a day until 12/15/2026; acetaminophen 1,000 mg three times a day; oxycodone 5 mg only if\nneeded for bad pain; senna-docusate 2 tablets at bedtime; vitamin D3 1,000 units with breakfast; epinephrine 0.3 mg\nauto-injector (she carries it).\nBrightwater patient portal - submitted 11/26/2026 09:14 - form NP-HH rev. 06/2025 Page 1 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | DOB 03/14/1948 | New patient health history Brightwater Family Dentistry (Synthetic)\n5. Allergies\nAre you allergic to, or have you had a reaction to, any of the following?\nPenicillin or other antibiotics [ ] Yes [X] No Aspirin or ibuprofen (NSAIDs) [ ] Yes [X] No\nLocal anesthetics (lidocaine, articaine) [ ] Yes [X] No Sulfa drugs [ ] Yes [X] No\nLatex or rubber gloves [ ] Yes [X] No Metals (nickel, chrome) [ ] Yes [X] No\nCodeine or other pain medicines [ ] Yes [X] No Foods (please list below) [ ] Yes [X] No\nPLEASE LIST ANY OTHER ALLERGIES AND THE REACTION\n[X] No known allergies (NKA)\n6. Dental Visit\nREASON FOR CONTACTING US DATE OF LAST DENTAL VISIT HOW DID YOU HEAR ABOUT US?\nNew patient pre-registration - no Neighbor\nappointment booked yet\nI certify that I have read and understand the above. The information I have given is complete and accurate to the best of my knowledge. I will tell the dental\noffice about any change in health or medicines.\n11/26/2026\nSignature of person completing form Date Patient signature (to be signed at first visit) Date\nLeah M. Park (daughter)\nOFFICE USE ONLY Reviewed with patient by: ______________ Date: ________ Medical alert entered: Y / N Premedication consult: Y / N\nBrightwater patient portal - submitted 11/26/2026 09:14 - form NP-HH rev. 06/2025 Page 2 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

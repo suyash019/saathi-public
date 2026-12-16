@@ -1,0 +1,19 @@
+# Render blueprint for the public demo (free web service; data is reseeded at every boot).
+# In the Render dashboard: New > Blueprint > pick this repo. Optional: add ANTHROPIC_API_KEY as a secret
+# env var to let Claude answer open questions (guards and caps still apply).
+services:
+  - type: web
+    name: saathi
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      # Render puts exactly one load balancer in front of the app: trust that one hop for rate limits.
+      - key: TRUST_PROXY
+        value: "1"
+      - key: LLM_PROVIDER
+        value: auto
+      - key: CLAUDE_MODEL
+        value: claude-sonnet-5-5
+      - key: ANTHROPIC_API_KEY
+        sync: false

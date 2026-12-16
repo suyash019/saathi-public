@@ -1,0 +1,322 @@
+{
+  "document_id": "shift_notes",
+  "filename": "21_previous_shift_notes_scanned.pdf",
+  "title": "Previous Shift Notes (interim hourly visits)",
+  "category": "shift_notes",
+  "document_date": "2026-11-27",
+  "author": "Patrice Dumont, HHA (Juniper Lane Home Care (Synthetic)); family entries by Leah M. Park",
+  "media_type": "application/pdf",
+  "scanned": true,
+  "pages": 4,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client: Maya R. Ellison DOB: 03/14/1948",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "agency.interim_hourly_service",
+      "entity": "agency",
+      "page": 4,
+      "quote": "Last interim visit today (Mon-Fri 09:00-13:00 since 11/18). No visit Thu 11/26 - Thanksgiving.",
+      "fields": {
+        "schedule": "Monday-Friday 09:00-13:00",
+        "start": "2026-11-18",
+        "end": "2026-11-27",
+        "aide_name": "Patrice Dumont, HHA",
+        "no_visit": "2026-11-26 (Thanksgiving)"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "BG 07:15: 126",
+      "fields": {
+        "type": "Fingerstick blood glucose",
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "readings": [
+          {
+            "date": "2026-11-23",
+            "time": "07:15",
+            "value_mg_dl": 126
+          },
+          {
+            "date": "2026-11-23",
+            "time": "17:45",
+            "value_mg_dl": 148
+          },
+          {
+            "date": "2026-11-24",
+            "time": "07:15",
+            "value_mg_dl": 118
+          },
+          {
+            "date": "2026-11-24",
+            "time": "17:45",
+            "value_mg_dl": 162
+          },
+          {
+            "date": "2026-11-25",
+            "time": "07:15",
+            "value_mg_dl": 131
+          },
+          {
+            "date": "2026-11-25",
+            "time": "17:45",
+            "value_mg_dl": 139
+          },
+          {
+            "date": "2026-11-26",
+            "time": "07:15",
+            "value_mg_dl": 124
+          },
+          {
+            "date": "2026-11-26",
+            "time": "17:45",
+            "value_mg_dl": 176
+          },
+          {
+            "date": "2026-11-27",
+            "time": "07:15",
+            "value_mg_dl": 121
+          }
+        ],
+        "source": "Leah's log"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "BP 07:20: 134/78, P 72",
+      "fields": {
+        "type": "Home blood pressure",
+        "time": "07:20",
+        "readings": [
+          {
+            "date": "2026-11-23",
+            "time": "07:20",
+            "bp": "134/78",
+            "pulse": 72
+          },
+          {
+            "date": "2026-11-24",
+            "time": "07:20",
+            "bp": "138/80",
+            "pulse": 74
+          },
+          {
+            "date": "2026-11-25",
+            "time": "07:20",
+            "bp": "128/76",
+            "pulse": 70
+          },
+          {
+            "date": "2026-11-26",
+            "time": "07:20",
+            "bp": "132/78",
+            "pulse": 72
+          },
+          {
+            "date": "2026-11-27",
+            "time": "07:20",
+            "bp": "130/74",
+            "pulse": 71
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "monitor.pain",
+      "entity": "monitoring",
+      "page": 1,
+      "quote": "pain 6/10 with exercise, 3/10 at rest",
+      "fields": {
+        "scale": "0-10",
+        "recent": [
+          {
+            "date": "2026-11-23",
+            "rest": 3,
+            "with_exercise": 6
+          },
+          {
+            "date": "2026-11-24",
+            "rest": 3,
+            "with_exercise": 5
+          },
+          {
+            "date": "2026-11-25",
+            "rest": 2,
+            "with_exercise": 5
+          },
+          {
+            "date": "2026-11-26",
+            "rest": 2,
+            "with_exercise": 4
+          },
+          {
+            "date": "2026-11-27",
+            "rest": 2,
+            "with_exercise": 4
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "monitor.bowel",
+      "entity": "monitoring",
+      "page": 4,
+      "quote": "Last BM Thu 11/26 (per Leah).",
+      "fields": {
+        "last_bowel_movement": "2026-11-26",
+        "bowel_movements_recorded": [
+          "2026-11-24",
+          "2026-11-26"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 1,
+      "quote": "Oxycodone 5 mg (1 tab) at 16:15 before PM exercises.",
+      "fields": {
+        "name": "Oxycodone",
+        "dose": "5 mg (1 tablet)",
+        "prn": true,
+        "doses_recorded": [
+          {
+            "date": "2026-11-23",
+            "time": "16:15"
+          },
+          {
+            "date": "2026-11-25",
+            "time": "20:30"
+          }
+        ],
+        "tablets_counted": {
+          "date": "2026-11-24",
+          "count": 9,
+          "by": "Denise Carvalho, RN"
+        }
+      }
+    },
+    {
+      "fact_id": "appt.pt_home_visits",
+      "entity": "appointment",
+      "page": 4,
+      "quote": "Next PT Mon 11/30 10:30 (Mon/Wed/Fri thru 12/18).",
+      "fields": {
+        "type": "Home health physical therapy visit",
+        "recurrence": "Monday, Wednesday and Friday",
+        "time": "10:30",
+        "next_visit": "2026-11-30",
+        "last_visit": "2026-12-18",
+        "provider": "Rachel Nwosu, PT, DPT"
+      }
+    },
+    {
+      "fact_id": "history.postop_2wk_visit",
+      "entity": "history",
+      "page": 1,
+      "quote": "Post-op visit 13:30 w/ Erin Galloway, PA-C: staples out, Steri-Strips on. Incision healing well - no redness or drainage. Knee ROM 4-90.",
+      "fields": {
+        "date": "2026-11-23",
+        "time": "13:30",
+        "provider": "Erin Galloway, PA-C",
+        "outcome": "Staples removed, Steri-Strips applied; incision healing well with no redness or drainage",
+        "knee_rom_degrees": "4-90",
+        "aspirin_through": "2026-12-15"
+      }
+    },
+    {
+      "fact_id": "pt.icing",
+      "entity": "pt",
+      "page": 1,
+      "quote": "Iced R knee 20 min after PT, towel under pack.",
+      "fields": {
+        "duration_minutes": 20,
+        "site": "right knee",
+        "when": "after exercise sessions and PT visits"
+      }
+    },
+    {
+      "fact_id": "pt.quad_sets",
+      "entity": "exercise",
+      "page": 2,
+      "quote": "quad sets 2 x 10, hold 5 sec",
+      "fields": {
+        "name": "Quad sets",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "session": "09:30"
+      }
+    },
+    {
+      "fact_id": "pt.heel_slides",
+      "entity": "exercise",
+      "page": 2,
+      "quote": "heel slides 2 x 10, hold 5 sec (strap)",
+      "fields": {
+        "name": "Heel slides",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "equipment": "Strap",
+        "session": "09:30"
+      }
+    },
+    {
+      "fact_id": "pt.walker_ambulation",
+      "entity": "pt",
+      "page": 1,
+      "quote": "12:00 Walked w/ rolling walker 10 min, standby on her R side.",
+      "fields": {
+        "time": "12:00",
+        "duration_minutes": 10,
+        "device": "Rolling walker",
+        "supervision": "Standby"
+      }
+    },
+    {
+      "fact_id": "food.oatmeal",
+      "entity": "food_preference",
+      "page": 1,
+      "quote": "her usual oatmeal w/ blueberries & cinnamon",
+      "fields": {
+        "item": "Oatmeal with blueberries and cinnamon",
+        "preference": "like",
+        "meal": "Breakfast"
+      }
+    },
+    {
+      "fact_id": "food.lentil_soup",
+      "entity": "food_preference",
+      "page": 1,
+      "quote": "homemade lentil & veg soup (her recipe, no added salt)",
+      "fields": {
+        "item": "Homemade lentil and vegetable soup",
+        "preference": "like",
+        "notes": "Her own recipe, made without added salt"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nHourly personal care - visit notes\njuniperlane.office@example.org\nAIDE VISIT NOTE & SHIFT HANDOVER\nWrite in ink. Times in 24-hour clock. Call the office with any change in condition.\nClient: Maya R. Ellison DOB: 03/14/1948 Client ID: JLHC-SYN-1127\nDate: 11/23/2026 Day: Mon Time in: 09:00 Time out: 13:00\nAide: Patrice Dumont, HHA Service: [X] Hourly [ ] Live-in [ ] Respite\nFAMILY / MORNING HANDOVER written by family or the previous caregiver\n08:50 BG 07:15: 126 - BP 07:20: 134/78, P 72 - Wt 167 lb (Mon)\nBreakfast 08:00 - her usual oatmeal w/ blueberries & cinnamon.\nPost-op check w/ surgeon's PA at 13:30 today - I'm driving. Staples come out.\nTASKS COMPLETED (check all that apply)\n[ ] Shower [X] Sponge bath [X] Dressing [ ] Grooming\n[ ] Toileting assist [X] Exercise reminder [X] Walk w/ walker [X] Ice / elevate\n[X] Meal prep [X] Light housekeeping [X] Laundry [ ] Errands\nVISIT NOTES / OBSERVATIONS (aide) time - what was done - how the client did\n09:00 Arrived. Maya up in recliner, walker in reach, pendant on.\nSponge bath at sink (seated). Helped w/ pants, socks + shoes (reacher, sock aid).\n10:30-11:30 PT visit (Rachel) - home exercise sheet updated today.\n11:30 Iced R knee 20 min after PT, towel under pack. Skin OK after.\n12:00 Walked w/ rolling walker 10 min, standby on her R side. Steady.\n12:30 Lunch: homemade lentil & veg soup (her recipe, no added salt) + water.\nLaundry (clothes + towels), dishes, counters, bed made. Walkways clear.\n13:00 Left. Leah taking Maya to 13:30 post-op appt.\nEVENING NOTES / HANDOVER (family) readings after the visit, medicines, concerns\n21:00 Post-op visit 13:30 w/ Erin Galloway, PA-C: staples out, Steri-Strips on.\nIncision healing well - no redness or drainage. Knee ROM 4-90.\nContinue aspirin thru 12/15 + home PT.\nOxycodone 5 mg (1 tab) at 16:15 before PM exercises.\n16:45 exercises - pain 6/10 with exercise, 3/10 at rest. Iced after.\nBG 17:45: 148.\nAide signature: Client / family initials: Office review:\nJLHC Form VN-03 (Rev. 06/2026) White: client binder Yellow: office Page 1 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nHourly personal care - visit notes\njuniperlane.office@example.org\nAIDE VISIT NOTE & SHIFT HANDOVER\nWrite in ink. Times in 24-hour clock. Call the office with any change in condition.\nClient: Maya R. Ellison DOB: 03/14/1948 Client ID: JLHC-SYN-1127\nDate: 11/24/2026 Day: Tue Time in: 09:00 Time out: 13:00\nAide: Patrice Dumont, HHA Service: [X] Hourly [ ] Live-in [ ] Respite\nFAMILY / MORNING HANDOVER written by family or the previous caregiver\n08:55 BG 07:15: 118 - BP 07:20: 138/80, P 74\nSlept OK - up once to the bathroom w/ walker.\nShower today please (Tues). Denise (home health nurse) coming this AM.\nTASKS COMPLETED (check all that apply)\n[X] Shower [ ] Sponge bath [X] Dressing [ ] Grooming\n[ ] Toileting assist [X] Exercise reminder [X] Walk w/ walker [X] Ice / elevate\n[X] Meal prep [X] Light housekeeping [ ] Laundry [ ] Errands\nVISIT NOTES / OBSERVATIONS (aide) time - what was done - how the client did\n09:00 Arrived. Shower on shower chair w/ handheld, her lavender soap.\nHands-on help in/out, pendant on. Steri-Strips in place, incision dry.\n09:30 Exercises: quad sets 2 x 10, hold 5 sec - heel slides 2 x 10, hold 5 sec (strap).\n+ rest of her sheet. Pain 3/10 before, 5/10 after.\nIced R knee 20 min after, leg up on pillows under calf + heel.\nDenise RN visit - pill organizer filled, oxycodone count 9.\n12:00 Walk w/ walker 10 min, standby. 12:30 Lunch: roast chicken w/ rosemary + green beans.\nBM today (Maya reports).\n13:00 Left - Maya resting in recliner, walker + phone in reach.\nEVENING NOTES / HANDOVER (family) readings after the visit, medicines, concerns\n21:00 BG 17:45: 162. No oxycodone today.\nPain 3 rest / 5 exercise. Incision OK, calves OK.\nAide signature: Client / family initials: Office review:\nJLHC Form VN-03 (Rev. 06/2026) White: client binder Yellow: office Page 2 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nHourly personal care - visit notes\njuniperlane.office@example.org\nAIDE VISIT NOTE & SHIFT HANDOVER\nWrite in ink. Times in 24-hour clock. Call the office with any change in condition.\nClient: Maya R. Ellison DOB: 03/14/1948 Client ID: JLHC-SYN-1127\nDate: 11/25/2026 Day: Wed Time in: 09:00 Time out: 13:00\nAide: Patrice Dumont, HHA Service: [X] Hourly [ ] Live-in [ ] Respite\nFAMILY / MORNING HANDOVER written by family or the previous caregiver\n08:50 BG 07:15: 131 - BP 07:20: 128/76, P 70\nPT at 10:30 today. No oxycodone last night.\nTASKS COMPLETED (check all that apply)\n[ ] Shower [X] Sponge bath [X] Dressing [ ] Grooming\n[ ] Toileting assist [X] Exercise reminder [X] Walk w/ walker [X] Ice / elevate\n[X] Meal prep [X] Light housekeeping [ ] Laundry [ ] Errands\nVISIT NOTES / OBSERVATIONS (aide) time - what was done - how the client did\n09:00 Arrived. Sponge bath at sink, helped dress lower body.\n10:30-11:30 PT (Rachel): knee bends to 92, walked 175 ft w/ walker,\n3 front steps w/ rail - standby.\n11:30 Iced R knee 20 min after PT.\nCleaned bathroom, kitchen trash out, counters wiped.\n12:00 Walk w/ walker 10 min, standby - hallway + kitchen.\n12:30 Lunch: leftover lentil soup + whole-grain toast. Plant time at the window.\n13:00 Left.\nEVENING NOTES / HANDOVER (family) readings after the visit, medicines, concerns\n21:00 BG 17:45: 139. Pain 2 rest / 5 exercise.\nOxycodone 5 mg (1 tab) at 20:30.\nNo BM today (BM yesterday).\nAide signature: Client / family initials: Office review:\nJLHC Form VN-03 (Rev. 06/2026) White: client binder Yellow: office Page 3 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nHourly personal care - visit notes\njuniperlane.office@example.org\nAIDE VISIT NOTE & SHIFT HANDOVER\nWrite in ink. Times in 24-hour clock. Call the office with any change in condition.\nClient: Maya R. Ellison DOB: 03/14/1948 Client ID: JLHC-SYN-1127\nDate: 11/27/2026 Day: Fri Time in: 09:00 Time out: 13:00\nAide: Patrice Dumont, HHA Service: [X] Hourly [ ] Live-in [ ] Respite\nFAMILY / MORNING HANDOVER written by family or the previous caregiver\nThu 11/26 - Thanksgiving, no aide visit: BG 124 / 176 (before supper),\nBP 132/78 P 72. BM yes. No oxycodone. Pain 2 rest / 4 exercise.\nToday: BG 07:15: 121 - BP 07:20: 130/74, P 71\nTASKS COMPLETED (check all that apply)\n[X] Shower [ ] Sponge bath [X] Dressing [ ] Grooming\n[ ] Toileting assist [X] Exercise reminder [X] Walk w/ walker [X] Ice / elevate\n[X] Meal prep [X] Light housekeeping [ ] Laundry [ ] Errands\nVISIT NOTES / OBSERVATIONS (aide) time - what was done - how the client did\n09:00 Arrived. Shower on chair w/ handheld, hands-on in/out, pendant on.\n10:30-11:30 PT (Rachel). 11:30 iced R knee 20 min after PT.\n12:00 Walk w/ walker 10 min, standby. 12:30 Lunch: lentil soup - Maya helped chop veg, seated.\nPain 2/10 at rest, 4/10 w/ exercise. No oxycodone today (through 13:00).\nLast BM Thu 11/26 (per Leah).\nLast interim visit today (Mon-Fri 09:00-13:00 since 11/18). No visit Thu 11/26 - Thanksgiving.\nNext PT Mon 11/30 10:30 (Mon/Wed/Fri thru 12/18).\nJordan Alvarez (live-in) starts Mon 11/30 07:00. Good luck Maya!\n13:00 Left.\nEVENING NOTES / HANDOVER (family) readings after the visit, medicines, concerns\nAide signature: Client / family initials: Office review:\nJLHC Form VN-03 (Rev. 06/2026) White: client binder Yellow: office Page 4 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

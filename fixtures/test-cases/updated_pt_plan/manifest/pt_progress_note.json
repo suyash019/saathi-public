@@ -1,0 +1,232 @@
+{
+  "document_id": "pt_progress_note",
+  "filename": "home_pt_progress_note_2026-12-07.pdf",
+  "title": "Home Health Physical Therapy Progress Note - HEP update",
+  "category": "therapy_progress_note",
+  "document_date": "2026-12-07",
+  "author": "Rachel Nwosu, PT, DPT",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient Maya R. Ellison",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "mrn": "SYN-000482",
+        "home_health_record_no": "THH-SYN-20417"
+      }
+    },
+    {
+      "fact_id": "appt.pt_home_visits",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Visit date 12/07/2026",
+      "fields": {
+        "date": "2026-12-07",
+        "time": "10:30",
+        "provider": "Rachel Nwosu, PT, DPT",
+        "status": "completed"
+      }
+    },
+    {
+      "fact_id": "provider.pt_nwosu",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Therapist Rachel Nwosu, PT, DPT",
+      "fields": {
+        "name": "Rachel Nwosu, PT, DPT",
+        "organization": "Thistlewood Home Health (Synthetic)"
+      }
+    },
+    {
+      "fact_id": "pt.weight_bearing",
+      "entity": "pt",
+      "page": 1,
+      "quote": "Weight bearing Weight bearing as tolerated (WBAT), right leg",
+      "fields": {
+        "status": "Weight bearing as tolerated (WBAT), right leg"
+      }
+    },
+    {
+      "fact_id": "pt.plan",
+      "entity": "pt",
+      "page": 2,
+      "quote": "Home PT 3 times a week (Monday, Wednesday, Friday) at 10:30 through Friday 12/18/2026.",
+      "fields": {
+        "frequency": "3 visits a week (Monday, Wednesday and Friday) for 5 weeks",
+        "visit_time": "10:30-11:30",
+        "last_visit": "2026-12-18",
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.hep_schedule",
+      "entity": "pt",
+      "page": 1,
+      "quote": "Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily.",
+      "fields": {
+        "sessions_per_day": 2,
+        "morning": "09:30 on Tuesday, Thursday, Saturday and Sunday; on Monday, Wednesday and Friday the 10:30 PT visit replaces the morning session",
+        "afternoon": "16:45 every day",
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.straight_leg_raises",
+      "entity": "pt_exercise",
+      "page": 1,
+      "quote": "Straight leg raises: 3 sets of 10, hold 3 seconds, 2 times a day.",
+      "fields": {
+        "name": "Straight leg raises",
+        "sets": 3,
+        "reps": 10,
+        "hold_seconds": 3,
+        "times_per_day": 2,
+        "previous_sets": 2,
+        "effective_date": "2026-12-07",
+        "status": "changed"
+      }
+    },
+    {
+      "fact_id": "pt.ankle_pumps",
+      "entity": "pt_exercise",
+      "page": 1,
+      "quote": "Ankle pumps: 1 set of 20, 2 times a day (morning and afternoon sessions).",
+      "fields": {
+        "name": "Ankle pumps",
+        "sets": 1,
+        "reps": 20,
+        "times_per_day": 2,
+        "previous_times_per_day": 3,
+        "schedule": "Morning and afternoon sessions",
+        "effective_date": "2026-12-07",
+        "status": "changed"
+      }
+    },
+    {
+      "fact_id": "pt.mini_squats",
+      "entity": "pt_exercise",
+      "page": 1,
+      "quote": "Standing mini squats at the kitchen counter: 2 sets of 10, 2 times a day.",
+      "fields": {
+        "name": "Standing mini squats",
+        "sets": 2,
+        "reps": 10,
+        "times_per_day": 2,
+        "schedule": "Morning and afternoon sessions",
+        "start_date": "2026-12-07",
+        "prescribed_by": "Rachel Nwosu, PT, DPT",
+        "status": "new"
+      }
+    },
+    {
+      "fact_id": "pt.quad_sets",
+      "entity": "pt_exercise",
+      "page": 2,
+      "quote": "Quad sets: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Quad sets",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.glute_sets",
+      "entity": "pt_exercise",
+      "page": 2,
+      "quote": "Glute sets: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Glute sets",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.heel_slides",
+      "entity": "pt_exercise",
+      "page": 2,
+      "quote": "Heel slides: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Heel slides",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.short_arc_quads",
+      "entity": "pt_exercise",
+      "page": 2,
+      "quote": "Short arc quads: 2 sets of 10, hold 5 seconds, 2 times a day.",
+      "fields": {
+        "name": "Short arc quads",
+        "sets": 2,
+        "reps": 10,
+        "hold_seconds": 5,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.seated_knee_flexion",
+      "entity": "pt_exercise",
+      "page": 2,
+      "quote": "Seated knee bends: 1 set of 10, hold 10 seconds, 2 times a day.",
+      "fields": {
+        "name": "Seated knee bends",
+        "sets": 1,
+        "reps": 10,
+        "hold_seconds": 10,
+        "duration_minutes": null,
+        "times_per_day": 2,
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "pt.heel_prop",
+      "entity": "pt_exercise",
+      "page": 2,
+      "quote": "Heel prop: 10 minutes, 3 times a day.",
+      "fields": {
+        "name": "Heel prop (knee straightening stretch)",
+        "sets": 1,
+        "reps": 1,
+        "hold_seconds": null,
+        "duration_minutes": 10,
+        "times_per_day": 3,
+        "status": "unchanged"
+      }
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "entity": "appointment",
+      "page": 2,
+      "quote": "orthopedic visit on 12/21/2026",
+      "fields": {
+        "date": "2026-12-21"
+      }
+    }
+  ],
+  "page_text": [
+    "400 Meadowmere Road, Suite 5\nThistlewood Home Health (Synthetic)\nWoburn, MA 01801\nTel 781-555-0130 | Fax 781-555-0134\nRehabilitation Services | Physical Therapy\nPHYSICAL THERAPY PROGRESS NOTE Visit date 12/07/2026\nTime in / out 10:30 AM / 11:30 AM\nHome health - progress report and HEP update\nVisit type PT revisit with progress\nreport\nDiscipline PT\nPatient Maya R. Ellison DOB 03/14/1948 (age 78)\nHH record # THH-SYN-20417 MRN SYN-000482\nDiagnosis Aftercare following right total knee arthroplasty Surgery Right TKA 11/10/2026\n(Z47.1, Z96.651)\nPhysician Marcus T. Feldhaus, MD (certifying) Therapist Rachel Nwosu, PT, DPT\nPT frequency PT 3W5 - 3 visits a week (Monday, Weight bearing Weight bearing as tolerated (WBAT), right leg\nWednesday and Friday) for 5 weeks\nSubjective\nPatient reports the knee feels \"looser in the mornings\" and she is walking to the kitchen and bathroom more often. She has been\ndoing both daily exercise sessions with her caregiver (Jordan Alvarez) counting repetitions. Reports the bedtime ankle pumps\n\"wake her back up\" and asks whether she still needs them. No falls, no new calf pain, no shortness of breath.\nObjective\nMeasure 11/25/2026 (prior) 12/07/2026 (today)\nRight knee AROM 4-92 degrees 2-101 degrees\nGait (rolling walker) 175 feet with rolling walker, supervision 250 feet, supervision\nStairs (front entry) 3 steps with right handrail, step-to pattern, standby 3 steps, right handrail, step-to, supervision\nassist\nTimed Up and Go 19 seconds 16 seconds\nPain (0-10) 2/10 at rest, 5/10 with exercise 2/10 at rest, 4/10 with exercise\nVitals before treatment: BP 128/74 mmHg seated, pulse 74 regular, SpO2 97% room air. Incision: closed, dry, no redness. Calves soft and non-tender both\nsides.\nTreatment This Visit\nTherapeutic exercise (HEP review and progression), gait training with rolling walker in hallway, stair training at front entry with\ncaregiver guarding practice, balance training at the kitchen counter. Ice to right knee 20 minutes after treatment.\nAssessment\nSteady progress toward goals. Knee flexion improved 9 degrees since 11/25; extension improving. Quadriceps control now\nadequate to progress strengthening. Goals remain: right knee bends to at least 110 degrees and straightens fully (0 degrees);\nwalk 300 feet with the rolling walker without standby help and begin cane training.\nHome Exercise Program - Updated 12/07/2026\nEffective with the 4:45 PM session on 12/07/2026. Changes below replace the HEP dated 11/23/2026. Sessions stay at the\nsame times: Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily.\nStatus Exercise and dosage\nCHANGED Straight leg raises: 3 sets of 10, hold 3 seconds, 2 times a day. (Was: 2 sets of 10.)\nCHANGED Ankle pumps: 1 set of 20, 2 times a day (morning and afternoon sessions). (Was: 3 times a day; stop the bedtime set.)\nNEW Standing mini squats at the kitchen counter: 2 sets of 10, 2 times a day.\nPT Progress Note - Thistlewood Home Health (Synthetic) Page 1 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | HH Rec # THH-SYN-20417 | DOB 03/14/1948 | Visit 12/07/2026 Thistlewood Home Health (Synthetic)\nStatus Exercise and dosage\nStand facing the kitchen counter with both hands on the counter and feet hip-width apart. Bend both knees slightly\n(about a quarter of the way down), keeping the heels on the floor, then straighten up slowly. Weight even on both legs.\nCaregiver stands by on her right side; walker stays behind her.\nNo change Quad sets: 2 sets of 10, hold 5 seconds, 2 times a day.\nNo change Glute sets: 2 sets of 10, hold 5 seconds, 2 times a day.\nNo change Heel slides: 2 sets of 10, hold 5 seconds, 2 times a day.\nNo change Short arc quads: 2 sets of 10, hold 5 seconds, 2 times a day.\nNo change Seated knee bends: 1 set of 10, hold 10 seconds, 2 times a day.\nNo change Heel prop: 10 minutes, 3 times a day.\nContinue icing, elevation, knee precautions and walker use as instructed. Weight bearing as tolerated on the right leg; use the rolling walker for all walking\nuntil the physical therapist clears a cane.\nCaregiver / Patient Education\nUpdated HEP handout reviewed and left in the home folder. Patient and caregiver (Jordan Alvarez) demonstrated mini squats\nwith correct form and verbalized the changes. Caregiver to stand on the right side for all standing exercises.\nPlan\n• Home PT 3 times a week (Monday, Wednesday, Friday) at 10:30 through Friday 12/18/2026.\n• Remaining visits: 12/09, 12/11, 12/14, 12/16, 12/18.\n• Need for outpatient PT to be decided at the 6-week orthopedic visit on 12/21/2026.\n• Progress report sent to Marcus T. Feldhaus, MD; no change to frequency or visit times.\n12/07/2026\nTherapist signature Date Physician review (signature on file) Date\nRachel Nwosu, PT, DPT Marcus T. Feldhaus, MD\nPT Progress Note - Thistlewood Home Health (Synthetic) Page 2 of 2\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

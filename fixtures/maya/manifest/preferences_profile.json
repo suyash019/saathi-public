@@ -1,0 +1,567 @@
+{
+  "document_id": "preferences_profile",
+  "filename": "16_client_preferences_profile.pdf",
+  "title": "Client Preferences Profile",
+  "category": "preferences",
+  "document_date": "2026-11-17",
+  "author": "Monique Bellamy, RN - Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 4,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Full name Maya R. Ellison Date of birth 03/14/1948 (age 78)",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "age": 78,
+        "language": "English",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "pref.name",
+      "entity": "preference",
+      "page": 1,
+      "quote": "Prefers to be called Maya, not honey or sweetie.",
+      "fields": {
+        "preferred_name": "Maya",
+        "summary": "Prefers to be called Maya, not honey or sweetie."
+      }
+    },
+    {
+      "fact_id": "patient.living_situation",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Before surgery she lived alone and was fully independent.",
+      "fields": {
+        "lived_alone_before_surgery": true,
+        "home_type": "Two-story Cape-style single-family home that she owns",
+        "pets": "None",
+        "daughter_stay": "2026-11-12 to 2026-11-29",
+        "live_in_start": "2026-11-30 07:00"
+      }
+    },
+    {
+      "fact_id": "routine.wake",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Wakes at 07:00.",
+      "fields": {
+        "time": "07:00",
+        "end": null,
+        "days": "Daily",
+        "summary": "Wakes at 07:00.",
+        "details": "Likes the blinds opened and classical music radio on low."
+      }
+    },
+    {
+      "fact_id": "routine.morning_hygiene",
+      "entity": "routine",
+      "page": 1,
+      "quote": "07:30 wash up seated at the bathroom sink, then dress.",
+      "fields": {
+        "time": "07:30",
+        "end": null,
+        "days": "Daily",
+        "summary": "07:30 wash up seated at the bathroom sink, then dress.",
+        "details": "On Tuesday and Friday she dresses after her shower at 08:45."
+      }
+    },
+    {
+      "fact_id": "routine.breakfast",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Breakfast at 08:00 at the kitchen table.",
+      "fields": {
+        "time": "08:00",
+        "end": null,
+        "days": "Daily",
+        "summary": "Breakfast at 08:00 at the kitchen table.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.sunday_service",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Sunday 10:00 watches her congregation's livestreamed service; prefers quiet during it.",
+      "fields": {
+        "time": "10:00",
+        "end": null,
+        "days": "Sunday",
+        "summary": "Sunday 10:00 watches her congregation's livestreamed service; prefers quiet during it.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.lunch",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Lunch at 12:30.",
+      "fields": {
+        "time": "12:30",
+        "end": null,
+        "days": "Daily",
+        "summary": "Lunch at 12:30.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.plant_time",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Daily plant time at the kitchen window after lunch (watering on Monday and Thursday).",
+      "fields": {
+        "time": "13:00",
+        "end": null,
+        "days": "Daily",
+        "summary": "Daily plant time at the kitchen window after lunch (watering on Monday and Thursday).",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.afternoon_rest",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel).",
+      "fields": {
+        "time": "14:30",
+        "end": "16:00",
+        "days": "Daily",
+        "summary": "Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel).",
+        "details": "Usually reads, then dozes."
+      }
+    },
+    {
+      "fact_id": "routine.afternoon_snack",
+      "entity": "routine",
+      "page": 1,
+      "quote": "Afternoon snack at 16:30.",
+      "fields": {
+        "time": "16:30",
+        "end": null,
+        "days": "Daily",
+        "summary": "Afternoon snack at 16:30.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.supper",
+      "entity": "routine",
+      "page": 2,
+      "quote": "Supper at 18:00.",
+      "fields": {
+        "time": "18:00",
+        "end": null,
+        "days": "Daily",
+        "summary": "Supper at 18:00.",
+        "details": "Likes to help prepare supper seated at the kitchen table from about 17:30."
+      }
+    },
+    {
+      "fact_id": "routine.daughter_video_call",
+      "entity": "routine",
+      "page": 2,
+      "quote": "Weekly video call with Leah every Wednesday at 19:00 on the tablet.",
+      "fields": {
+        "time": "19:00",
+        "end": "19:30",
+        "days": "Wednesday",
+        "summary": "Weekly video call with Leah every Wednesday at 19:00 on the tablet.",
+        "details": "Caregiver sets up the tablet in the living room at 18:55."
+      }
+    },
+    {
+      "fact_id": "routine.evening_snack",
+      "entity": "routine",
+      "page": 2,
+      "quote": "Evening snack at 20:00, often with chamomile tea.",
+      "fields": {
+        "time": "20:00",
+        "end": null,
+        "days": "Daily",
+        "summary": "Evening snack at 20:00, often with chamomile tea.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.evening_wind_down",
+      "entity": "routine",
+      "page": 2,
+      "quote": "20:15-21:00 wash up, change into nightclothes and set up the bedside.",
+      "fields": {
+        "time": "20:15",
+        "end": "21:00",
+        "days": "Daily",
+        "summary": "20:15-21:00 wash up, change into nightclothes and set up the bedside.",
+        "details": "Bedside: walker, cordless phone, cell phone on charger, pendant, chime button, glasses, water, reading lamp."
+      }
+    },
+    {
+      "fact_id": "routine.bedtime",
+      "entity": "routine",
+      "page": 2,
+      "quote": "Reads in bed and turns the light out at about 21:30.",
+      "fields": {
+        "time": "21:30",
+        "end": null,
+        "days": "Daily",
+        "summary": "Reads in bed and turns the light out at about 21:30.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "routine.night",
+      "entity": "routine",
+      "page": 2,
+      "quote": "Usually gets up once around 02:00-03:00 to use the bathroom with her walker; uses the bedside chime if she needs help.",
+      "fields": {
+        "time": "02:00",
+        "end": null,
+        "days": "Nightly",
+        "summary": "Usually gets up once around 02:00-03:00 to use the bathroom with her walker; uses the bedside chime if she needs help.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "food.oatmeal",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Oatmeal with blueberries and cinnamon",
+      "fields": {
+        "preference": "like",
+        "item": "Oatmeal with blueberries and cinnamon",
+        "notes": "Her usual breakfast"
+      }
+    },
+    {
+      "fact_id": "food.eggs",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Soft scrambled eggs",
+      "fields": {
+        "preference": "like",
+        "item": "Soft scrambled eggs",
+        "notes": "Breakfast, with whole-grain toast"
+      }
+    },
+    {
+      "fact_id": "food.greek_yogurt",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Plain Greek yogurt with berries",
+      "fields": {
+        "preference": "like",
+        "item": "Plain Greek yogurt with berries",
+        "notes": "Evening snack"
+      }
+    },
+    {
+      "fact_id": "food.roast_chicken",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Roast chicken with rosemary",
+      "fields": {
+        "preference": "like",
+        "item": "Roast chicken with rosemary",
+        "notes": "Uses rosemary from her windowsill herb pot"
+      }
+    },
+    {
+      "fact_id": "food.lentil_soup",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Homemade lentil and vegetable soup",
+      "fields": {
+        "preference": "like",
+        "item": "Homemade lentil and vegetable soup",
+        "notes": "Her own recipe, made without added salt"
+      }
+    },
+    {
+      "fact_id": "food.garden_vegetables",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Green beans, zucchini and tomatoes",
+      "fields": {
+        "preference": "like",
+        "item": "Green beans, zucchini and tomatoes",
+        "notes": "Prefers fresh or frozen"
+      }
+    },
+    {
+      "fact_id": "food.apple_cheddar",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Apple slices with sharp cheddar",
+      "fields": {
+        "preference": "like",
+        "item": "Apple slices with sharp cheddar",
+        "notes": "Afternoon snack"
+      }
+    },
+    {
+      "fact_id": "food.chamomile_tea",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Chamomile tea",
+      "fields": {
+        "preference": "like",
+        "item": "Chamomile tea",
+        "notes": "In the evening"
+      }
+    },
+    {
+      "fact_id": "food.coffee",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "One cup of regular coffee with 2% milk at breakfast",
+      "fields": {
+        "preference": "like",
+        "item": "One cup of regular coffee with 2% milk at breakfast",
+        "notes": "Decaf after that"
+      }
+    },
+    {
+      "fact_id": "food.dark_chocolate",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "One small square of dark chocolate after supper",
+      "fields": {
+        "preference": "like",
+        "item": "One small square of dark chocolate after supper",
+        "notes": "Counted in supper carbohydrate"
+      }
+    },
+    {
+      "fact_id": "food.dislike_liver",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Liver",
+      "fields": {
+        "preference": "dislike",
+        "item": "Liver",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_okra",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Okra",
+      "fields": {
+        "preference": "dislike",
+        "item": "Okra",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_spicy",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Very spicy food",
+      "fields": {
+        "preference": "dislike",
+        "item": "Very spicy food",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_lamb",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Lamb",
+      "fields": {
+        "preference": "dislike",
+        "item": "Lamb",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.dislike_canned_vegetables",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Canned vegetables",
+      "fields": {
+        "preference": "dislike",
+        "item": "Canned vegetables",
+        "notes": "Finds them mushy and salty"
+      }
+    },
+    {
+      "fact_id": "food.dislike_diet_soda",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Diet soda",
+      "fields": {
+        "preference": "dislike",
+        "item": "Diet soda",
+        "notes": null
+      }
+    },
+    {
+      "fact_id": "food.cooking_participation",
+      "entity": "food_preference",
+      "page": 2,
+      "quote": "Helps cook while seated: likes to wash and chop vegetables and season food sitting at",
+      "fields": {
+        "preference": "habit",
+        "item": "Helps cook while seated",
+        "notes": "Likes to wash and chop vegetables and season food sitting at the kitchen table; family recipe box is in the drawer left of the stove"
+      }
+    },
+    {
+      "fact_id": "pref.bathing",
+      "entity": "preference",
+      "page": 2,
+      "quote": "Prefers morning showers on Tuesday and Friday, warm not hot, with her own lavender soap.",
+      "fields": {
+        "summary": "Prefers morning showers on Tuesday and Friday, warm not hot, with her own lavender soap.",
+        "details": "Washes her face, chest and arms herself; wants help with her back, legs and feet; keep a towel over her shoulders and lap for privacy.",
+        "days": [
+          "Tuesday",
+          "Friday"
+        ]
+      }
+    },
+    {
+      "fact_id": "pref.clothing",
+      "entity": "preference",
+      "page": 2,
+      "quote": "Chooses her own clothes each evening for the next day; likes elastic-waist slacks, cardigans and her non-skid slip-on sneakers.",
+      "fields": {
+        "summary": "Chooses her own clothes each evening for the next day; likes elastic-waist slacks, cardigans and her non-skid slip-on sneakers.",
+        "details": "If she is tired, offer two choices rather than choosing for her."
+      }
+    },
+    {
+      "fact_id": "pref.gardening",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Gardening: African violets, a Christmas cactus and kitchen herbs (rosemary, thyme, basil) on the kitchen windowsill; plans her spring vegetable garden with seed catalogs.",
+      "fields": {
+        "summary": "Gardening: African violets, a Christmas cactus and kitchen herbs (rosemary, thyme, basil) on the kitchen windowsill; plans her spring vegetable garden with seed catalogs.",
+        "details": "Her raised beds are put to bed for winter."
+      }
+    },
+    {
+      "fact_id": "pref.reading",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Reading: mysteries and historical fiction; likes a good reading lamp and her library books on the side table.",
+      "fields": {
+        "summary": "Reading: mysteries and historical fiction; likes a good reading lamp and her library books on the side table.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "pref.cooking",
+      "entity": "preference",
+      "page": 2,
+      "quote": "Cooking: loves making family recipes and wants to help with meals while seated.",
+      "fields": {
+        "summary": "Cooking: loves making family recipes and wants to help with meals while seated.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "pref.music_tv",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Classical music radio in the morning; evening news after supper; dislikes the TV on as background noise during the day.",
+      "fields": {
+        "summary": "Classical music radio in the morning; evening news after supper; dislikes the TV on as background noise during the day.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "pref.faith",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Unitarian Universalist; watches the Sunday 10:00 livestreamed service.",
+      "fields": {
+        "summary": "Unitarian Universalist; watches the Sunday 10:00 livestreamed service.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "pref.visitors",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Welcomes Ruth's visits; prefers other visitors to call ahead.",
+      "fields": {
+        "summary": "Welcomes Ruth's visits; prefers other visitors to call ahead.",
+        "details": null
+      }
+    },
+    {
+      "fact_id": "pref.comfort",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Comforts: chamomile tea, a warm throw on the recliner, photos of her grandchildren, calls with Leah and time with her plants.",
+      "fields": {
+        "summary": "Comforts: chamomile tea, a warm throw on the recliner, photos of her grandchildren, calls with Leah and time with her plants."
+      }
+    },
+    {
+      "fact_id": "pref.distress",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Distress triggers: being rushed, being talked about instead of to, clutter on the floor, a cold house, worry about falling at night and pain before exercise.",
+      "fields": {
+        "summary": "Distress triggers: being rushed, being talked about instead of to, clutter on the floor, a cold house, worry about falling at night and pain before exercise.",
+        "details": "When anxious she likes to sit by the kitchen window and talk through the plan for the day."
+      }
+    },
+    {
+      "fact_id": "pref.decision_making",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Makes her own decisions and wants Leah kept informed of any change in her care.",
+      "fields": {
+        "summary": "Makes her own decisions and wants Leah kept informed of any change in her care."
+      }
+    },
+    {
+      "fact_id": "pref.communication",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Explain before helping and ask before touching; face her and speak at normal volume; do not rush her.",
+      "fields": {
+        "summary": "Explain before helping and ask before touching; face her and speak at normal volume; do not rush her.",
+        "details": "She wants to be talked to, not about."
+      }
+    },
+    {
+      "fact_id": "pref.temperature",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Thermostat 70 F during the day and 66 F at night with an extra blanket.",
+      "fields": {
+        "summary": "Thermostat 70 F during the day and 66 F at night with an extra blanket.",
+        "day_f": 70,
+        "night_f": 66
+      }
+    },
+    {
+      "fact_id": "pref.phone",
+      "entity": "preference",
+      "page": 3,
+      "quote": "Keeps her own cell phone with her and charges it at the bedside at night.",
+      "fields": {
+        "summary": "Keeps her own cell phone with her and charges it at the bedside at night."
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue\nJuniper Lane Home Care (Synthetic)\nSuite 3, Lexington, MA 02421\n24-hour on-call 781-555-0161\nPrivate-Duty Home Care - Client Services\nTel 781-555-0160 | Fax 781-555-0163\nLicensed home care agency SYN-HCA-0193 (synthetic) juniperlane.office@example.org\nCLIENT PREFERENCES PROFILE Completed 11/17/2026\nCompleted by M. Bellamy, RN\n\"About Me\" - a person-centered profile of what matters to Maya and how\nInformation from Maya (client) and Leah M.\nbest to support her. Every caregiver reads this before the first shift and Park (daughter)\nfollows it every day. Setting In-home assessment\nNext review 12/10/2026 (RN visit)\n1. About Me\nFull name Maya R. Ellison Date of birth 03/14/1948 (age 78)\nLanguage English; no interpreter needed Former work Retired school librarian\nFaith Unitarian Universalist Pronouns she/her\nWhat I like to be called Prefers to be called Maya, not honey or sweetie.\nWhat people appreciate about me\nA retired school librarian who still reads every day, a keen indoor gardener and a family cook who keeps her own recipe box. Maya\nis organized, likes to know the plan for the day and wants to stay as independent as possible while her new knee heals.\n2. My Life and the People Who Matter to Me\nMaya owns her two-story Cape-style single-family home at 47 Quillfeather Lane, Arlington. Before surgery she lived alone and was\nfully independent. She is widowed; husband Robert Ellison died in 2022. She had a right knee replacement on 11/10/2026 and is\nrecovering at home on the first floor.\nPerson Who they are to me Notes\nLeah M. Park Daughter; health care proxy agent Lives in Durham, NC; staying with Maya 11/12/2026 - 11/29/2026; weekly\nvideo call Wednesdays\nDaniel Park Son-in-law; alternate health care proxy agent Durham, NC\nGrandchildren Family Their photos are one of Maya's favorite comforts\nRuth Okafor Neighbor (next door, 51 Quillfeather Lane) Keeps a spare key; visits on Thursdays\nRobert Ellison Late husband Died in 2022\nFrom 11/30/2026 a live-in caregiver from Juniper Lane Home Care (Synthetic) stays Monday 07:00 to Saturday 07:00 and a weekend relief caregiver\nSaturday 07:00 to Monday 07:00. Pets: none.\n3. My Daily Routine - and How to Help\nTimes are Maya's usual times (24-hour clock). Keep to them; she likes to know what comes next.\nTime Days My routine and how to help\n07:00 Daily Wakes at 07:00. Likes the blinds opened and classical music radio on low.\n07:30 Daily 07:30 wash up seated at the bathroom sink, then dress. On Tuesday and Friday she dresses after her shower at\n08:45.\n08:00 Daily Breakfast at 08:00 at the kitchen table.\n10:00 Sunday Sunday 10:00 watches her congregation's livestreamed service; prefers quiet during it.\n12:30 Daily Lunch at 12:30.\n13:00 Daily Daily plant time at the kitchen window after lunch (watering on Monday and Thursday).\n14:30-16:00 Daily Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel). Usually reads,\nthen dozes.\n16:30 Daily Afternoon snack at 16:30.\nJLHC Form CS-120 Client Preferences Profile (Rev. 06/2026) | Keep in the client binder Page 1 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Client Preferences Profile - About Me Juniper Lane Home Care (Synthetic)\nTime Days My routine and how to help\n18:00 Daily Supper at 18:00. Likes to help prepare supper seated at the kitchen table from about 17:30.\n19:00-19:30 Wednesday Weekly video call with Leah every Wednesday at 19:00 on the tablet. Caregiver sets up the tablet in the living\nroom at 18:55.\n20:00 Daily Evening snack at 20:00, often with chamomile tea.\n20:15-21:00 Daily 20:15-21:00 wash up, change into nightclothes and set up the bedside. Bedside: walker, cordless phone, cell\nphone on charger, pendant, chime button, glasses, water, reading lamp.\n21:30 Daily Reads in bed and turns the light out at about 21:30.\n02:00-03:00 Nightly Usually gets up once around 02:00-03:00 to use the bathroom with her walker; uses the bedside chime if she\nneeds help.\n4. Food and Drink\nFOOD ALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe; Shellfish - hives and vomiting - moderate. Every food\nchoice below stays inside Maya's diet plan (consistent carbohydrate, sodium no more than 2,000 mg a day, peanut-free, shellfish-free)\n- see the Individualized Plan of Care, Section 7.\nFoods and drinks I enjoy\nFood or drink When / how I like it\nOatmeal with blueberries and cinnamon Her usual breakfast\nSoft scrambled eggs Breakfast, with whole-grain toast\nPlain Greek yogurt with berries Evening snack\nRoast chicken with rosemary Uses rosemary from her windowsill herb pot\nHomemade lentil and vegetable soup Her own recipe, made without added salt\nGreen beans, zucchini and tomatoes Prefers fresh or frozen\nApple slices with sharp cheddar Afternoon snack\nChamomile tea In the evening\nOne cup of regular coffee with 2% milk at breakfast Decaf after that\nOne small square of dark chocolate after supper Counted in supper carbohydrate\nFoods and drinks I don't like - please don't serve\nLiver Okra Very spicy food\nLamb Canned vegetables (finds them mushy and salty) Diet soda\nCooking with me\n• Helps cook while seated: likes to wash and chop vegetables and season food sitting at the kitchen table; family recipe box is in\nthe drawer left of the stove.\n• Cooking: loves making family recipes and wants to help with meals while seated.\n5. Personal Care, Hygiene and Dressing\n• Bathing. Prefers morning showers on Tuesday and Friday, warm not hot, with her own lavender soap. Washes her face, chest\nand arms herself; wants help with her back, legs and feet; keep a towel over her shoulders and lap for privacy.\n• Washing up. 07:30 wash up seated at the bathroom sink, then dress. On Tuesday and Friday she dresses after her shower at\n08:45.\n• Clothing. Chooses her own clothes each evening for the next day; likes elastic-waist slacks, cardigans and her non-skid slip-on\nsneakers. If she is tired, offer two choices rather than choosing for her.\n• Evening. Nightclothes and bedside set-up between 20:15 and 21:00 (see routine above).\nJLHC Form CS-120 Client Preferences Profile (Rev. 06/2026) | Keep in the client binder Page 2 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Client Preferences Profile - About Me Juniper Lane Home Care (Synthetic)\n6. What I Enjoy - Interests, Faith and Social Life\n• Gardening: African violets, a Christmas cactus and kitchen herbs (rosemary, thyme, basil) on the kitchen windowsill; plans her\nspring vegetable garden with seed catalogs. Her raised beds are put to bed for winter.\n• Reading: mysteries and historical fiction; likes a good reading lamp and her library books on the side table.\n• Classical music radio in the morning; evening news after supper; dislikes the TV on as background noise during the day.\n• Unitarian Universalist; watches the Sunday 10:00 livestreamed service.\n• Welcomes Ruth's visits; prefers other visitors to call ahead.\n7. What Comforts Me - and What Upsets Me\nWhat comforts me\nComforts: chamomile tea, a warm throw on the recliner, photos of her grandchildren, calls with Leah and time with her plants.\nWhat upsets me\nDistress triggers: being rushed, being talked about instead of to, clutter on the floor, a cold house, worry about falling at night and\npain before exercise.\nWhat helps: When anxious she likes to sit by the kitchen window and talk through the plan for the day.\n8. My Choices and Independence\n• Makes her own decisions and wants Leah kept informed of any change in her care.\n• Cognitively intact: alert and oriented, Mini-Cog 5 of 5 (11/13/2026); makes her own decisions.\n• Offer choices and let Maya do what she can for herself; if she is tired, offer two choices rather than choosing for her.\n• Bring in the mail daily; Maya handles her own bills.\n• Maya takes her own medicines from the weekly organizer filled by the home health nurse; caregivers remind, watch and\nrecord.\n• Health care proxy agent: Leah M. Park (acts only if Maya cannot make her own decisions).\n9. How to Communicate With Me\n• Explain before helping and ask before touching; face her and speak at normal volume; do not rush her. She wants to be talked\nto, not about.\n• Hears normal conversation; some difficulty in noisy rooms; no hearing aids - face her when speaking.\n• Wears progressive glasses; early cataracts in both eyes not limiting daily activities; no diabetic retinopathy on last dilated exam\n(12/09/2025).\n• Speaks English; clear speech; uses a smartphone and a tablet for video calls.\n10. My Home and Comfort\n• Thermostat 70 F during the day and 66 F at night with an extra blanket.\n• Keeps her own cell phone with her and charges it at the bedside at night.\n• Clutter on the floor worries her: keep walkways clear and put things back where she keeps them.\nJLHC Form CS-120 Client Preferences Profile (Rev. 06/2026) | Keep in the client binder Page 3 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Client Preferences Profile - About Me Juniper Lane Home Care (Synthetic)\n11. Agreement and Review\nThis profile was completed with Maya at her in-home assessment and reflects her own wishes. It is reviewed at every RN supervisory visit and whenever\nMaya tells us something has changed.\n11/17/2026 11/17/2026\nClient signature Date RN care manager signature Date\nMaya R. Ellison Monique Bellamy, RN, Care Manager\nCaregivers: initial after reading this profile\nCaregiver name Agency Initials Date read\nJLHC Form CS-120 Client Preferences Profile (Rev. 06/2026) | Keep in the client binder Page 4 of 4\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

@@ -1,0 +1,1383 @@
+{
+  "document_id": "assignment_sheet",
+  "filename": "15_caregiver_assignment_sheet.pdf",
+  "title": "Caregiver Assignment Sheet (effective 2026-11-30)",
+  "category": "caregiver_schedule",
+  "document_date": "2026-11-25",
+  "author": "Monique Bellamy, RN - Juniper Lane Home Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 5,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Maya R. Ellison - preferred name Maya",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "preferred_name": "Maya",
+        "dob": "1948-03-14",
+        "age": 78,
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476",
+        "cross_street": "Between Larkhill Avenue and Tannery Brook Road"
+      }
+    },
+    {
+      "fact_id": "caregiver.profile",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Jordan Alvarez (she/her), HHA 781-555-0164",
+      "fields": {
+        "name": "Jordan Alvarez",
+        "role": "live-in caregiver",
+        "phone": "781-555-0164",
+        "credentials": "HHA",
+        "start_date": "2026-11-30",
+        "start_time": "07:00",
+        "coverage": "Mon 2026-11-30 07:00 to Sat 2026-12-05 07:00"
+      }
+    },
+    {
+      "fact_id": "caregiver.weekend_relief",
+      "entity": "caregiver",
+      "page": 1,
+      "quote": "Celia Marchetti, HHA 781-555-0165",
+      "fields": {
+        "name": "Celia Marchetti",
+        "credentials": "HHA",
+        "phone": "781-555-0165",
+        "coverage": "Sat 2026-12-05 07:00 to Mon 2026-12-07 07:00",
+        "start_date": "2026-12-05"
+      }
+    },
+    {
+      "fact_id": "allergy.peanut",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Peanuts - anaphylaxis (hives, lip and throat swelling) - severe",
+      "fields": {
+        "allergen": "Peanuts",
+        "reaction": "Hives with lip and throat swelling (anaphylaxis) in 1994, treated in an emergency department",
+        "severity": "Severe"
+      }
+    },
+    {
+      "fact_id": "allergy.shellfish",
+      "entity": "allergy",
+      "page": 1,
+      "quote": "Shellfish - hives and vomiting - moderate",
+      "fields": {
+        "allergen": "Shellfish",
+        "reaction": "Hives and vomiting (2009)",
+        "severity": "Moderate"
+      }
+    },
+    {
+      "fact_id": "care.morning_assist",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Morning get-up assist (standby) 07:00 15 15 15 15 15 15 15 15 105",
+      "fields": {
+        "task": "Morning get-up assist (standby)",
+        "times": "07:00",
+        "minutes_per_occurrence": 15,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 15,
+          "Wed": 15,
+          "Thu": 15,
+          "Fri": 15,
+          "Sat": 15,
+          "Sun": 15
+        },
+        "weekly_minutes": 105,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "07:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.dressing",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Lower-body dressing / undressing 07:30, 20:15 20 45 45 45 45 45 45 45 315",
+      "fields": {
+        "task": "Lower-body dressing / undressing",
+        "times": "07:30, 20:15",
+        "minutes_per_occurrence": 20,
+        "allotted_minutes_by_day": {
+          "Mon": 45,
+          "Tue": 45,
+          "Wed": 45,
+          "Thu": 45,
+          "Fri": 45,
+          "Sat": 45,
+          "Sun": 45
+        },
+        "weekly_minutes": 315,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "07:30",
+          "20:15"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.bathing",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Shower on shower chair (hands-on) 08:45 Tue, Fri 35 45 45 90",
+      "fields": {
+        "task": "Shower on shower chair (hands-on)",
+        "times": "08:45 Tue, Fri",
+        "minutes_per_occurrence": 35,
+        "allotted_minutes_by_day": {
+          "Mon": 0,
+          "Tue": 45,
+          "Wed": 0,
+          "Thu": 0,
+          "Fri": 45,
+          "Sat": 0,
+          "Sun": 0
+        },
+        "weekly_minutes": 90,
+        "canonical_days": [
+          "Tuesday",
+          "Friday"
+        ],
+        "canonical_times": [
+          "08:45"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.evening_routine",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Evening routine, incision and calf check 20:15-21:00 45 45 45 45 45 45 45 45 315",
+      "fields": {
+        "task": "Evening routine, incision and calf check",
+        "times": "20:15-21:00",
+        "minutes_per_occurrence": 45,
+        "allotted_minutes_by_day": {
+          "Mon": 45,
+          "Tue": 45,
+          "Wed": 45,
+          "Thu": 45,
+          "Fri": 45,
+          "Sat": 45,
+          "Sun": 45
+        },
+        "weekly_minutes": 315,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "20:15"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.glucose_checks",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Blood glucose - remind and record 07:15, 17:45 5 15 15 15 15 15 15 15 105",
+      "fields": {
+        "task": "Blood glucose - remind and record",
+        "times": "07:15, 17:45",
+        "minutes_per_occurrence": 5,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 15,
+          "Wed": 15,
+          "Thu": 15,
+          "Fri": 15,
+          "Sat": 15,
+          "Sun": 15
+        },
+        "weekly_minutes": 105,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "07:15",
+          "17:45"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.bp_check",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Blood pressure - remind and record 07:20 10 15 15 15 15 15 15 15 105",
+      "fields": {
+        "task": "Blood pressure - remind and record",
+        "times": "07:20",
+        "minutes_per_occurrence": 10,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 15,
+          "Wed": 15,
+          "Thu": 15,
+          "Fri": 15,
+          "Sat": 15,
+          "Sun": 15
+        },
+        "weekly_minutes": 105,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "07:20"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.weight",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Weekly weight 07:25 Mon 5 15 15",
+      "fields": {
+        "task": "Weekly weight",
+        "times": "07:25 Mon",
+        "minutes_per_occurrence": 5,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 0,
+          "Wed": 0,
+          "Thu": 0,
+          "Fri": 0,
+          "Sat": 0,
+          "Sun": 0
+        },
+        "weekly_minutes": 15,
+        "canonical_days": [
+          "Monday"
+        ],
+        "canonical_times": [
+          "07:25"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.medication_reminders",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Medication reminders (organizer) 07:30, 08:00, 14:00, 18:00, 20:00 5 30 30 30 30 30 30 30 210",
+      "fields": {
+        "task": "Medication reminders (organizer)",
+        "times": "07:30, 08:00, 14:00, 18:00, 20:00",
+        "minutes_per_occurrence": 5,
+        "allotted_minutes_by_day": {
+          "Mon": 30,
+          "Tue": 30,
+          "Wed": 30,
+          "Thu": 30,
+          "Fri": 30,
+          "Sat": 30,
+          "Sun": 30
+        },
+        "weekly_minutes": 210,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "07:30",
+          "08:00",
+          "14:00",
+          "18:00",
+          "20:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.organizer_check",
+      "entity": "care_task",
+      "page": 1,
+      "quote": "Organizer filled and box locked 11:30 Tue 5 15 15",
+      "fields": {
+        "task": "Organizer filled and box locked",
+        "times": "11:30 Tue",
+        "minutes_per_occurrence": 5,
+        "allotted_minutes_by_day": {
+          "Mon": 0,
+          "Tue": 15,
+          "Wed": 0,
+          "Thu": 0,
+          "Fri": 0,
+          "Sat": 0,
+          "Sun": 0
+        },
+        "weekly_minutes": 15,
+        "canonical_days": [
+          "Tuesday"
+        ],
+        "canonical_times": [
+          "11:30"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.pendant_check",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Pendant worn (monthly test 1st Mon) 07:00 5 15 15 15 15 15 15 15 105",
+      "fields": {
+        "task": "Pendant worn (monthly test 1st Mon)",
+        "times": "07:00",
+        "minutes_per_occurrence": 5,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 15,
+          "Wed": 15,
+          "Thu": 15,
+          "Fri": 15,
+          "Sat": 15,
+          "Sun": 15
+        },
+        "weekly_minutes": 105,
+        "canonical_days": [
+          "Daily",
+          "First Monday of the month"
+        ],
+        "canonical_times": [
+          "07:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.bowel_tracking",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Bowel movement record as they occur - x x x x x x x -",
+      "fields": {
+        "task": "Bowel movement record",
+        "times": "as they occur",
+        "days_scheduled": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "timed": false,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": []
+      }
+    },
+    {
+      "fact_id": "care.hydration",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Fluids 6-8 cups - note daily total meals, medicines, exercise - x x x x x x x -",
+      "fields": {
+        "task": "Fluids 6-8 cups - note daily total",
+        "times": "meals, medicines, exercise",
+        "days_scheduled": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "timed": false,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": []
+      }
+    },
+    {
+      "fact_id": "care.breakfast_prep",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Breakfast - prepare / serve 07:40 / 08:00 20 30 30 30 30 30 30 30 210",
+      "fields": {
+        "task": "Breakfast - prepare / serve",
+        "times": "07:40 / 08:00",
+        "minutes_per_occurrence": 20,
+        "allotted_minutes_by_day": {
+          "Mon": 30,
+          "Tue": 30,
+          "Wed": 30,
+          "Thu": 30,
+          "Fri": 30,
+          "Sat": 30,
+          "Sun": 30
+        },
+        "weekly_minutes": 210,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "07:40",
+          "08:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.lunch_prep",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Lunch - prepare / serve 12:15 / 12:30 15 15 15 15 15 15 15 15 105",
+      "fields": {
+        "task": "Lunch - prepare / serve",
+        "times": "12:15 / 12:30",
+        "minutes_per_occurrence": 15,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 15,
+          "Wed": 15,
+          "Thu": 15,
+          "Fri": 15,
+          "Sat": 15,
+          "Sun": 15
+        },
+        "weekly_minutes": 105,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "12:15",
+          "12:30"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.supper_prep",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Supper - start / serve (Maya helps) 17:15 / 18:00 45 45 45 45 45 45 45 45 315",
+      "fields": {
+        "task": "Supper - start / serve (Maya helps)",
+        "times": "17:15 / 18:00",
+        "minutes_per_occurrence": 45,
+        "allotted_minutes_by_day": {
+          "Mon": 45,
+          "Tue": 45,
+          "Wed": 45,
+          "Thu": 45,
+          "Fri": 45,
+          "Sat": 45,
+          "Sun": 45
+        },
+        "weekly_minutes": 315,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "17:15",
+          "18:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.snacks",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Snacks (15-20 g carbohydrate) 16:30, 20:00 10 30 30 30 30 30 30 30 210",
+      "fields": {
+        "task": "Snacks (15-20 g carbohydrate)",
+        "times": "16:30, 20:00",
+        "minutes_per_occurrence": 10,
+        "allotted_minutes_by_day": {
+          "Mon": 30,
+          "Tue": 30,
+          "Wed": 30,
+          "Thu": 30,
+          "Fri": 30,
+          "Sat": 30,
+          "Sun": 30
+        },
+        "weekly_minutes": 210,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "16:30",
+          "20:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.exercise_assistance",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Home exercise session(s) 09:30 Tu/Th/Sa/Su; 16:45 30 30 60 30 60 30 60 60 330",
+      "fields": {
+        "task": "Home exercise session(s)",
+        "times": "09:30 Tu/Th/Sa/Su; 16:45",
+        "minutes_per_occurrence": 30,
+        "allotted_minutes_by_day": {
+          "Mon": 30,
+          "Tue": 60,
+          "Wed": 30,
+          "Thu": 60,
+          "Fri": 30,
+          "Sat": 60,
+          "Sun": 60
+        },
+        "weekly_minutes": 330,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "09:30",
+          "16:45"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.icing_elevation",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Ice and elevate right knee after sessions / PT 20 45 45 45 45 45 45 45 315",
+      "fields": {
+        "task": "Ice and elevate right knee",
+        "times": "after sessions / PT",
+        "minutes_per_occurrence": 20,
+        "allotted_minutes_by_day": {
+          "Mon": 45,
+          "Tue": 45,
+          "Wed": 45,
+          "Thu": 45,
+          "Fri": 45,
+          "Sat": 45,
+          "Sun": 45
+        },
+        "weekly_minutes": 315,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "10:00",
+          "11:30",
+          "14:30",
+          "17:10"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.mobility_walks",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Practice walks with walker 12:00, 13:15, 19:00 10 30 30 30 30 30 30 30 210",
+      "fields": {
+        "task": "Practice walks with walker",
+        "times": "12:00, 13:15, 19:00",
+        "minutes_per_occurrence": 10,
+        "allotted_minutes_by_day": {
+          "Mon": 30,
+          "Tue": 30,
+          "Wed": 30,
+          "Thu": 30,
+          "Fri": 30,
+          "Sat": 30,
+          "Sun": 30
+        },
+        "weekly_minutes": 210,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "12:00",
+          "13:15",
+          "19:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.companionship",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Companionship and recreation 13:30-14:15 45 45 45 45 45 45 45 45 315",
+      "fields": {
+        "task": "Companionship and recreation",
+        "times": "13:30-14:15",
+        "minutes_per_occurrence": 45,
+        "allotted_minutes_by_day": {
+          "Mon": 45,
+          "Tue": 45,
+          "Wed": 45,
+          "Thu": 45,
+          "Fri": 45,
+          "Sat": 45,
+          "Sun": 45
+        },
+        "weekly_minutes": 315,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "13:30"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.video_call_setup",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Tablet set-up for Leah's call 18:55 Wed 5 15 15",
+      "fields": {
+        "task": "Tablet set-up for Leah's call",
+        "times": "18:55 Wed",
+        "minutes_per_occurrence": 5,
+        "allotted_minutes_by_day": {
+          "Mon": 0,
+          "Tue": 0,
+          "Wed": 15,
+          "Thu": 0,
+          "Fri": 0,
+          "Sat": 0,
+          "Sun": 0
+        },
+        "weekly_minutes": 15,
+        "canonical_days": [
+          "Wednesday"
+        ],
+        "canonical_times": [
+          "18:55"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.appointment_escort",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Drive / escort to appointments Thu 12/03 leave 07:05 - x -",
+      "fields": {
+        "task": "Drive / escort to appointments",
+        "times": "Thu 12/03 leave 07:05",
+        "days_scheduled": [
+          "Thu"
+        ],
+        "timed": false,
+        "canonical_days": [
+          "As scheduled"
+        ],
+        "canonical_times": []
+      }
+    },
+    {
+      "fact_id": "care.documentation",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Daily care log completed by 21:00 15 15 15 15 15 15 15 15 105",
+      "fields": {
+        "task": "Daily care log completed",
+        "times": "by 21:00",
+        "minutes_per_occurrence": 15,
+        "allotted_minutes_by_day": {
+          "Mon": 15,
+          "Tue": 15,
+          "Wed": 15,
+          "Thu": 15,
+          "Fri": 15,
+          "Sat": 15,
+          "Sun": 15
+        },
+        "weekly_minutes": 105,
+        "canonical_days": [
+          "Daily"
+        ],
+        "canonical_times": [
+          "21:00"
+        ]
+      }
+    },
+    {
+      "fact_id": "care.caregiver_break",
+      "entity": "care_task",
+      "page": 2,
+      "quote": "Caregiver break (off duty, unpaid) 14:30-16:30 120 120 120 120 120 120 120 840",
+      "fields": {
+        "task": "Caregiver break",
+        "start": "14:30",
+        "end": "16:30",
+        "minutes_per_day": 120,
+        "weekly_minutes": 840,
+        "paid": false
+      }
+    },
+    {
+      "fact_id": "care.night_availability",
+      "entity": "care_task",
+      "page": 3,
+      "quote": "Night availability (bedside chime) 22:00-06:00 x x x x x x x -",
+      "fields": {
+        "task": "Night availability",
+        "start": "22:00",
+        "end": "06:00",
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ]
+      }
+    },
+    {
+      "fact_id": "caregiver.duty_hours",
+      "entity": "caregiver",
+      "page": 3,
+      "quote": "On duty 07:00-21:00 Monday through Friday; lives in from Monday 07:00 until Saturday 07:00 (overnight Monday through Friday nights)",
+      "fields": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "start": "07:00",
+        "end": "21:00",
+        "paid_hours_per_day": 12
+      }
+    },
+    {
+      "fact_id": "caregiver.break",
+      "entity": "caregiver",
+      "page": 3,
+      "quote": "Daily 2-hour break 14:30-16:30 while Maya rests (14:30-16:00)",
+      "fields": {
+        "daily_break_start": "14:30",
+        "daily_break_end": "16:30"
+      }
+    },
+    {
+      "fact_id": "caregiver.sleep",
+      "entity": "caregiver",
+      "page": 3,
+      "quote": "Sleep period 22:00-06:00 in the private second-floor bedroom",
+      "fields": {
+        "start": "22:00",
+        "end": "06:00",
+        "hours": 8
+      }
+    },
+    {
+      "fact_id": "caregiver.days_off",
+      "entity": "caregiver",
+      "page": 3,
+      "quote": "Off from Saturday 07:00 to Monday 07:00 (48 consecutive hours each week)",
+      "fields": {
+        "days": [
+          "Saturday",
+          "Sunday"
+        ]
+      }
+    },
+    {
+      "fact_id": "med.glipizide",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Glipizide 5 mg tablet 2.5 mg (1/2 tablet) 07:30",
+      "fields": {
+        "name": "Glipizide 5 mg tablet",
+        "dose": "2.5 mg (1/2 tablet)",
+        "times": [
+          "07:30"
+        ],
+        "prn": false,
+        "frequency": "once daily, 30 minutes before breakfast"
+      }
+    },
+    {
+      "fact_id": "med.metformin",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Metformin 500 mg tablet 500 mg (1 tablet) 08:00, 18:00",
+      "fields": {
+        "name": "Metformin 500 mg tablet",
+        "dose": "500 mg (1 tablet)",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "prn": false,
+        "frequency": "twice daily with breakfast and supper"
+      }
+    },
+    {
+      "fact_id": "med.aspirin",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Aspirin 81 mg EC tablet 81 mg (1 tablet) 08:00, 18:00",
+      "fields": {
+        "name": "Aspirin 81 mg delayed-release tablet",
+        "dose": "81 mg (1 tablet)",
+        "times": [
+          "08:00",
+          "18:00"
+        ],
+        "prn": false,
+        "frequency": "twice daily with breakfast and supper"
+      }
+    },
+    {
+      "fact_id": "med.acetaminophen",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Acetaminophen 500 mg tablet 1,000 mg (2 tablets) 08:00, 14:00, 20:00",
+      "fields": {
+        "name": "Acetaminophen 500 mg tablet",
+        "dose": "1,000 mg (2 tablets)",
+        "times": [
+          "08:00",
+          "14:00",
+          "20:00"
+        ],
+        "prn": false,
+        "frequency": "three times daily (scheduled)"
+      }
+    },
+    {
+      "fact_id": "med.lisinopril",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Lisinopril 10 mg tablet 10 mg (1 tablet) 08:00",
+      "fields": {
+        "name": "Lisinopril 10 mg tablet",
+        "dose": "10 mg (1 tablet)",
+        "times": [
+          "08:00"
+        ],
+        "prn": false,
+        "frequency": "once daily in the morning"
+      }
+    },
+    {
+      "fact_id": "med.vitamin_d3",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Vitamin D3 1,000 units tablet 1,000 units (1 tablet) 08:00",
+      "fields": {
+        "name": "Vitamin D3 (cholecalciferol) 25 mcg (1,000 units) tablet",
+        "dose": "1,000 units (1 tablet)",
+        "times": [
+          "08:00"
+        ],
+        "prn": false,
+        "frequency": "once daily with breakfast"
+      }
+    },
+    {
+      "fact_id": "med.simvastatin",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Simvastatin 20 mg tablet 20 mg (1 tablet) 20:00",
+      "fields": {
+        "name": "Simvastatin 20 mg tablet",
+        "dose": "20 mg (1 tablet)",
+        "times": [
+          "20:00"
+        ],
+        "prn": false,
+        "frequency": "once daily in the evening"
+      }
+    },
+    {
+      "fact_id": "med.senna_docusate",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Senna-docusate 8.6/50 mg tablet 2 tablets 20:00",
+      "fields": {
+        "name": "Sennosides 8.6 mg / docusate sodium 50 mg tablet",
+        "dose": "2 tablets",
+        "times": [
+          "20:00"
+        ],
+        "prn": false,
+        "frequency": "once daily at bedtime (evening medicines)"
+      }
+    },
+    {
+      "fact_id": "med.oxycodone",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Oxycodone 5 mg tablet 5 mg (1 tablet) as needed",
+      "fields": {
+        "name": "Oxycodone 5 mg tablet",
+        "dose": "5 mg (1 tablet)",
+        "times": [],
+        "prn": true,
+        "frequency": "every 6 hours as needed for severe pain"
+      }
+    },
+    {
+      "fact_id": "med.epinephrine",
+      "entity": "medication",
+      "page": 3,
+      "quote": "Epinephrine 0.3 mg auto-injector 0.3 mg (1 auto-injector) emergency",
+      "fields": {
+        "name": "Epinephrine 0.3 mg auto-injector",
+        "dose": "0.3 mg (1 auto-injector)",
+        "times": [],
+        "prn": true,
+        "frequency": "once as needed for anaphylaxis; may repeat once with the second auto-injector"
+      }
+    },
+    {
+      "fact_id": "appt.pt_home_visits",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Home PT Monday, Wednesday and Friday at 10:30 through 12/18/2026.",
+      "fields": {
+        "type": "Home health physical therapy visit",
+        "date": null,
+        "dates": [
+          "2026-11-30",
+          "2026-12-02",
+          "2026-12-04",
+          "2026-12-07",
+          "2026-12-09",
+          "2026-12-11",
+          "2026-12-14",
+          "2026-12-16",
+          "2026-12-18"
+        ],
+        "time": "10:30",
+        "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476",
+        "caregiver_role": "Hallway clear; walker and cold pack ready"
+      }
+    },
+    {
+      "fact_id": "appt.hh_nurse_weekly",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Home health nurse visit every Tuesday at 10:30 (12/1, 12/8, 12/15, 12/22, 12/29).",
+      "fields": {
+        "type": "Home health skilled nursing visit",
+        "date": null,
+        "dates": [
+          "2026-12-01",
+          "2026-12-08",
+          "2026-12-15",
+          "2026-12-22",
+          "2026-12-29"
+        ],
+        "time": "10:30",
+        "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476",
+        "caregiver_role": "Log, bottles, organizer, box key ready"
+      }
+    },
+    {
+      "fact_id": "appt.fasting_labs",
+      "entity": "appointment",
+      "page": 3,
+      "quote": "Fasting labs Thursday 12/3/2026 at 7:30 AM: nothing but water after 9:30 PM on 12/2; hold glipizide and metformin until after the draw, then take them with breakfast.",
+      "fields": {
+        "type": "Fasting blood draw",
+        "date": "2026-12-03",
+        "dates": null,
+        "time": "07:30",
+        "location": "Wrenfield Outpatient Laboratory (Synthetic), Arlington Patient Service Center, 15 Brookmere Street, Suite 120, Arlington, MA 02474",
+        "caregiver_role": "Drive; leave home by 07:05"
+      }
+    },
+    {
+      "fact_id": "appt.pcp_followup",
+      "entity": "appointment",
+      "page": 4,
+      "quote": "PCP follow-up with Dr. Lindqvist Tuesday 12/8/2026 at 1:30 PM (arrive 1:15 PM).",
+      "fields": {
+        "type": "Primary care follow-up",
+        "date": "2026-12-08",
+        "dates": null,
+        "time": "13:30",
+        "location": "Pleasant Ridge Primary Care (Synthetic), 15 Brookmere Street, Suite 200, Arlington, MA 02474",
+        "caregiver_role": "Drive; break after return"
+      }
+    },
+    {
+      "fact_id": "appt.care_manager_visit",
+      "entity": "appointment",
+      "page": 4,
+      "quote": "Care manager visit Thursday 12/10/2026 at 1:30 PM at home.",
+      "fields": {
+        "type": "Agency RN care manager supervisory visit",
+        "date": "2026-12-10",
+        "dates": null,
+        "time": "13:30",
+        "location": "Home - 47 Quillfeather Lane, Arlington, MA 02476",
+        "caregiver_role": "At home; log and binder ready"
+      }
+    },
+    {
+      "fact_id": "appt.dietitian_followup",
+      "entity": "appointment",
+      "page": 4,
+      "quote": "Dietitian video visit Wednesday 12/16/2026 at 1:30 PM.",
+      "fields": {
+        "type": "Nutrition follow-up (video visit)",
+        "date": "2026-12-16",
+        "dates": null,
+        "time": "13:30",
+        "location": "Video visit from home (caregiver sets up the tablet at 13:25)",
+        "caregiver_role": "Tablet set-up at 13:25"
+      }
+    },
+    {
+      "fact_id": "appt.eye_exam",
+      "entity": "appointment",
+      "page": 4,
+      "quote": "Diabetic eye exam Thursday 12/17/2026 at 1:00 PM (eyes dilated; bring sunglasses).",
+      "fields": {
+        "type": "Annual dilated diabetic eye exam",
+        "date": "2026-12-17",
+        "dates": null,
+        "time": "13:00",
+        "location": "Clearwater Eye Associates (Synthetic), 88 Tannery Brook Road, Suite 4, Arlington, MA 02474",
+        "caregiver_role": "Drive; bring sunglasses"
+      }
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "entity": "appointment",
+      "page": 4,
+      "quote": "Orthopedic 6-week visit with Dr. Feldhaus Monday 12/21/2026 at 10:15 AM (arrive 9:55 AM for X-rays).",
+      "fields": {
+        "type": "Orthopedic 6-week postoperative visit",
+        "date": "2026-12-21",
+        "dates": null,
+        "time": "10:15",
+        "location": "Wrenfield Orthopedics & Joint Center (Synthetic), 5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+        "caregiver_role": "Drive; arrive 09:55 for X-rays"
+      }
+    },
+    {
+      "fact_id": "monitor.blood_glucose",
+      "entity": "monitoring",
+      "page": 4,
+      "quote": "Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL.",
+      "fields": {
+        "frequency": "Twice daily",
+        "times": [
+          "07:15",
+          "17:45"
+        ],
+        "target": "90-150 mg/dL before meals",
+        "instruction": "Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL."
+      }
+    },
+    {
+      "fact_id": "monitor.blood_pressure",
+      "entity": "monitoring",
+      "page": 4,
+      "quote": "Check blood pressure once daily at 07:20, seated, left arm, before morning medicines.",
+      "fields": {
+        "frequency": "Once daily",
+        "times": [
+          "07:20"
+        ],
+        "target": "Average below 130/80 mmHg",
+        "instruction": "Check blood pressure once daily at 07:20, seated, left arm, before morning medicines."
+      }
+    },
+    {
+      "fact_id": "pt.hep_schedule",
+      "entity": "physical_therapy",
+      "page": 4,
+      "quote": "Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily.",
+      "fields": {
+        "sessions_per_day": 2,
+        "morning": "09:30 on Tuesday, Thursday, Saturday and Sunday; on Monday, Wednesday and Friday the 10:30 PT visit replaces the morning session",
+        "afternoon": "16:45 every day",
+        "instruction": "Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily."
+      }
+    },
+    {
+      "fact_id": "pt.icing",
+      "entity": "physical_therapy",
+      "page": 4,
+      "quote": "Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling.",
+      "fields": {
+        "instruction": "Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling."
+      }
+    },
+    {
+      "fact_id": "pt.walker_ambulation",
+      "entity": "physical_therapy",
+      "page": 4,
+      "quote": "Walk with the rolling walker for 5-10 minutes 3 times a day (12:00, 13:15 and 19:00) with standby supervision, and get up to walk at least every 1-2 hours while awake.",
+      "fields": {
+        "times": [
+          "12:00",
+          "13:15",
+          "19:00"
+        ],
+        "instruction": "Walk with the rolling walker for 5-10 minutes 3 times a day (12:00, 13:15 and 19:00) with standby supervision, and get up to walk at least every 1-2 hours while awake."
+      }
+    },
+    {
+      "fact_id": "pt.precautions",
+      "entity": "physical_therapy",
+      "page": 4,
+      "quote": "Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision.",
+      "fields": {
+        "instruction": "Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the incision."
+      }
+    },
+    {
+      "fact_id": "diet.consistent_carb",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks.",
+      "fields": {
+        "meal_carb_g_min": 45,
+        "meal_carb_g_max": 60,
+        "snack_carb_g_min": 15,
+        "snack_carb_g_max": 20,
+        "instruction": "Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks."
+      }
+    },
+    {
+      "fact_id": "diet.sodium_2000",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Sodium: no more than 2,000 mg per day.",
+      "fields": {
+        "limit_mg_per_day": 2000,
+        "instruction": "Sodium: no more than 2,000 mg per day."
+      }
+    },
+    {
+      "fact_id": "diet.peanut_free",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil.",
+      "fields": {
+        "instruction": "Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil."
+      }
+    },
+    {
+      "fact_id": "diet.shellfish_free",
+      "entity": "diet",
+      "page": 4,
+      "quote": "Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.",
+      "fields": {
+        "instruction": "Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops."
+      }
+    },
+    {
+      "fact_id": "routine.afternoon_rest",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel).",
+      "fields": {
+        "time": "14:30",
+        "end": "16:00",
+        "days": "Daily",
+        "instruction": "Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel)."
+      }
+    },
+    {
+      "fact_id": "routine.daughter_video_call",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Weekly video call with Leah every Wednesday at 19:00 on the tablet.",
+      "fields": {
+        "time": "19:00",
+        "end": "19:30",
+        "days": "Wednesday",
+        "instruction": "Weekly video call with Leah every Wednesday at 19:00 on the tablet."
+      }
+    },
+    {
+      "fact_id": "routine.bedtime",
+      "entity": "routine",
+      "page": 4,
+      "quote": "Reads in bed and turns the light out at about 21:30.",
+      "fields": {
+        "time": "21:30",
+        "days": "Daily",
+        "instruction": "Reads in bed and turns the light out at about 21:30."
+      }
+    },
+    {
+      "fact_id": "task.laundry",
+      "entity": "household_task",
+      "page": 4,
+      "quote": "Laundry Monday (clothes and towels) and Thursday (change and wash bed linens) starting at 09:00.",
+      "fields": {
+        "days": [
+          "Monday",
+          "Thursday"
+        ],
+        "time": "09:00",
+        "instruction": "Laundry Monday (clothes and towels) and Thursday (change and wash bed linens) starting at 09:00."
+      }
+    },
+    {
+      "fact_id": "task.housekeeping",
+      "entity": "household_task",
+      "page": 4,
+      "quote": "Light housekeeping daily (dishes, counters, kitchen trash, make the bed, clear walkways); clean the bathroom Wednesday at 11:30; vacuum and dust the first floor Friday at 13:00.",
+      "fields": {
+        "days": [
+          "Daily",
+          "Wednesday",
+          "Friday"
+        ],
+        "instruction": "Light housekeeping daily (dishes, counters, kitchen trash, make the bed, clear walkways); clean the bathroom Wednesday at 11:30; vacuum and dust the first floor Friday at 13:00."
+      }
+    },
+    {
+      "fact_id": "task.grocery_shopping",
+      "entity": "household_task",
+      "page": 4,
+      "quote": "Grocery shopping Thursday 10:30-11:30 from Maya's list while Ruth Okafor visits her.",
+      "fields": {
+        "days": [
+          "Thursday"
+        ],
+        "time": "10:30",
+        "end": "11:30",
+        "instruction": "Grocery shopping Thursday 10:30-11:30 from Maya's list while Ruth Okafor visits her."
+      }
+    },
+    {
+      "fact_id": "task.pharmacy_refills",
+      "entity": "household_task",
+      "page": 4,
+      "quote": "Request refills on the pharmacy refill line (781-555-0152) when 7 days of medicine remain and pick up on Thursday with the groceries.",
+      "fields": {
+        "days": [
+          "Thursday"
+        ],
+        "instruction": "Request refills on the pharmacy refill line (781-555-0152) when 7 days of medicine remain and pick up on Thursday with the groceries."
+      }
+    },
+    {
+      "fact_id": "task.trash_recycling",
+      "entity": "household_task",
+      "page": 4,
+      "quote": "Trash and recycling go to the curb Wednesday at 19:45 for Thursday morning pickup; bring the bins back Thursday by noon.",
+      "fields": {
+        "days": [
+          "Wednesday",
+          "Thursday"
+        ],
+        "time": "19:45",
+        "instruction": "Trash and recycling go to the curb Wednesday at 19:45 for Thursday morning pickup; bring the bins back Thursday by noon."
+      }
+    },
+    {
+      "fact_id": "task.plant_watering",
+      "entity": "household_task",
+      "page": 5,
+      "quote": "Water the houseplants and windowsill herbs Monday and Thursday at 13:00 with Maya directing.",
+      "fields": {
+        "days": [
+          "Monday",
+          "Thursday"
+        ],
+        "time": "13:00",
+        "instruction": "Water the houseplants and windowsill herbs Monday and Thursday at 13:00 with Maya directing."
+      }
+    },
+    {
+      "fact_id": "task.mail",
+      "entity": "household_task",
+      "page": 5,
+      "quote": "Bring in the mail daily; Maya handles her own bills.",
+      "fields": {
+        "days": [
+          "Daily"
+        ],
+        "instruction": "Bring in the mail daily; Maya handles her own bills."
+      }
+    },
+    {
+      "fact_id": "task.supplies",
+      "entity": "household_task",
+      "page": 5,
+      "quote": "Check supplies on Friday: test strips, lancets, glucose tablets, juice boxes, cold packs, toiletries; tell Leah or the nurse what is running low.",
+      "fields": {
+        "days": [
+          "Friday"
+        ],
+        "instruction": "Check supplies on Friday: test strips, lancets, glucose tablets, juice boxes, cold packs, toiletries; tell Leah or the nurse what is running low."
+      }
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "entity": "provider",
+      "page": 5,
+      "quote": "Monique Bellamy, RN 781-555-0162",
+      "fields": {
+        "name": "Monique Bellamy, RN",
+        "phone": "781-555-0162",
+        "role": "RN care manager"
+      }
+    },
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 5,
+      "quote": "Juniper Lane Home Care (Synthetic) 781-555-0160 / 781-555-0161",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)",
+        "phone": "781-555-0160",
+        "after_hours_on_call": "781-555-0161"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 5,
+      "quote": "Leah M. Park 919-555-0143 Daughter; health care proxy agent",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter; health care proxy agent",
+        "phone_mobile": "919-555-0143"
+      }
+    },
+    {
+      "fact_id": "contact.ruth_okafor",
+      "entity": "contact",
+      "page": 5,
+      "quote": "Ruth Okafor 781-555-0127 Neighbor at 51 Quillfeather Lane",
+      "fields": {
+        "name": "Ruth Okafor",
+        "relationship": "Neighbor (next door at 51 Quillfeather Lane)",
+        "phone_mobile": "781-555-0127"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue\nJuniper Lane Home Care (Synthetic)\nSuite 3, Lexington, MA 02421\n24-hour on-call 781-555-0161\nPrivate-Duty Home Care - Client Services\nTel 781-555-0160 | Fax 781-555-0163\nLicensed home care agency SYN-HCA-0193 (synthetic) juniperlane.office@example.org\nCAREGIVER ASSIGNMENT SHEET Prepared 11/25/2026\nEffective 11/30/2026 07:00\nLive-in assignment - week of Monday 11/30/2026 through Sunday 12/06/2026. Task times and allotted minutes per day;\nPrepared by M. Bellamy, RN\ncaregiver initials each task in the daily care log.\nSupersedes Interim hourly schedule\nClient Maya R. Ellison - preferred name Maya DOB / Client ID 03/14/1948 (age 78) | JLHC-SYN-1127\nAddress 47 Quillfeather Lane, Arlington, MA 02476 (between Larkhill Avenue and Tannery Brook Road)\nCoverage Caregiver Phone Role\nMon 11/30/2026 07:00 to Sat 12/05/2026 07:00 Jordan Alvarez (she/her), HHA 781-555-0164 Live-in caregiver (primary); on duty Mon-Fri, sleeps in Mon-Fri nights\nSat 12/05/2026 07:00 to Mon 12/07/2026 07:00 Celia Marchetti, HHA 781-555-0165 Weekend relief live-in; same daily schedule\nSupervision and questions Monique Bellamy, RN, Care Manager 781-555-0162 After hours: agency on-call 781-555-0161\nALERTS\nALLERGIES: Peanuts - anaphylaxis (hives, lip and throat swelling) - severe.\nALLERGIES: Shellfish - hives and vomiting - moderate.\nEpinephrine auto-injector: red zippered pouch on the kitchen counter next to the refrigerator - it goes to every appointment and outing. Penicillin allergy also on file.\nDIET: consistent carbohydrate, sodium no more than 2,000 mg a day, peanut-free and shellfish-free (details in the instructions below).\nA. Weekly Task Matrix - allotted minutes per day (15-minute units)\nEach cell shows the minutes allotted for that task on that day (minutes per occurrence x occurrences that day, rounded up to the next 15-minute unit). \"x\" = scheduled that day, done within on-duty time and not separately timed. Times are 24-hour.\nTask Time(s) Min. Mon Tue Wed Thu Fri Sat Sun Week\neach 11/30 12/01 12/02 12/03 12/04 12/05 12/06\nPERSONAL CARE\nMorning get-up assist (standby) 07:00 15 15 15 15 15 15 15 15 105\nLower-body dressing / undressing 07:30, 20:15 20 45 45 45 45 45 45 45 315\nShower on shower chair (hands-on) 08:45 Tue, Fri 35 45 45 90\nEvening routine, incision and calf check 20:15-21:00 45 45 45 45 45 45 45 45 315\nHEALTH REMINDERS AND RECORDS\nBlood glucose - remind and record 07:15, 17:45 5 15 15 15 15 15 15 15 105\nBlood pressure - remind and record 07:20 10 15 15 15 15 15 15 15 105\nWeekly weight 07:25 Mon 5 15 15\nMedication reminders (organizer) 07:30, 08:00, 14:00, 18:00, 20:00 5 30 30 30 30 30 30 30 210\nOrganizer filled and box locked 11:30 Tue 5 15 15\nJLHC Form CS-115 Caregiver Assignment Sheet (Rev. 06/2026) | Keep in the client binder Page 1 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Assignment week Mon 11/30/2026 - Sun 12/06/2026 Juniper Lane Home Care (Synthetic)\nTask Time(s) Min. Mon Tue Wed Thu Fri Sat Sun Week\neach 11/30 12/01 12/02 12/03 12/04 12/05 12/06\nPendant worn (monthly test 1st Mon) 07:00 5 15 15 15 15 15 15 15 105\nBowel movement record as they occur - x x x x x x x -\nFluids 6-8 cups - note daily total meals, medicines, exercise - x x x x x x x -\nMEALS\nBreakfast - prepare / serve 07:40 / 08:00 20 30 30 30 30 30 30 30 210\nLunch - prepare / serve 12:15 / 12:30 15 15 15 15 15 15 15 15 105\nSupper - start / serve (Maya helps) 17:15 / 18:00 45 45 45 45 45 45 45 45 315\nSnacks (15-20 g carbohydrate) 16:30, 20:00 10 30 30 30 30 30 30 30 210\nMOBILITY AND EXERCISE\nHome exercise session(s) 09:30 Tu/Th/Sa/Su; 16:45 30 30 60 30 60 30 60 60 330\nIce and elevate right knee after sessions / PT 20 45 45 45 45 45 45 45 315\nPractice walks with walker 12:00, 13:15, 19:00 10 30 30 30 30 30 30 30 210\nCOMPANIONSHIP\nCompanionship and recreation 13:30-14:15 45 45 45 45 45 45 45 45 315\nTablet set-up for Leah's call 18:55 Wed 5 15 15\nHOMEMAKING (scheduled; not separately timed except groceries)\nLaundry (basement - caregiver only) 09:00 Mon, Thu - x x -\nLight housekeeping; bathroom; vacuum daily; Wed 11:30; Fri 13:00 - x x x x x x x -\nGrocery shopping (Ruth visits Maya) 10:30-11:30 Thu 60 60 60\nPharmacy refills / pick-up Thu with groceries - x -\nTrash and recycling to curb 19:45 Wed; bins back Thu - x x -\nWater plants (Maya directs) 13:00 Mon, Thu - x x -\nBring in the mail daily - x x x x x x x -\nSupplies check Fri - x -\nTRANSPORTATION AND DOCUMENTATION\nDrive / escort to appointments Thu 12/03 leave 07:05 - x -\nDaily care log completed by 21:00 15 15 15 15 15 15 15 15 105\nTimed task minutes (total) 480 555 480 555 510 495 495 3,570\nCaregiver on duty 07:00-21:00 JA JA JA JA JA CM CM\nOn-duty span 07:00-21:00 840 840 840 840 840 840 840 5,880\nCaregiver break (off duty, unpaid) 14:30-16:30 120 120 120 120 120 120 120 840\nPaid on-duty minutes 720 720 720 720 720 720 720 5,040\nJLHC Form CS-115 Caregiver Assignment Sheet (Rev. 06/2026) | Keep in the client binder Page 2 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Assignment week Mon 11/30/2026 - Sun 12/06/2026 Juniper Lane Home Care (Synthetic)\nTask Time(s) Min. Mon Tue Wed Thu Fri Sat Sun Week\neach 11/30 12/01 12/02 12/03 12/04 12/05 12/06\nRemaining on-duty minutes* 240 165 240 165 210 225 225 1,470\nNight availability (bedside chime) 22:00-06:00 x x x x x x x -\n* Remaining on-duty minutes cover homemaking, supervision and standby for walking and transfers, escort and travel time, and companionship beyond the scheduled block. JA = Jordan Alvarez; CM = Celia Marchetti. On appointment days the caregiver break starts after returning home.\nB. Caregiver Hours, Breaks and Off-Duty Time (per the client service agreement of 11/17/2026)\n• On duty 07:00-21:00 Monday through Friday; lives in from Monday 07:00 until Saturday 07:00 (overnight Monday through Friday nights).\n• Daily 2-hour break 14:30-16:30 while Maya rests (14:30-16:00). Before leaving, Jordan sets Maya up in the recliner with leg elevated, water, cordless phone, walker within reach and medical alert pendant on. Jordan keeps her mobile phone on and\nstays within 15 minutes of the house. On appointment days the break moves to start after returning home.\n• Sleep period 22:00-06:00 in the private second-floor bedroom. Maya can call Jordan at night with the bedside wireless chime (for emergencies or if she needs help to the bathroom). Any interruption is written in the night section of the daily care log\nand reported to the agency; interrupted sleep time is paid.\n• Off from Saturday 07:00 to Monday 07:00 (48 consecutive hours each week); Celia Marchetti covers the weekend.\n• Weekend relief: Live-in weekend relief, Saturday 07:00 to Monday 07:00, starting Saturday 12/05/2026; follows the same daily schedule (on duty 07:00-21:00, break 14:30-16:30, sleep 22:00-06:00).\n• Hand-off: One-time overnight shift Sunday 11/29/2026 18:00 to Monday 11/30/2026 07:00 after Leah leaves; hands off to Jordan at 07:00.\n• Jordan eats meals in the home and remains available during meals (paid time).\nC. Medication Reminder Times (Maya takes her own medicines from the weekly organizer)\nRemind, watch and initial the reminder record. Do not fill the organizer, split tablets or change doses. Report a missed or refused dose to the care manager the same day.\nMedicine Dose Reminder time(s) Notes for the caregiver\nGlipizide 5 mg tablet 2.5 mg (1/2 tablet) 07:30 30 minutes before breakfast; breakfast within 30 minutes. Thu 12/03: hold until after the blood draw.\nMetformin 500 mg tablet 500 mg (1 tablet) 08:00, 18:00 With breakfast and supper. Thu 12/03: hold until after the blood draw, then with breakfast.\nAspirin 81 mg EC tablet 81 mg (1 tablet) 08:00, 18:00 With food; swallow whole. Last dose: evening of 12/15/2026.\nAcetaminophen 500 mg tablet 1,000 mg (2 tablets) 08:00, 14:00, 20:00 No other acetaminophen products; 3,000 mg limit in 24 hours.\nLisinopril 10 mg tablet 10 mg (1 tablet) 08:00 After the 07:20 blood pressure check.\nVitamin D3 1,000 units tablet 1,000 units (1 tablet) 08:00 With breakfast.\nSimvastatin 20 mg tablet 20 mg (1 tablet) 20:00 Evening. No grapefruit juice.\nSenna-docusate 8.6/50 mg tablet 2 tablets 20:00 Full glass of water. Hold if stools are loose or watery.\nOxycodone 5 mg tablet 5 mg (1 tablet) as needed As needed, severe pain: 6 hours apart, max 3 in 24 hours. Locked box; log time and pain score.\nEpinephrine 0.3 mg auto-injector 0.3 mg (1 auto-injector) emergency Emergency only: anaphylaxis - outer thigh, then call 911.\nD. Visits and Appointments\nDate Time Caregiver role Visit / appointment\nMon, Wed, Fri 10:30 Hallway clear; walker and cold pack ready Home PT Monday, Wednesday and Friday at 10:30 through 12/18/2026.\nTuesdays 10:30 Log, bottles, organizer, box key ready Home health nurse visit every Tuesday at 10:30 (12/1, 12/8, 12/15, 12/22, 12/29).\nThu 12/03/2026 07:30 Drive; leave home by 07:05 Fasting labs Thursday 12/3/2026 at 7:30 AM: nothing but water after 9:30 PM on 12/2; hold glipizide and metformin until after the draw, then\ntake them with breakfast.\nJLHC Form CS-115 Caregiver Assignment Sheet (Rev. 06/2026) | Keep in the client binder Page 3 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Assignment week Mon 11/30/2026 - Sun 12/06/2026 Juniper Lane Home Care (Synthetic)\nDate Time Caregiver role Visit / appointment\nTue 12/08/2026 13:30 Drive; break after return PCP follow-up with Dr. Lindqvist Tuesday 12/8/2026 at 1:30 PM (arrive 1:15 PM).\nThu 12/10/2026 13:30 At home; log and binder ready Care manager visit Thursday 12/10/2026 at 1:30 PM at home.\nWed 12/16/2026 13:30 Tablet set-up at 13:25 Dietitian video visit Wednesday 12/16/2026 at 1:30 PM.\nThu 12/17/2026 13:00 Drive; bring sunglasses Diabetic eye exam Thursday 12/17/2026 at 1:00 PM (eyes dilated; bring sunglasses).\nMon 12/21/2026 10:15 Drive; arrive 09:55 for X-rays Orthopedic 6-week visit with Dr. Feldhaus Monday 12/21/2026 at 10:15 AM (arrive 9:55 AM for X-rays).\nE. Specific Instructions\nArea Instruction\nGlucose Check blood glucose twice daily at 07:15 (before breakfast) and 17:45 (before supper); target 90-150 mg/dL. Maya does the fingerstick; you remind and write the result in the log. Below 70\nmg/dL: 15-15 rule and call the nurse.\nBlood pressure Check blood pressure once daily at 07:20, seated, left arm, before morning medicines. Automatic cuff; she sits quietly for 5 minutes first.\nExercise Home exercise sessions twice a day: 09:30 (Tue, Thu, Sat, Sun; PT visit replaces it Mon/Wed/Fri) and 16:45 daily. Set up the bed or chair and strap, cue and count repetitions, stand by for\nsafety, record pain before and after, then start icing.\nIcing Ice the right knee for 20 minutes after each exercise session and PT visit, and as needed for pain or swelling.\nWalking Walk with the rolling walker for 5-10 minutes 3 times a day (12:00, 13:15 and 19:00) with standby supervision, and get up to walk at least every 1-2 hours while awake. Wednesday evening\nwalk at 19:35 after the video call.\nKnee precautions Knee precautions: no pillow or towel roll under the knee when resting; no kneeling; no twisting or pivoting on the right leg; no tub baths, hot tubs or swimming until the surgeon clears the\nincision.\nCarbohydrate Carbohydrate: 45-60 grams at each meal and 15-20 grams at each of 2 snacks. Meals 08:00, 12:30, 18:00; snacks 16:30 and 20:00. Do not skip breakfast after glipizide.\nSodium Sodium: no more than 2,000 mg per day. No salt shaker at the table.\nPeanut-free Strictly peanut-free: no peanuts, peanut butter, peanut flour or peanut oil. Read every label; no peanut products in the house.\nShellfish-free Strictly shellfish-free: no shrimp, crab, lobster, crawfish, clams, mussels, oysters or scallops.\nAfternoon rest Rest or nap 14:30-16:00 in the recliner with the right leg elevated (pillow under calf and heel). Set her up before your break: water, cordless phone, walker within reach, pendant on.\nVideo call Weekly video call with Leah every Wednesday at 19:00 on the tablet.\nBedtime Reads in bed and turns the light out at about 21:30. Bedside: walker, phones, pendant, chime button, glasses, water, reading lamp.\nLaundry Laundry Monday (clothes and towels) and Thursday (change and wash bed linens) starting at 09:00. Washer and dryer are in the basement - caregiver only. Fragrance-free detergent; cold\nwash for Maya's clothes.\nHousekeeping Light housekeeping daily (dishes, counters, kitchen trash, make the bed, clear walkways); clean the bathroom Wednesday at 11:30; vacuum and dust the first floor Friday at 13:00. Check the\nrefrigerator for expired food on Fridays.\nGroceries Grocery shopping Thursday 10:30-11:30 from Maya's list while Ruth Okafor visits her. Make the list with Maya on Wednesday after supper. Check labels for peanuts, shellfish and sodium; no\npeanut products in the house.\nPharmacy Request refills on the pharmacy refill line (781-555-0152) when 7 days of medicine remain and pick up on Thursday with the groceries. This week: request acetaminophen and senna-docusate\nby noon Thursday 12/03 for Friday 12/04 delivery.\nTrash Trash and recycling go to the curb Wednesday at 19:45 for Thursday morning pickup; bring the bins back Thursday by noon.\nJLHC Form CS-115 Caregiver Assignment Sheet (Rev. 06/2026) | Keep in the client binder Page 4 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "ELLISON, MAYA R. | Client ID JLHC-SYN-1127 | Assignment week Mon 11/30/2026 - Sun 12/06/2026 Juniper Lane Home Care (Synthetic)\nArea Instruction\nPlants Water the houseplants and windowsill herbs Monday and Thursday at 13:00 with Maya directing. Maya waters the windowsill herbs herself while seated.\nMail Bring in the mail daily; Maya handles her own bills.\nSupplies Check supplies on Friday: test strips, lancets, glucose tablets, juice boxes, cold packs, toiletries; tell Leah or the nurse what is running low.\nLab day Thu 12/03 Fasting labs Thursday 12/3/2026 at 7:30 AM: nothing but water after 9:30 PM on 12/2; hold glipizide and metformin until after the draw, then take them with breakfast. Timeline: Wake 06:30;\nblood sugar check about 06:45 before leaving (in place of the 07:15 check); blood pressure as usual; no glipizide at 07:30; leave 07:05; draw 07:30; breakfast with glipizide, metformin and the\nother morning medicines right after the draw.\nF. Who to Call\nName Phone When to call\nEmergency 911 Then the agency on-call line and Leah. Full Code; MOLST on the refrigerator door.\nMonique Bellamy, RN 781-555-0162 RN care manager - first call for non-emergency concerns, missed doses, falls\nJuniper Lane Home Care (Synthetic) 781-555-0160 / 781-555-0161 Office Monday-Friday 08:30-17:00; on-call line 24 hours a day\nLeah M. Park 919-555-0143 Daughter; health care proxy agent - any time for emergencies\nRuth Okafor 781-555-0127 Neighbor at 51 Quillfeather Lane; spare key; within 5 minutes\nG. Assignment Review and Acknowledgment\nI have reviewed this assignment sheet, the plan of care and the client's preferences profile. I will perform only the tasks listed and will report changes in condition to the RN care manager.\n11/25/2026\nPrepared by (RN care manager) Date Live-in caregiver Date Weekend relief caregiver Date\nMonique Bellamy, RN Jordan Alvarez, HHA Celia Marchetti, HHA\nJLHC Form CS-115 Caregiver Assignment Sheet (Rev. 06/2026) | Keep in the client binder Page 5 of 5\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

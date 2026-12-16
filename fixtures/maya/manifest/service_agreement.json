@@ -1,0 +1,193 @@
+{
+  "document_id": "service_agreement",
+  "filename": "18_client_service_agreement.pdf",
+  "title": "Client Service Agreement",
+  "category": "service_agreement",
+  "document_date": "2026-11-17",
+  "author": "Monique Bellamy, RN (Juniper Lane Home Care (Synthetic))",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 3,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Client name Maya R. Ellison Date of birth 03/14/1948",
+      "fields": {
+        "name": "Maya R. Ellison",
+        "dob": "1948-03-14",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Service address 47 Quillfeather Lane, Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476"
+      }
+    },
+    {
+      "fact_id": "patient.payer",
+      "entity": "payer",
+      "page": 2,
+      "quote": "Payment source: Private pay by Maya R. Ellison (not covered by Medicare); daughter Leah M. Park is the authorized billing contact.",
+      "fields": {
+        "private_duty_care": "Private pay by Maya R. Ellison (not covered by Medicare); daughter Leah M. Park is the authorized billing contact",
+        "payer": "Private pay (client)",
+        "billing_contact": "Leah M. Park"
+      }
+    },
+    {
+      "fact_id": "agency.juniper_lane",
+      "entity": "agency",
+      "page": 1,
+      "quote": "Agency Juniper Lane Home Care (Synthetic), 1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+      "fields": {
+        "name": "Juniper Lane Home Care (Synthetic)",
+        "address": "1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421",
+        "phone": "781-555-0160",
+        "after_hours_on_call": "781-555-0161",
+        "license": "Home care agency license SYN-HCA-0193 (synthetic)",
+        "client_id": "JLHC-SYN-1127"
+      }
+    },
+    {
+      "fact_id": "agency.service_terms",
+      "entity": "service_terms",
+      "page": 2,
+      "quote": "Live-in care $425.00 per 24-hour live-in day",
+      "fields": {
+        "agreement_date": "2026-11-17",
+        "services": "Live-in personal care, companionship, homemaking, meal preparation, medication reminders, exercise assistance, escort and transportation to appointments",
+        "rate_live_in": "$425.00 per 24-hour live-in day",
+        "rate_hourly": "$38.00 per hour (4-hour minimum) for hourly visits",
+        "holiday_rate": "1.5 times the regular rate on Thanksgiving Day, Christmas Day and New Year's Day",
+        "mileage": "$0.70 per mile when the caregiver drives Maya in the caregiver's own vehicle",
+        "billing": "Invoice emailed every Monday for the prior week; payment due within 15 days; automatic payment from client checking account",
+        "payer": "Private pay (client)",
+        "change_notice": "48 hours' notice to change or cancel scheduled service",
+        "termination_notice": "14 days' written notice by either party",
+        "supervision": "RN care manager supervisory visit within 14 days of live-in start and at least every 60 days; phone check-in weekly",
+        "live_in_start": "2026-11-30"
+      }
+    },
+    {
+      "fact_id": "agency.interim_hourly_service",
+      "entity": "service",
+      "page": 1,
+      "quote": "Interim hourly personal care visits Monday-Friday 09:00-13:00 from 11/18/2026 to 11/27/2026",
+      "fields": {
+        "schedule": "Monday-Friday 09:00-13:00",
+        "start": "2026-11-18",
+        "end": "2026-11-27",
+        "no_visit": "2026-11-26 (Thanksgiving)"
+      }
+    },
+    {
+      "fact_id": "caregiver.duty_hours",
+      "entity": "caregiver_schedule",
+      "page": 1,
+      "quote": "On-duty hours On duty 07:00-21:00 Monday through Friday; lives in from Monday 07:00 until Saturday 07:00 (overnight Monday through Friday nights)",
+      "fields": {
+        "days": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "start": "07:00",
+        "end": "21:00",
+        "paid_hours_per_day": 12
+      }
+    },
+    {
+      "fact_id": "caregiver.break",
+      "entity": "caregiver_schedule",
+      "page": 2,
+      "quote": "Daily break Daily 2-hour break 14:30-16:30 while the Client rests (14:30-16:00)",
+      "fields": {
+        "start": "14:30",
+        "end": "16:30",
+        "paid": false
+      }
+    },
+    {
+      "fact_id": "caregiver.sleep",
+      "entity": "caregiver_schedule",
+      "page": 2,
+      "quote": "Sleep period Sleep period 22:00-06:00 in the private second-floor bedroom",
+      "fields": {
+        "start": "22:00",
+        "end": "06:00",
+        "hours": 8,
+        "interrupted_sleep_paid": true
+      }
+    },
+    {
+      "fact_id": "caregiver.days_off",
+      "entity": "caregiver_schedule",
+      "page": 2,
+      "quote": "Days off Off from Saturday 07:00 to Monday 07:00 (48 consecutive hours each week)",
+      "fields": {
+        "days": [
+          "Saturday",
+          "Sunday"
+        ],
+        "off_from": "Saturday 07:00",
+        "off_until": "Monday 07:00",
+        "hours": 48
+      }
+    },
+    {
+      "fact_id": "caregiver.weekend_relief",
+      "entity": "caregiver_schedule",
+      "page": 2,
+      "quote": "Live-in weekend relief caregiver Saturday 07:00 to Monday 07:00, starting Saturday 12/05/2026",
+      "fields": {
+        "start_date": "2026-12-05",
+        "coverage": "Saturday 07:00 to Monday 07:00",
+        "on_duty": "07:00-21:00",
+        "break_": "14:30-16:30",
+        "sleep": "22:00-06:00"
+      }
+    },
+    {
+      "fact_id": "contact.leah_park",
+      "entity": "contact",
+      "page": 1,
+      "quote": "Billing contact Leah M. Park (daughter), 919-555-0143, leah.park@example.com",
+      "fields": {
+        "name": "Leah M. Park",
+        "relationship": "Daughter",
+        "phone": "919-555-0143",
+        "email": "leah.park@example.com",
+        "role": "authorized billing contact"
+      }
+    },
+    {
+      "fact_id": "provider.care_manager_bellamy",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Care manager Monique Bellamy, RN, 781-555-0162, monique.bellamy@example.org",
+      "fields": {
+        "name": "Monique Bellamy, RN",
+        "phone": "781-555-0162",
+        "email": "monique.bellamy@example.org",
+        "organization": "Juniper Lane Home Care (Synthetic)"
+      }
+    }
+  ],
+  "page_text": [
+    "1185 Harrowgate Avenue, Suite 3\nJuniper Lane Home Care (Synthetic)\nLexington, MA 02421\nTel 781-555-0160 | Fax 781-555-0163\nPrivate-duty home care - personal care, companionship, homemaking\njuniperlane.office@example.org\nCLIENT SERVICE AGREEMENT Agreement date 11/17/2026\nClient ID JLHC-SYN-1127\nPrivate-duty (non-medical) home care - live-in and hourly services\nHourly visits begin 11/18/2026\nLive-in service begins 11/30/2026\nThis Client Service Agreement (the \"Agreement\") is made on November 17, 2026 between Juniper Lane Home Care\n(Synthetic) (the \"Agency\") and the client named below (the \"Client\"), after the in-home assessment completed by the Agency's\nregistered nurse care manager on the same date. The Agency's written Care Plan for the Client is part of this Agreement and is\nupdated as the Client's needs change.\n1. Parties and contacts\nClient name Maya R. Ellison Date of birth 03/14/1948\nService address 47 Quillfeather Lane, Arlington, MA 02476\nClient phone 781-555-0119 (home) / 781-555-0118 (mobile)\nBilling contact Leah M. Park (daughter), 919-555-0143, leah.park@example.com\nAgency Juniper Lane Home Care (Synthetic), 1185 Harrowgate Avenue, Suite 3, Lexington, MA 02421\nAgency license Home care agency license SYN-HCA-0193 Office / on-call 781-555-0160 / 781-555-0161\n(synthetic)\nCare manager Monique Bellamy, RN, 781-555-0162, monique.bellamy@example.org\nAgency office hours: Monday-Friday 08:30-17:00; on-call line 24 hours a day, 7 days a week. Agency fax 781-555-0163; email\njuniperlane.office@example.org.\n2. Services\nServices to be provided: Live-in personal care, companionship, homemaking, meal preparation, medication reminders,\nexercise assistance, escort and transportation to appointments.\nTasks, times and the Client's preferences are listed in the Care Plan. The Agency provides non-medical home care only.\nSkilled nursing and physical therapy are provided separately by the Client's Medicare-certified home health agency,\nThistlewood Home Health (Synthetic), and are not part of this Agreement.\nSchedule of service\nService Days and times Dates\nInterim hourly visits Monday-Friday 09:00-13:00 11/18/2026 to 11/27/2026\nLive-in caregiver Monday 07:00 to Saturday 07:00 Weekly, starting Monday 11/30/2026\nWeekend relief live-in caregiver Saturday 07:00 to Monday 07:00 Weekly, first weekend Saturday 12/05/2026\nInterim hourly personal care visits Monday-Friday 09:00-13:00 from 11/18/2026 to 11/27/2026 (no visit Thursday 11/26/2026,\nThanksgiving) help with bathing, dressing, exercise reminders and light housekeeping while the Client's daughter works\nremotely from the Client's home.\nAssigned caregivers will be named by the Agency before live-in service begins and introduced to the Client at an orientation\nvisit with the care manager. The Agency may send a qualified substitute caregiver when the assigned caregiver is unavailable\nand will tell the Client in advance whenever possible.\n3. Live-in caregiver hours, breaks, sleep period and days off\nThe parties agree in writing to the following live-in schedule terms. Live-in caregivers are employees of the Agency; the Agency\npays their wages, including any interrupted break or sleep time.\nOn-duty hours On duty 07:00-21:00 Monday through Friday; lives in from Monday 07:00 until Saturday 07:00 (overnight\nMonday through Friday nights).\nPaid hours 12 paid hours per day (14-hour duty span minus the 2-hour unpaid daily break).\nJLHC Form SA-02 Live-In/Hourly (Rev. 06/2026) Client initials ______ Page 1 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "CLIENT SERVICE AGREEMENT | Maya R. Ellison | Client ID JLHC-SYN-1127 Juniper Lane Home Care (Synthetic)\nDaily break Daily 2-hour break 14:30-16:30 while the Client rests (14:30-16:00). Before leaving, the caregiver sets the\nClient up in the recliner with leg elevated, water, cordless phone, walker within reach and medical alert pendant\non, keeps her mobile phone on and stays within 15 minutes of the house. On appointment days the break starts\nafter returning home.\nMeals The caregiver eats meals in the home and remains available during meals (paid time).\nSleep period Sleep period 22:00-06:00 in the private second-floor bedroom. The Client may call the caregiver at night with\nthe bedside wireless chime (for emergencies or for help to the bathroom). Any interruption is written in the night\nsection of the daily care log and reported to the Agency; interrupted sleep time is paid.\nDays off Off from Saturday 07:00 to Monday 07:00 (48 consecutive hours each week).\nWeekend relief Live-in weekend relief caregiver Saturday 07:00 to Monday 07:00, starting Saturday 12/05/2026; same daily\nschedule (on duty 07:00-21:00, break 14:30-16:30, sleep 22:00-06:00).\nAccommodations Private second-floor bedroom and bathroom for the live-in caregiver; the Client sleeps in the first-floor\nbedroom.\n4. Medication reminders - scope and limits\nThe Client manages and takes her own medicines. Caregivers remind, observe and record; the Client self-administers her\nmedicines from the weekly organizer filled by the home health nurse.\nCaregivers MAY Caregivers MAY NOT\n• Remind the Client at the times in the Care Plan and bring the • Fill, refill or rearrange pill organizers, or split tablets\norganizer, water and food • Change, skip, add or hold a dose on their own judgment\n• Watch the Client take the dose and record it (or a refusal) on the • Perform fingerstick blood tests (the Client does her own; the\nreminder record caregiver records the result)\n• For the as-needed pain medicine, record the time and pain score • Give injections or any injectable medicine (only exception: the\nand check the 6-hour interval and the 3-per-day limit before emergency epinephrine auto-injector)\nreminding • Perform skilled nursing tasks such as wound care, dressing\n• Report any missed or refused dose to the care manager the same changes or catheter care\nday\n• Use the Client's own epinephrine auto-injector in an emergency\nper Agency policy, then call 911\n5. Rates and charges\nService Rate\nLive-in care $425.00 per 24-hour live-in day\nHourly visits $38.00 per hour (4-hour minimum) for hourly visits\nHolidays 1.5 times the regular rate on Thanksgiving Day, Christmas Day and New Year's Day\nMileage $0.70 per mile when the caregiver drives the Client in the caregiver's own vehicle\n6. Billing and payment\nPayment source: Private pay by Maya R. Ellison (not covered by Medicare); daughter Leah M. Park is the authorized billing\ncontact.\nBilling: Invoice emailed every Monday for the prior week; payment due within 15 days; automatic payment from client checking\naccount.\nMedicare does not pay for private-duty (non-medical) home care. The Client's Medicare home health benefit (skilled nursing\nand physical therapy) is billed separately by the home health agency.\n7. Schedule changes, cancellation and termination\n• Changes and cancellations: 48 hours' notice to change or cancel scheduled service.\n• Termination: 14 days' written notice by either party.\n• The Agency may suspend a visit immediately if the caregiver's health or safety is at risk and will call the Client or billing\ncontact the same day.\n• If the Client is admitted to a hospital or facility, live-in service is suspended and resumes when the Client returns home and\nthe care manager has updated the Care Plan.\nJLHC Form SA-02 Live-In/Hourly (Rev. 06/2026) Client initials ______ Page 2 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "CLIENT SERVICE AGREEMENT | Maya R. Ellison | Client ID JLHC-SYN-1127 Juniper Lane Home Care (Synthetic)\n8. Supervision, communication and emergencies\n• Supervision: RN care manager supervisory visit within 14 days of live-in start and at least every 60 days; phone check-in\nweekly.\n• Care manager Monique Bellamy, RN (781-555-0162) is the first call for non-emergency concerns; after hours call the\nAgency on-call line 781-555-0161.\n• In an emergency the caregiver calls 911 first, then the Agency on-call line and the Client's emergency contact.\n• The caregiver completes a daily care log, kept in the home; the Client and her family may read it at any time.\n9. Agency and Client responsibilities\n• The Agency employs, screens, trains and supervises all caregivers, and carries workers' compensation and liability\ninsurance. Caregivers are bonded.\n• Caregivers do not accept gifts or money, sign documents for the Client, or use the Client's phone, credit cards or other\nproperty for personal purposes.\n• The Client provides a safe working environment and tells the Agency about changes in her health, medicines or schedule.\n• The Client will not hire an Agency caregiver directly while this Agreement is in effect.\n10. Acknowledgments and signatures\nThe Client received: Client Rights and Responsibilities and the grievance procedure [X] Received\nThe Client received: Agency privacy notice and the Consent and Release Forms [X] Received\nThe Client received: Copy of this Agreement and of the Care Plan [X] Received\nBy signing below, the Client agrees to the services, schedule terms and charges in this Agreement. Questions or complaints\nmay be made at any time to the care manager or the Agency office (781-555-0160).\n11/17/2026 11/17/2026\nClient signature Date Agency representative (Juniper Lane Home Care) Date\nMaya R. Ellison (Client) Monique Bellamy, RN Care Manager\nOFFICE USE ONLY Client file Agreement received Entered in scheduling system: Copy placed in client binder\nJLHC-SYN-1127 11/17/2026 ______\nJLHC Form SA-02 Live-In/Hourly (Rev. 06/2026) Client initials ______ Page 3 of 3\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

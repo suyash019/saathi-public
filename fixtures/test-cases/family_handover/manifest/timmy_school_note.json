@@ -1,0 +1,61 @@
+{
+  "document_id": "timmy_school_note",
+  "filename": "timmy_miller_school_note_2026-12-03.pdf",
+  "title": "Home-School Note",
+  "category": "school_note",
+  "document_date": "2026-12-03",
+  "author": "Dana Whitfield",
+  "media_type": "application/pdf",
+  "scanned": false,
+  "pages": 1,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "note.swim_tired",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "Swimming today. He was tired by 2 PM.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Ms. Whitfield (school)",
+        "item": "Swimming today. He was tired by 2 PM."
+      }
+    },
+    {
+      "fact_id": "note.lunch_half",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "Ate about half his lunch (left the sandwich, finished the mango).",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Ms. Whitfield (school)",
+        "item": "Ate about half his lunch (left the sandwich, finished the mango)."
+      }
+    },
+    {
+      "fact_id": "note.new_word",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "New word on his talker: \"more\". Please practise it at snack time.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Ms. Whitfield (school)",
+        "item": "New word on his talker: \"more\". Please practise it at snack time."
+      }
+    },
+    {
+      "fact_id": "note.music",
+      "entity": "handover_note",
+      "page": 1,
+      "quote": "Good day overall. He laughed a lot in music.",
+      "fields": {
+        "date": "2026-12-03",
+        "from": "Ms. Whitfield (school)",
+        "item": "Good day overall. He laughed a lot in music."
+      }
+    }
+  ],
+  "page_text": [
+    "40 Larch Hill Road, Cambridge, MA 02139\nLarch Hill Elementary (Synthetic)\nTel 617-555-0130\nGrade 3 | Home-school note\nHOME-SCHOOL NOTE Date Thursday 12/03/2026\nStudent Timmy Miller\nComes home in the backpack every day\nToday\nSwimming today. He was tired by 2 PM.\nAte about half his lunch (left the sandwich, finished the mango).\nNew word on his talker: \"more\". Please practise it at snack time.\nGood day overall. He laughed a lot in music.\nFrom Dana Whitfield, Grade 3 teacher, Larch Hill Elementary (Synthetic)\nHome-school note - Timmy Miller - 12/03/2026 Page 1 of 1\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

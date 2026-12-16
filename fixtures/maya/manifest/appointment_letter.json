@@ -1,0 +1,181 @@
+{
+  "document_id": "appointment_letter",
+  "filename": "03_upcoming_appointments_scanned.pdf",
+  "title": "Upcoming Appointments Letter and Appointment Card",
+  "category": "appointment_letter",
+  "document_date": "2026-11-19",
+  "author": "Grace Lindqvist, MD, Pleasant Ridge Primary Care (Synthetic)",
+  "media_type": "application/pdf",
+  "scanned": true,
+  "pages": 2,
+  "official_form": null,
+  "facts": [
+    {
+      "fact_id": "patient.identity",
+      "entity": "patient",
+      "page": 1,
+      "quote": "Patient: Maya R. Ellison | Date of birth: 03/14/1948",
+      "fields": {
+        "full_name": "Maya R. Ellison",
+        "dob": "1948-03-14"
+      }
+    },
+    {
+      "fact_id": "patient.address",
+      "entity": "patient",
+      "page": 1,
+      "quote": "47 Quillfeather Lane Arlington, MA 02476",
+      "fields": {
+        "street": "47 Quillfeather Lane",
+        "city": "Arlington",
+        "state": "MA",
+        "zip": "02476"
+      }
+    },
+    {
+      "fact_id": "appt.fasting_labs",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Fasting blood test on Thursday, December 3, 2026 at 7:30 AM. Do not eat or drink anything except plain water after 9:30 PM on Wednesday, December 2.",
+      "fields": {
+        "date": "2026-12-03",
+        "day": "Thursday",
+        "time": "07:30",
+        "duration_minutes": 20,
+        "location": "Wrenfield Outpatient Laboratory (Synthetic), Arlington Patient Service Center, 15 Brookmere Street, Suite 120, Arlington, MA 02474",
+        "tests": [
+          "Hemoglobin A1c",
+          "Fasting lipid panel",
+          "Basic metabolic panel (kidney function and potassium)",
+          "Complete blood count"
+        ],
+        "fasting_required": true,
+        "fast_start": "2026-12-02 21:30",
+        "allowed_while_fasting": "Plain water",
+        "hold_until_after_draw": [
+          "Glipizide",
+          "Metformin"
+        ],
+        "bring": [
+          "Glipizide",
+          "Metformin",
+          "Breakfast",
+          "Medicare card and photo ID"
+        ],
+        "after_draw": "Eat breakfast right away and take glipizide 2.5 mg (1/2 tablet) and metformin 500 mg with it, plus the other usual morning medicines",
+        "pre_draw_glucose_rule": "Check blood sugar before leaving home; if below 70 mg/dL, treat with 4 ounces of juice, skip the fasting test and call the office to reschedule",
+        "prescriber_instructions": "Fasting blood test on Thursday, December 3, 2026 at 7:30 AM. Do not eat or drink anything except plain water after 9:30 PM on Wednesday, December 2. On the morning of the test, do NOT take your glipizide or your metformin before your blood is drawn. Bring both medicines and your breakfast with you. Right after your blood is drawn, eat your breakfast and take your glipizide 2.5 mg (1/2 tablet) and metformin 500 mg with it. Take your other morning medicines with that breakfast as usual. Check your blood sugar before you leave home. If it is below 70, treat it with 4 ounces of juice, do not do the fasting test, and call our office to reschedule.",
+        "ordered_by": "Grace Lindqvist, MD"
+      }
+    },
+    {
+      "fact_id": "appt.pcp_followup",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Tuesday, December 8, 2026 at 1:30 PM (please arrive by 1:15 PM) - Follow-up visit with Grace Lindqvist, MD",
+      "fields": {
+        "date": "2026-12-08",
+        "day": "Tuesday",
+        "time": "13:30",
+        "arrive_by": "13:15",
+        "duration_minutes": 30,
+        "provider": "Grace Lindqvist, MD",
+        "location": "Pleasant Ridge Primary Care (Synthetic), 15 Brookmere Street, Suite 200, Arlington, MA 02474",
+        "purpose": "Post-hospital follow-up; review fasting lab results; diabetes and blood pressure check; medication review",
+        "bring": "the glucose and blood pressure log, all medicine bottles including over-the-counter ones, the walker, the 2 PM acetaminophen dose and a list of questions"
+      }
+    },
+    {
+      "fact_id": "appt.eye_exam",
+      "entity": "appointment",
+      "page": 1,
+      "quote": "Thursday, December 17, 2026 at 1:00 PM - Annual dilated diabetic eye exam with Nadia Farouk, OD",
+      "fields": {
+        "date": "2026-12-17",
+        "day": "Thursday",
+        "time": "13:00",
+        "duration_minutes": 90,
+        "provider": "Nadia Farouk, OD",
+        "location": "Clearwater Eye Associates (Synthetic), 88 Tannery Brook Road, Suite 4, Arlington, MA 02474",
+        "referred_by": "Grace Lindqvist, MD",
+        "prep": "Bring current glasses, sunglasses and the 2 PM acetaminophen dose; pupils dilated and vision blurry for 4-6 hours; arrange a driver"
+      }
+    },
+    {
+      "fact_id": "provider.pcp_lindqvist",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Primary care physician: Grace Lindqvist, MD",
+      "fields": {
+        "name": "Grace Lindqvist, MD",
+        "organization": "Pleasant Ridge Primary Care (Synthetic)",
+        "address": "15 Brookmere Street, Suite 200, Arlington, MA 02474",
+        "phone": "781-555-0120",
+        "fax": "781-555-0121",
+        "after_hours": "781-555-0122"
+      }
+    },
+    {
+      "fact_id": "provider.lab_wrenfield",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Wrenfield Outpatient Laboratory (Synthetic) - Arlington Patient Service Center, 15 Brookmere Street, Suite 120, Arlington, MA 02474 - 781-555-0124",
+      "fields": {
+        "name": "Wrenfield Outpatient Laboratory (Synthetic) - Arlington Patient Service Center",
+        "address": "15 Brookmere Street, Suite 120, Arlington, MA 02474",
+        "phone": "781-555-0124"
+      }
+    },
+    {
+      "fact_id": "provider.eye_farouk",
+      "entity": "provider",
+      "page": 1,
+      "quote": "Clearwater Eye Associates (Synthetic), 88 Tannery Brook Road, Suite 4, Arlington, MA 02474 - 781-555-0170",
+      "fields": {
+        "name": "Nadia Farouk, OD",
+        "organization": "Clearwater Eye Associates (Synthetic)",
+        "address": "88 Tannery Brook Road, Suite 4, Arlington, MA 02474",
+        "phone": "781-555-0170"
+      }
+    },
+    {
+      "fact_id": "provider.ortho_feldhaus",
+      "entity": "provider",
+      "page": 2,
+      "quote": "Marcus T. Feldhaus, MD | Erin Galloway, PA-C",
+      "fields": {
+        "name": "Marcus T. Feldhaus, MD",
+        "organization": "Wrenfield Orthopedics & Joint Center (Synthetic)",
+        "address": "5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+        "phone": "781-555-0110",
+        "fax": "781-555-0112",
+        "after_hours": "781-555-0111"
+      }
+    },
+    {
+      "fact_id": "appt.ortho_6wk",
+      "entity": "appointment",
+      "page": 2,
+      "quote": "[X] Mon [ ] Tue [ ] Wed [ ] Thu [ ] Fri Date 12/21/26 Time 10:15 [X] AM [ ] PM",
+      "fields": {
+        "date": "2026-12-21",
+        "day": "Monday",
+        "time": "10:15",
+        "arrive_by": "09:55",
+        "provider": "Marcus T. Feldhaus, MD",
+        "location": "Wrenfield Orthopedics & Joint Center (Synthetic), 5 Wrenfield Way, Suite 210, Burlington, MA 01803",
+        "purpose": "6-week post-op check with knee X-rays",
+        "prep": [
+          "Arrive 9:55 AM for X-rays (20 minutes early)",
+          "Wear shorts or loose pants",
+          "Bring walker, medication list, PT range-of-motion numbers and questions",
+          "Morning acetaminophen as usual"
+        ]
+      }
+    }
+  ],
+  "page_text": [
+    "15 Brookmere Street, Suite 200\nPleasant Ridge Primary Care (Synthetic)\nArlington, MA 02474\nTel 781-555-0120 | Fax 781-555-0121\nInternal Medicine | Primary Care\nNovember 19, 2026\nMaya R. Ellison\n47 Quillfeather Lane\nArlington, MA 02476\nRE: Your upcoming appointments and fasting blood test\nPatient: Maya R. Ellison | Date of birth: 03/14/1948 | Primary care physician: Grace Lindqvist, MD\nDear Ms. Ellison,\nWe hope your recovery from knee surgery is going well. The appointments below have been scheduled for you.\nPlease keep this letter with your calendar and bring it with you to each visit.\nYOUR UPCOMING APPOINTMENTS\nThursday, December 3, 2026 at 7:30 AM - Fasting blood test (about 20 minutes)\nWrenfield Outpatient Laboratory (Synthetic) - Arlington Patient Service Center, 15 Brookmere Street, Suite 120,\nArlington, MA 02474 - 781-555-0124\nTests ordered by Dr. Lindqvist: hemoglobin A1c, fasting lipid panel, basic metabolic panel (kidney function and\npotassium) and complete blood count. Please read the fasting instructions below.\nPlease bring your Medicare card and photo ID.\nTuesday, December 8, 2026 at 1:30 PM (please arrive by 1:15 PM) - Follow-up visit with Grace Lindqvist, MD\nPleasant Ridge Primary Care (Synthetic), 15 Brookmere Street, Suite 200, Arlington, MA 02474 - 781-555-0120\nPost-hospital follow-up: we will review your fasting lab results, check your diabetes and blood pressure, and review\nyour medicines (about 30 minutes).\nPlease bring your glucose and blood pressure log, all medicine bottles including over-the-counter ones, your walker,\nyour 2 PM acetaminophen dose and a list of questions.\nThursday, December 17, 2026 at 1:00 PM - Annual dilated diabetic eye exam with Nadia Farouk, OD\nClearwater Eye Associates (Synthetic), 88 Tannery Brook Road, Suite 4, Arlington, MA 02474 - 781-555-0170\nDr. Lindqvist has referred you for this exam, which takes about 90 minutes. Your pupils will be dilated and your vision\nwill be blurry for 4-6 hours, so please arrange for someone to drive you.\nPlease bring your current glasses, sunglasses and your 2 PM acetaminophen dose.\nIMPORTANT - INSTRUCTIONS FOR YOUR FASTING BLOOD TEST\nFasting blood test on Thursday, December 3, 2026 at 7:30 AM. Do not eat or drink anything except plain water\nafter 9:30 PM on Wednesday, December 2. On the morning of the test, do NOT take your glipizide or your\nmetformin before your blood is drawn. Bring both medicines and your breakfast with you. Right after your blood is\ndrawn, eat your breakfast and take your glipizide 2.5 mg (1/2 tablet) and metformin 500 mg with it. Take your\nother morning medicines with that breakfast as usual. Check your blood sugar before you leave home. If it is below\n70, treat it with 4 ounces of juice, do not do the fasting test, and call our office to reschedule.\nIf you need to cancel or reschedule an appointment, or if you have any questions, please call our office at\n781-555-0120. After hours, call 781-555-0122 to reach the on-call clinician.\nSincerely,\nGrace Lindqvist, MD\nInternal Medicine - Primary Care\nPRPC form APPT-01 (Rev. 05/2025)\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use",
+    "Wrenfield Orthopedics & Joint Center (Synthetic)\nJoint Replacement Service\n5 Wrenfield Way, Suite 210, Burlington, MA 01803 | Tel 781-555-0110 | Fax 781-555-0112\nMarcus T. Feldhaus, MD | Erin Galloway, PA-C\nAPPOINTMENT REMINDER\nPatient Maya Ellison\nhas an appointment with Dr. Feldhaus\n[X] Mon [ ] Tue [ ] Wed [ ] Thu [ ] Fri\nDate 12/21/26 Time 10:15 [X] AM [ ] PM\nIf you are unable to keep this appointment, please call 781-555-0110.\nBEFORE YOUR VISIT\nNotes from our office:\n6-week post-op check + knee X-rays\nArrive 9:55 AM for X-rays (20 min early)\nWear shorts or loose pants\nBring walker, med list, PT range-of-motion #s, questions\nMorning acetaminophen as usual\nQuestions after hours: call 781-555-0111. For an emergency, call 911.\nSYNTHETIC DEMONSTRATION RECORD - fictional patient - not for clinical use"
+  ]
+}

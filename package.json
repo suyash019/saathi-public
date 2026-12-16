@@ -1,0 +1,40 @@
+{
+  "name": "saathi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An AI assistant for parents of disabled children. Turn school notes and care plans into cited answers, shared schedules and handovers for trusted caregivers.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c blue,magenta \"node --watch server/index.js\" \"npm --prefix web run dev\"",
+    "visit": "node scripts/local-visit.js",
+    "start": "node server/index.js",
+    "build": "npm --prefix web run build",
+    "typecheck": "npm --prefix web run typecheck",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.js\"",
+    "seed": "node scripts/seed-demo.js",
+    "reset-demo": "node scripts/seed-demo.js --reset",
+    "demo": "npm run build:demo && npm run visit",
+    "build:demo": "npm --prefix web run build -- --mode demo"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.332",
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.8",
+    "mammoth": "^1.13.0",
+    "nodemailer": "^10.6.3",
+    "qrcode": "^1.5.4",
+    "sqlite-vec": "^0.1.9",
+    "unpdf": "^2.2.3",
+    "web-push": "^4.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
