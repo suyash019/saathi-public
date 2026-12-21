@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saathi · Two-minute demo</title>
+  <meta name="description" content="When a trip to the park falls through, see how Grandma uses Saathi to make a new plan with Timmy while Mum is at work.">
+  <link rel="icon" href="web/public/icon.svg">
+  <style>
+    body { margin: 0; background: #fdfcf9; color: #15233d; font: 1rem/1.5 system-ui, sans-serif; }
+    main { width: min(94%, 1080px, max(720px, 136vh)); margin: auto; }
+    header, .logo, button { display: flex; align-items: center; gap: 0.6rem; }
+    header { justify-content: space-between; padding: 1rem 0; }
+    a { color: #52336b; font-weight: 600; text-underline-offset: 0.2em; }
+    .player { position: relative; }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #15233d; border-radius: 12px; }
+    button {
+      position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      border: none; border-radius: 3rem; padding: 0.8em 1.3em;
+      background: #fdfcf9; color: #15233d; cursor: pointer; white-space: nowrap;
+      font: 650 clamp(1rem, 2vw, 1.25rem) system-ui, sans-serif;
+      box-shadow: 0 3px 20px #0005;
+    }
+    button[hidden] { display: none; }
+    button:hover, button:focus-visible { background: #15233d; color: white; }
+    h1 { font: 400 clamp(1.7rem, 4vw, 2.6rem)/1.15 Georgia, serif; letter-spacing: -0.035em; margin: 0.6em 0 0; }
+    p { margin: 0.5rem 0 1.5rem; color: #4c5669; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo"><img src="web/public/icon.svg" width="40" alt=""><img src="web/public/saathi-wordmark.svg" width="86" alt="Saathi"></div>
+      <a href="https://github.com/suyash019/saathi-public">View on GitHub</a>
+    </header>
+    <div class="player">
+      <video controls playsinline preload="metadata" aria-label="Saathi two-minute demo" src="media/saathi-demo.mp4#t=0.001">
+        <track default kind="captions" label="English" srclang="en" src="web/src/pages/saathi-demo.vtt">
+      </video>
+      <button type="button" hidden><span aria-hidden="true">▶</span> Play demo · 2 min</button>
+    </div>
+    <p id="error" role="alert" hidden>Having trouble playing the video? <a href="media/saathi-demo.mp4">Open the video directly</a> or <a href="https://github.com/suyash019/saathi-public/blob/main/web/src/pages/saathi-demo.vtt">read the captions</a>.</p>
+    <h1>One afternoon with Saathi</h1>
+    <p>When a trip to the park falls through, Grandma and Timmy need a new plan. Can they make one while Mum stays at work?</p>
+  </main>
+  <script>
+    const video = document.querySelector('video');
+    const play = document.querySelector('button');
+    function showError() {
+      play.hidden = true;
+      document.getElementById('error').hidden = false;
+    }
+    video.addEventListener('error', showError);
+    if (video.error) showError();
+    else play.hidden = false;
+    video.addEventListener('play', () => { play.hidden = true; });
+    play.addEventListener('click', () => {
+      video.play().catch(() => { if (video.error) showError(); });
+      video.focus();
+    });
+  </script>
+</body>
+</html>
