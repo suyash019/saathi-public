@@ -2,9 +2,11 @@
 
 Saathi is an AI assistant for parents of disabled children. It helps families plan the day and coordinate care with people they trust.
 
-When plans change, Saathi recommends activities that fit the child’s needs, preferences, and timetable, drawing on medical records, school notes, and family updates. It explains why each option fits so a caregiver can decide what to do next. Parents choose what each caregiver can see and which changes they can make.
+[![Watch the two-minute demo in your browser](media/watch-demo.svg)](https://suyash019.github.io/saathi-public/)
 
-[Watch the two-minute demo (MP4)](media/saathi-demo.mp4?raw=true) · [Read the captions](web/src/pages/saathi-demo.vtt) · [Run the demo](#run-the-demo)
+[Read the captions](web/src/pages/saathi-demo.vtt) · [Run the demo](#run-the-demo)
+
+When plans change, Saathi recommends activities that fit the child’s needs, preferences, and timetable, drawing on medical records, school notes, and family updates. It explains why each option fits so a caregiver can decide what to do next. Parents choose what each caregiver can see and which changes they can make.
 
 ![The parent’s Today screen shows Timmy’s afternoon schedule, a time-sensitive pharmacy call and the Ask Saathi conversation box.](docs/images/parent-today.png)
 
